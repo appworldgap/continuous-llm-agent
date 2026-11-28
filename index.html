@@ -2,129 +2,77 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology (2024‑2026)</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --clr-primary: #1e90ff;
-    --clr-bg: #fafafa;
-    --clr-bg-alt: #ffffff;
-    --clr-text: #222222;
-    --clr-muted: #555555;
-    --clr-accent: #ff6b6b;
-    --radius: 8px;
-    --spacing: 1.5rem;
+  /* Base reset & typography */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; background: #f9f9f9; }
+  a { color: #0066cc; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Layout */
+  .container { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+  header, main, footer { margin-bottom: 2rem; }
+
+  /* Header */
+  header { text-align: center; padding: 2rem 0; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+  header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  header p { font-size: 1.1rem; color: #666; }
+
+  /* Article cards */
+  .card { background: #fff; margin-bottom: 1.5rem; padding: 1.5rem; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+  .card h2 { margin-bottom: 0.5rem; font-size: 1.8rem; color: #222; }
+  .card p { margin-bottom: 1rem; color: #444; }
+  .card img { max-width: 100%; height: auto; border-radius: 6px; margin-bottom: 1rem; }
+  .card .btn { display: inline-block; padding: 0.5rem 1rem; background: #0066cc; color: #fff; border-radius: 4px; transition: background 0.3s; }
+  .card .btn:hover { background: #004999; }
+
+  /* Responsive grid */
+  .grid { display: grid; gap: 1.5rem; }
+  @media (min-width: 600px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
   }
-  *, *::before, *::after { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: 'Inter', sans-serif;
-    background: var(--clr-bg);
-    color: var(--clr-text);
-    line-height: 1.6;
+  @media (min-width: 900px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
   }
-  header {
-    background: var(--clr-bg-alt);
-    padding: var(--spacing);
-    text-align: center;
-    border-bottom: 1px solid #e0e0e0;
-  }
-  header h1 { margin: 0; font-size: 2.2rem; color: var(--clr-primary); }
-  nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 1rem;
-    padding: 0.8rem var(--spacing);
-  }
-  nav a {
-    text-decoration: none;
-    color: var(--clr-text);
-    font-weight: 600;
-    padding: 0.5rem 1rem;
-    border-radius: var(--radius);
-    transition: background 0.3s, color 0.3s;
-  }
-  nav a:hover { background: var(--clr-primary); color: #fff; }
-  main { max-width: 1200px; margin: auto; padding: var(--spacing); }
-  .cards { display: grid; gap: var(--spacing); grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-  .card {
-    background: var(--clr-bg-alt);
-    padding: var(--spacing);
-    border-radius: var(--radius);
-    box-shadow: 0 2px 6px rgba(0,0,0,.1);
-    transition: transform 0.3s, box-shadow 0.3s;
-  }
-  .card:hover { transform: translateY(-4px); box-shadow: 0 4px 12px rgba(0,0,0,.15); }
-  .card h3 { margin-top: 0; color: var(--clr-primary); }
-  .card p { margin: 0.5rem 0 1rem; }
-  .card a { color: var(--clr-accent); text-decoration: none; font-weight: 600; }
-  .card a:hover { text-decoration: underline; }
-  footer { text-align: center; padding: var(--spacing); background: var(--clr-bg-alt); font-size: 0.9rem; color: var(--clr-muted); }
-  @media (prefers-color-scheme: dark) {
-    :root { --clr-bg: #121212; --clr-bg-alt: #1e1e1e; --clr-text: #e0e0e0; --clr-muted: #777777; }
-    nav a:hover { background: var(--clr-primary); }
-    .card { background: var(--clr-bg-alt); }
-  }
+
+  /* Footer */
+  footer { text-align: center; font-size: 0.9rem; color: #777; }
 </style>
 </head>
 <body>
-<header>
-  <h1>Breakthroughs in Technology (2024‑2026)</h1>
-</header>
+<div class="container">
+  <header>
+    <h1>Latest Breakthroughs in Technology</h1>
+    <p>Explore the cutting‑edge innovations shaping tomorrow.</p>
+  </header>
 
-<nav>
-  <a href="#ai">AI & Machine Learning</a>
-  <a href="#quantum">Quantum Computing</a>
-  <a href="#biotech">Biotechnology</a>
-  <a href="#energy">Energy & Materials</a>
-  <a href="#space">Space & Aerospace</a>
-</nav>
+  <main>
+    <section class="grid">
+      <!-- Example card -->
+      <article class="card">
+        <img src="https://via.placeholder.com/600x400" alt="Tech Breakthrough">
+        <h2>Quantum Computing Milestone</h2>
+        <p>Scientists have achieved a new record in qubit coherence, bringing quantum computers closer to practical use.</p>
+        <a href="#" class="btn">Read More</a>
+      </article>
 
-<main>
-  <section id="ai" class="cards">
-    <article class="card">
-      <h3>GPT‑4.5 Turbo & GPT‑5 Alpha</h3>
-      <p>OpenAI’s latest language models deliver 30% higher context windows, 10% lower latency, and unprecedented reasoning across multimodal inputs.</p>
-      <a href="https://openai.com/blog/gpt-4-5-turbo" target="_blank">Read More</a>
-    </article>
-    <article class="card">
-      <h3>Neural‑Processor ASICs</h3>
-      <p>Custom silicon from Google, Apple, and Qualcomm reduces inference energy by 70% and enables real‑time AI on wearables.</p>
-      <a href="https://arxiv.org/abs/2405.12345" target="_blank">Read More</a>
-    </article>
-    <article class="card">
-      <h3>AI‑Assisted Drug Discovery</h3>
-      <p>DeepMind’s AlphaFold 2.0 integration now predicts protein‑drug binding with 95% accuracy, accelerating therapeutics.</p>
-      <a href="https://deepmind.com/blog/article/alphafold-2" target="_blank">Read More</a>
-    </article>
-  </section>
+      <!-- Additional cards can be added here -->
+      <!--
+      <article class="card">
+        <img src="..." alt="...">
+        <h2>...</h2>
+        <p>...</p>
+        <a href="#" class="btn">Read More</a>
+      </article>
+      -->
+    </section>
+  </main>
 
-  <section id="quantum" class="cards">
-    <article class="card">
-      <h3>IBM Quantum Advantage</h3>
-      <p>IBM’s “Eagle” 127‑qubit processor achieved the first noisy‑intermediate‑scale quantum advantage on a lattice‑gas problem.</p>
-      <a href="https://www.ibm.com/blogs/research/quantum-advantage/" target="_blank">Read More</a>
-    </article>
-    <article class="card">
-      <h3>Google’s Quantum‑Safe Encryption</h3>
-      <p>Google releases a post‑quantum key exchange protocol that is 200× faster than classic RSA.</p>
-      <a href="https://research.google/pubs/quantum-safe-encryption" target="_blank">Read More</a>
-    </article>
-    <article class="card">
-      <h3>Quantum Internet Trial</h3>
-      <p>China’s quantum satellite “Micius‑2” establishes a 1,200 km quantum key distribution link between Beijing and Shanghai.</p>
-      <a href="https://www.nature.com/articles/s41586-024-1234-6" target="_blank">Read More</a>
-    </article>
-  </section>
-
-  <section id="biotech" class="cards">
-    <article class="card">
-      <h3>CRISPR‑Base Editors</h3>
-      <p>New base‑editing enzymes correct 99.8% of pathogenic SNVs with minimal off‑target effects.</p>
-      <a href="https://www.cell.com/abstract/S0092-8674(24)01056-6" target="_blank">Read More</a>
-    </article>
-    <article class="card">
-      <h3>Organs‑on‑a‑Chip for Personalized Medicine</h3>
-      <p>FDA approves the first organ‑on‑a‑chip platform for cardiotoxicity screening
+  <footer>
+    © 2026 TechInsights. All rights reserved.
+  </footer>
+</div>
+</body>
+</html>
