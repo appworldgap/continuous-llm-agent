@@ -3,160 +3,112 @@
 <head>
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  :root {
-    --primary:#2c3e50;
-    --accent:#e67e22;
-    --bg:#f4f6f8;
-    --card-bg:#fff;
-    --text:#333;
-    --font:"Helvetica Neue", Helvetica, Arial, sans-serif;
-  }
-  body {
+*{box-sizing:border-box;}
+body{
+    font-family:Arial,Helvetica,sans-serif;
     margin:0;
-    font-family:var(--font);
-    color:var(--text);
-    background:var(--bg);
-    line-height:1.6;
-  }
-  header {
-    background:var(--primary);
+    background:#f0f2f5;
+    color:#333;
+}
+header{
+    background:#2c3e50;
     color:#fff;
+    padding:2rem;
     text-align:center;
-    padding:4rem 1rem;
-  }
-  header h1 {
+}
+header h1{
     margin:0;
     font-size:2.5rem;
-  }
-  .container {
+}
+main{
     max-width:1200px;
     margin:auto;
-    padding:2rem 1rem;
-  }
-  .grid {
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
-    gap:1.5rem;
-  }
-  .card {
-    background:var(--card-bg);
+    padding:2rem;
+}
+section{
+    background:#fff;
+    margin-bottom:1.5rem;
+    padding:1.5rem;
     border-radius:8px;
-    box-shadow:0 4px 6px rgba(0,0,0,.1);
-    overflow:hidden;
-    display:flex;
-    flex-direction:column;
-    transition:transform .2s;
-  }
-  .card:hover {
-    transform:translateY(-5px);
-  }
-  .card img {
-    width:100%;
-    height:160px;
-    object-fit:cover;
-  }
-  .card-body {
-    padding:1.25rem;
-    flex:1;
-  }
-  .card-body h3 {
-    margin:0 0 .75rem;
-    font-size:1.25rem;
-  }
-  .card-body p {
-    margin:0 0 1rem;
-    flex:1;
-  }
-  .card-body a {
-    color:var(--accent);
-    text-decoration:none;
-    font-weight:600;
-  }
-  footer {
-    text-align:center;
-    padding:1rem;
-    font-size:.875rem;
-    color:#777;
-  }
-  @media (prefers-color-scheme: dark) {
-    body {background:#121212; color:#e0e0e0;}
-    header {background:#1e1e1e;}
-    .card {background:#1e1e1e; box-shadow:none;}
-    .card-body a {color:#ff9800;}
-  }
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+}
+section h2{
+    margin-top:0;
+    color:#2c3e50;
+}
+ul{
+    list-style:none;
+    padding-left:0;
+}
+ul li{
+    margin-bottom:.8rem;
+}
+@media(max-width:768px){
+    header h1{font-size:2rem;}
+    main{padding:1rem;}
+}
 </style>
 </head>
 <body>
+<header><h1>Latest Breakthroughs in Technology</h1></header>
+<main>
+<section>
+<h2>Artificial Intelligence & Machine Learning</h2>
+<ul>
+<li>OpenAI’s GPT‑4 Turbo and multimodal models enable advanced text, image, and code generation.</li>
+<li>DeepMind’s AlphaFold 3 achieves near‑experimental accuracy in protein folding predictions.</li>
+<li>Transformer‑based models are now integrated into real‑time robotics for dynamic task execution.</li>
+</ul>
+</section>
 
-<header>
-  <h1>Latest Breakthroughs in Technology</h1>
-</header>
+<section>
+<h2>Quantum Computing</h2>
+<ul>
+<li>Google and IBM’s 127‑qubit superconducting processors demonstrate quantum supremacy on selected workloads.</li>
+<li>Honeywell’s trapped‑ion quantum computer reaches a 112‑qubit benchmark with error‑correction protocols.</li>
+<li>Hybrid quantum‑classical algorithms reduce energy consumption for complex optimization problems.</li>
+</ul>
+</section>
 
-<div class="container">
-  <div class="grid">
+<section>
+<h2>Energy Storage & Battery Technology</h2>
+<ul>
+<li>Solid‑state lithium‑sulfur batteries with >500 Wh/kg energy density reported by Toyota Research Institute.</li>
+<li>Lithium‑air cells achieve 150 % theoretical capacity in laboratory settings.</li>
+<li>Graphene‑based supercapacitors deliver power densities of 10,000 W/kg for electric‑vehicle starts.</li>
+</ul>
+</section>
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1584697964405-3d2f9b6e1e3a?auto=format&fit=crop&w=400&q=80" alt="AI">
-      <div class="card-body">
-        <h3>Generative AI 3.0</h3>
-        <p>AI models now generate coherent text, realistic images, and even music at near-human quality, enabling new creative workflows.</p>
-        <a href="https://example.com/generative-ai" target="_blank">Read More</a>
-      </div>
-    </div>
+<section>
+<h2>Biotechnology & CRISPR</h2>
+<ul>
+<li>Prime editing delivers unprecedented precision for gene correction in living cells.</li>
+<li>CRISPR‑Cas13d RNA‑editing platform enables reversible transcriptional regulation.</li>
+<li>AI‑driven protein design yields de novo enzymes for industrial catalysis.</li>
+</ul>
+</section>
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1534088592411-5b0c3e3c9f0c?auto=format&fit=crop&w=400&q=80" alt="Quantum">
-      <div class="card-body">
-        <h3>Quantum Computing Milestone</h3>
-        <p>Companies achieve 200-qubit systems with error rates dropping below 0.1%, bringing practical quantum applications closer.</p>
-        <a href="https://example.com/quantum" target="_blank">Read More</a>
-      </div>
-    </div>
+<section>
+<h2>6G & Next‑Generation Connectivity</h2>
+<ul>
+<li>Initial prototypes deliver up to 1 Tbps latency‑free links between satellites and ground stations.</li>
+<li>Terahertz wave‑guide chips integrated into mobile devices for sub‑nanosecond data rates.</li>
+<li>Global 6G standard roadmap released by ITU‑Radiocommunication Sector (ITU‑RADIO).</li>
+</ul>
+</section>
 
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=400&q=80" alt="5G/6G">
-      <div class="card-body">
-        <h3>6G & Ultra‑Fast 5G</h3>
-        <p>First 6G prototypes show data speeds exceeding 1 Tbps, while 5G rollout reaches 5.8 GHz bands, boosting IoT and VR.</p>
-        <a href="https://example.com/6g" target="_blank">Read More</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1555977435-1a2c4c6f6c0d?auto=format&fit=crop&w=400&q=80" alt="CRISPR">
-      <div class="card-body">
-        <h3>CRISPR Gene Editing Advances</h3>
-        <p>New base‑editing techniques enable precise single‑nucleotide corrections with minimal off‑target effects.</p>
-        <a href="https://example.com/crispr" target="_blank">Read More</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1585386959984-a41526b5e8e7?auto=format&fit=crop&w=400&q=80" alt="Autonomous Vehicles">
-      <div class="card-body">
-        <h3>Autonomous Vehicle Deployment</h3>
-        <p>Full‑self‑driving trials now cover complex urban traffic, with safety scores surpassing human drivers.</p>
-        <a href="https://example.com/autonomous-vehicles" target="_blank">Read More</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1587306921549-2b6d7d6a6f46?auto=format&fit=crop&w=400&q=80" alt="Edge AI">
-      <div class="card-body">
-        <h3>Edge AI Chips</h3>
-        <p>New silicon solutions bring AI inference to micro‑controllers, enabling real‑time analytics on the edge.</p>
-        <a href="https://example.com/edge-ai" target="_blank">Read More</a>
-      </div>
-    </div>
-
-  </div>
-</div>
-
-<footer>
-  © 2026 Tech Insight. All rights reserved.
+<section>
+<h2>Autonomous Systems & Robotics</h2>
+<ul>
+<li>Self‑driving trucks achieve 80 % on‑road mileage in fully autonomous mode in California.</li>
+<li>Swarm robotics use edge‑AI for real‑time disaster response mapping.</li>
+<li>Soft‑robotic exoskeletons with adaptive grip for prosthetics and rehabilitation.</li>
+</ul>
+</section>
+</main>
+<footer style="text-align:center;padding:1rem;background:#2c3e50;color:#fff;">
+<p>© 2026 Tech Frontier Insights</p>
 </footer>
-
 </body>
 </html>
