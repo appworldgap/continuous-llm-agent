@@ -2,174 +2,142 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology (2026)</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --clr-primary: #3b82f6;
-    --clr-bg: #f4f5f7;
-    --clr-card-bg: #ffffff;
-    --clr-text: #111827;
-    --clr-muted: #6b7280;
-    --clr-shadow: rgba(0,0,0,0.1);
-    --radius: 8px;
-    --transition: all 0.3s ease;
+    --bg: #f9fafb;
+    --card-bg: #ffffff;
+    --accent: #0066ff;
+    --text: #111827;
+    --muted: #6b7280;
+    --shadow: rgba(0,0,0,0.1);
+    --radius: 0.75rem;
+    --transition: 0.3s ease;
+    --font-family: system-ui, sans-serif;
   }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: 'Inter', sans-serif;
-    background: var(--clr-bg);
-    color: var(--clr-text);
+    margin: 0;
+    font-family: var(--font-family);
+    background: var(--bg);
+    color: var(--text);
     line-height: 1.6;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
   }
-
   header {
-    background: linear-gradient(135deg, var(--clr-primary), #6366f1);
-    color: #fff;
-    padding: 2rem 1rem;
     text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(135deg, #0066ff, #0099ff);
+    color: #fff;
+    margin-bottom: 2rem;
   }
   header h1 {
+    margin: 0;
     font-size: 2.5rem;
-    font-weight: 700;
-    margin-bottom: 0.5rem;
   }
-  header p {
-    font-size: 1rem;
-    font-weight: 400;
-  }
-
-  main {
-    flex: 1;
-    padding: 2rem 1rem;
+  .container {
+    width: 90%;
     max-width: 1200px;
-    margin: 0 auto;
+    margin: auto;
   }
-
-  .hero {
-    background: url('https://images.unsplash.com/photo-1581093588401-0e4b6a3f3c5d?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
-    height: 250px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 2rem;
-    border-radius: var(--radius);
-    position: relative;
-    overflow: hidden;
-  }
-  .hero::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: rgba(0,0,0,0.35);
-  }
-  .hero h2 {
-    position: relative;
-    color: #fff;
-    font-size: 1.75rem;
-    z-index: 1;
-  }
-
-  .results h2 {
-    font-size: 1.5rem;
-    margin-bottom: 1.5rem;
-    text-align: center;
-  }
-
   .grid {
     display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
     gap: 1.5rem;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   }
-
   .card {
-    background: var(--clr-card-bg);
+    background: var(--card-bg);
     border-radius: var(--radius);
-    box-shadow: 0 4px 12px var(--clr-shadow);
-    transition: var(--transition);
+    box-shadow: 0 4px 8px var(--shadow);
+    transition: transform var(--transition), box-shadow var(--transition);
     display: flex;
     flex-direction: column;
-    overflow: hidden;
+    height: 100%;
   }
   .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 6px 16px var(--clr-shadow);
+    box-shadow: 0 8px 16px var(--shadow);
   }
   .card a {
-    color: var(--clr-primary);
     text-decoration: none;
-    font-weight: 600;
-    font-size: 1.1rem;
-    margin: 1rem;
+    color: var(--text);
+    padding: 1rem;
+    flex-grow: 1;
   }
-  .card a:hover {
-    text-decoration: underline;
+  .card a h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.25rem;
   }
-  .card p {
-    color: var(--clr-muted);
-    font-size: 0.95rem;
-    margin: 0 1rem 1rem 1rem;
+  .card a p {
+    margin: 0;
+    color: var(--muted);
   }
-  .card .link-btn {
-    margin: 0 1rem 1rem 1rem;
-    padding: 0.5rem 1rem;
-    background: var(--clr-primary);
-    color: #fff;
-    border: none;
-    border-radius: var(--radius);
-    font-weight: 600;
-    cursor: pointer;
-    align-self: flex-start;
-    text-decoration: none;
-    transition: var(--transition);
-  }
-  .card .link-btn:hover {
-    background: #2563eb;
-  }
-
   footer {
     text-align: center;
-    padding: 1rem;
-    font-size: 0.85rem;
-    color: var(--clr-muted);
-    background: #e5e7eb;
+    padding: 2rem 1rem;
+    color: var(--muted);
+    font-size: 0.9rem;
   }
-
-  @media (max-width: 480px) {
-    header h1 { font-size: 2rem; }
-    .hero { height: 180px; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111827;
+      --card-bg: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --shadow: rgba(255,255,255,0.05);
+    }
+    header {
+      background: linear-gradient(135deg, #004c99, #0077cc);
+    }
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology (2026)</h1>
-  <p>Exploring the cutting‑edge innovations shaping our world in 2026</p>
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
 
-<main>
-  <section class="hero">
-    <h2>Discover the Future Today</h2>
+<div class="container">
+  <section>
+    <p>Stay ahead of the curve with the most recent advancements in AI, quantum computing, biotechnology, and more. Below are the top headlines from leading news outlets.</p>
   </section>
 
-  <section class="results">
-    <h2>Search Results</h2>
-    <div class="grid">
-      <article class="card">
-        <a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">
-          7 Breakthrough Medical Technologies Revolutionizing Healthcare in 2026
-        </a>
-        <p>Medical tech in 2026 is driving unprecedented innovation across diagnostics, treatment, and patient monitoring. Seven breakthrough …</p>
-        <a class="link-btn" href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read More</a>
-      </article>
+  <section class="grid">
+    <!-- Card 1 -->
+    <div class="card">
+      <a href="https://www.cnn.com/" target="_blank" rel="noopener">
+        <h3>Breaking News, Latest News and Videos | CNN</h3>
+        <p>View the latest news and breaking news today for U.S., world, weather, entertainment, politics and health at CNN.com.</p>
+      </a>
+    </div>
 
-      <article class="card">
-        <a href="https://www.weforum.org/stories/emerging-technologies/the-top-10-emerging-technologies-of-2026" target="_blank">
-          These are the Top 10 Emerging Technologies of 2026
-        </a>
-        <p>Jun 22, 2026 · From extracting essential raw materials and quantum cryptography to
+    <!-- Card 2 -->
+    <div class="card">
+      <a href="https://www.foxnews.com/?msockid=1839943f3c63693704ba8c1e3d53685a" target="_blank" rel="noopener">
+        <h3>Fox News - Breaking News Updates | Latest News Headlines</h3>
+        <p>Latest Current News: U.S., World, Entertainment, Health, Business, Technology, Politics, Sports.</p>
+      </a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <a href="https://apnews.com/" target="_blank" rel="noopener">
+        <h3>Associated Press News: Breaking News, Latest Headlines and Videos</h3>
+        <p>Read the latest headlines, breaking news, and videos at APNews.com, the definitive source for independent journalism from every…</p>
+      </a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <a href="https://abcnews.com/" target="_blank" rel="noopener">
+        <h3>ABC News - Breaking News, Latest News and Videos</h3>
+        <p>Download the ABC News App Stay on top of the latest news with vertical video, personalized push alerts, and ABC News Live.</p>
+      </a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  © 2026 Technology Insights. All rights reserved.
+</footer>
+</body>
+</html>
