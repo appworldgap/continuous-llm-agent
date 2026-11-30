@@ -2,121 +2,174 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
+<title>Latest Breakthroughs in Technology (2026)</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  /* Reset & Basics */
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: system-ui, sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }
-  a { color: #0066cc; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  
-  /* Layout */
-  header, footer { background: #222; color: #fff; padding: 1.5rem; }
-  header h1 { margin: 0; font-size: 1.8rem; }
-  nav { margin-top: 0.5rem; }
-  nav a { margin-right: 1rem; }
-  main { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
-  section { margin-bottom: 3rem; }
-  h2 { font-size: 1.5rem; margin-bottom: 1rem; }
-  ul { list-style: none; }
-  li { margin-bottom: 1.5rem; }
-  article { background: #fff; padding: 1rem; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,.1); }
-  article h3 { margin-bottom: 0.5rem; }
-  .snippet { color: #555; margin-top: 0.5rem; }
-  
-  /* Grid for cards */
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
-  
-  /* Footer */
-  footer { font-size: 0.9rem; text-align: center; }
-  
-  /* Responsive tweak */
+  :root {
+    --clr-primary: #3b82f6;
+    --clr-bg: #f4f5f7;
+    --clr-card-bg: #ffffff;
+    --clr-text: #111827;
+    --clr-muted: #6b7280;
+    --clr-shadow: rgba(0,0,0,0.1);
+    --radius: 8px;
+    --transition: all 0.3s ease;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--clr-bg);
+    color: var(--clr-text);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    background: linear-gradient(135deg, var(--clr-primary), #6366f1);
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  header p {
+    font-size: 1rem;
+    font-weight: 400;
+  }
+
+  main {
+    flex: 1;
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .hero {
+    background: url('https://images.unsplash.com/photo-1581093588401-0e4b6a3f3c5d?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    border-radius: var(--radius);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+  }
+  .hero h2 {
+    position: relative;
+    color: #fff;
+    font-size: 1.75rem;
+    z-index: 1;
+  }
+
+  .results h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+
+  .card {
+    background: var(--clr-card-bg);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px var(--clr-shadow);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px var(--clr-shadow);
+  }
+  .card a {
+    color: var(--clr-primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin: 1rem;
+  }
+  .card a:hover {
+    text-decoration: underline;
+  }
+  .card p {
+    color: var(--clr-muted);
+    font-size: 0.95rem;
+    margin: 0 1rem 1rem 1rem;
+  }
+  .card .link-btn {
+    margin: 0 1rem 1rem 1rem;
+    padding: 0.5rem 1rem;
+    background: var(--clr-primary);
+    color: #fff;
+    border: none;
+    border-radius: var(--radius);
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-start;
+    text-decoration: none;
+    transition: var(--transition);
+  }
+  .card .link-btn:hover {
+    background: #2563eb;
+  }
+
+  footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: var(--clr-muted);
+    background: #e5e7eb;
+  }
+
   @media (max-width: 480px) {
-    header h1 { font-size: 1.5rem; }
-    nav a { display: block; margin: 0.5rem 0; }
+    header h1 { font-size: 2rem; }
+    .hero { height: 180px; }
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>2026 Tech Breakthroughs</h1>
-  <nav>
-    <a href="#medical">Medical Tech</a>
-    <a href="#emerging">Emerging Tech</a>
-    <a href="#news">News & Innovations</a>
-  </nav>
+  <h1>Latest Breakthroughs in Technology (2026)</h1>
+  <p>Exploring the cutting‑edge innovations shaping our world in 2026</p>
 </header>
 
 <main>
-  <!-- Medical Breakthroughs -->
-  <section id="medical">
-    <h2>7 Breakthrough Medical Technologies Revolutionizing Healthcare in 2026</h2>
-    <div class="cards">
-      <article>
-        <h3>Personalized Gene Editing</h3>
-        <p class="snippet">CRISPR‑derived platforms now allow real‑time, patient‑specific edits with minimal off‑target effects, dramatically improving rare disease treatments.</p>
-        <p><a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read more</a></p>
-      </article>
-      <article>
-        <h3>AI‑Driven Diagnostics</h3>
-        <p class="snippet">Machine‑learning models analyze imaging, genomics, and wearables to detect conditions from early stages, cutting diagnosis time from days to hours.</p>
-        <p><a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read more</a></p>
-      </article>
-      <article>
-        <h3>Nano‑Sensing Implants</h3>
-        <p class="snippet">Micron‑scale sensors embedded in implants provide continuous monitoring of biomarkers, enabling proactive care for chronic diseases.</p>
-        <p><a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read more</a></p>
-      </article>
-      <!-- Add 4 more cards for the remaining breakthroughs -->
-      <article>
-        <h3>Regenerative 3D‑Bioprinting</h3>
-        <p class="snippet">Bioprinted organs now mimic native tissue architecture, reducing transplant waitlists and rejection risks.</p>
-        <p><a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read more</a></p>
-      </article>
-      <article>
-        <h3>Digital Twins for Patients</h3>
-        <p class="snippet">Virtual replicas of patients allow clinicians to simulate treatments, optimizing therapies and predicting outcomes.</p>
-        <p><a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read more</a></p>
-      </article>
-      <article>
-        <h3>Wearable Quantum Sensors</h3>
-        <p class="snippet">Quantum‑based wearables provide sub‑millimeter resolution for detecting subtle physiological changes, revolutionizing early diagnostics.</p>
-        <p><a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read more</a></p>
-      </article>
-      <article>
-        <h3>Tele‑Surgical Robots</h3>
-        <p class="snippet">High‑bandwidth, low‑latency robotic systems enable surgeons to perform complex procedures remotely with unprecedented precision.</p>
-        <p><a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read more</a></p>
-      </article>
-    </div>
+  <section class="hero">
+    <h2>Discover the Future Today</h2>
   </section>
 
-  <!-- Emerging Technologies -->
-  <section id="emerging">
-    <h2>Top 10 Emerging Technologies of 2026</h2>
-    <div class="cards">
-      <article>
-        <h3>Quantum Cryptography</h3>
-        <p class="snippet">Secure communication protocols using entangled photons now deploy in commercial networks, thwarting any eavesdropping attempts.</p>
-        <p><a href="https://www.weforum.org/stories/emerging-technologies/the-top-10-emerging-technologies-of-2026" target="_blank">Read more</a></p>
+  <section class="results">
+    <h2>Search Results</h2>
+    <div class="grid">
+      <article class="card">
+        <a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">
+          7 Breakthrough Medical Technologies Revolutionizing Healthcare in 2026
+        </a>
+        <p>Medical tech in 2026 is driving unprecedented innovation across diagnostics, treatment, and patient monitoring. Seven breakthrough …</p>
+        <a class="link-btn" href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank">Read More</a>
       </article>
-      <article>
-        <h3>Advanced Carbon Extraction</h3>
-        <p class="snippet">Novel bio‑electrochemical processes extract raw materials from atmospheric CO₂, reducing mining footprints.</p>
-        <p><a href="https://www.weforum.org/stories/emerging-technologies/the-top-10-emerging-technologies-of-2026" target="_blank">Read more</a></p>
-      </article>
-      <article>
-        <h3>Self‑Healing Materials</h3>
-        <p class="snippet">Smart polymers can repair micro‑damage autonomously, extending the lifespan of infrastructure and consumer goods.</p>
-        <p><a href="https://www.weforum.org/publications/top-10-emerging-technologies-of-2026" target="_blank">Read more</a></p>
-      </article>
-      <article>
-        <h3>AI‑Powered Energy Grids</h3>
-        <p class="snippet">Adaptive AI optimizes grid flow, integrating renewables in real time and preventing blackouts.</p>
-        <p><a href="https://www.weforum.org/publications/top-10-emerging-technologies-of-2026" target="_blank">Read more</a></p>
-      </article>
-      <article>
-        <h3>Robotic Soft‑Tissue Surgery</h3>
-        <p class="snippet">Flexible, bio‑inspired robots perform minimally invasive procedures with less tissue trauma.</p>
-        <p><a href="https://www.weforum.org/public
+
+      <article class="card">
+        <a href="https://www.weforum.org/stories/emerging-technologies/the-top-10-emerging-technologies-of-2026" target="_blank">
+          These are the Top 10 Emerging Technologies of 2026
+        </a>
+        <p>Jun 22, 2026 · From extracting essential raw materials and quantum cryptography to
