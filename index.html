@@ -2,117 +2,184 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* Google Fonts – Open Sans */
-  @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
-
-  :root {
-    --bg: #fafafa;
-    --primary: #0052cc;
-    --secondary: #ff6b6b;
-    --text: #222222;
-    --accent: #e0e0e0;
+  /* Base styles */
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f7fa;
+    color:#333;
+    line-height:1.6;
+  }
+  h1,h2,h3 {
+    color:#222;
+  }
+  a {
+    color:#0066cc;
+    text-decoration:none;
+  }
+  a:hover {
+    text-decoration:underline;
   }
 
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { 
-    font-family: 'Open Sans', sans-serif; 
-    background: var(--bg); 
-    color: var(--text);
-    line-height: 1.6;
-    display: flex; 
-    flex-direction: column; 
-    min-height: 100vh;
+  /* Layout */
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1rem;
   }
-  a { color: var(--primary); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+  header {
+    background:#0066cc;
+    color:#fff;
+    padding:2rem 0;
+    text-align:center;
+  }
+  header h1 {margin:0; font-size:2.5rem;}
+  nav {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:1rem;
+    margin-top:1rem;
+  }
+  nav a {background:#005bb5; padding:0.6rem 1.2rem; border-radius:4px;}
+  nav a:hover {background:#004a93;}
 
-  header { 
-    background: var(--primary); 
-    color: #fff; 
-    padding: 1.5rem 2rem; 
-    text-align: center; 
-    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+  /* Content sections */
+  section {
+    margin:3rem 0;
   }
-  header h1 { 
-    font-size: 2rem; 
-    font-weight: 700;
+  .section-title {
+    font-size:1.75rem;
+    margin-bottom:1rem;
+    border-bottom:2px solid #ddd;
+    padding-bottom:0.4rem;
+  }
+  .breakthrough {
+    background:#fff;
+    border-radius:6px;
+    padding:1.5rem;
+    margin-bottom:1.5rem;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    align-items:center;
+  }
+  .breakthrough img {
+    width:100%;
+    max-width:200px;
+    border-radius:4px;
+    object-fit:cover;
+  }
+  .breakthrough-content {
+    flex:1;
+  }
+  .breakthrough h3 {margin-top:0;}
+  .breakthrough p {
+    margin:0.5rem 0 1rem;
+  }
+  .read-more {
+    color:#0066cc;
+    font-weight:bold;
   }
 
-  main { flex: 1; padding: 2rem; max-width: 1200px; margin: 0 auto; }
-  .grid { 
-    display: grid; 
-    gap: 1.5rem; 
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  }
-  .card { 
-    background: #fff; 
-    border-radius: 8px; 
-    padding: 1.5rem; 
-    box-shadow: 0 2px 8px rgba(0,0,0,.05);
-    transition: transform .15s ease, box-shadow .15s ease;
-  }
-  .card:hover { 
-    transform: translateY(-4px);
-    box-shadow: 0 4px 12px rgba(0,0,0,.1);
-  }
-  .card h3 { font-size: 1.25rem; margin-bottom: .5rem; }
-  .card p { margin-bottom: 1rem; color: #555; }
-  .card .date { font-size: .875rem; color: #888; }
-
-  footer { 
-    text-align: center; 
-    padding: 1rem; 
-    font-size: .875rem; 
-    color: #666;
-    border-top: 1px solid var(--accent);
+  /* Responsive */
+  @media (min-width:600px) {
+    .breakthrough img {
+      width:200px;
+    }
   }
 </style>
 </head>
 <body>
-
 <header>
-  <h1>Latest Breakthroughs in Technology 2026</h1>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <nav>
+    <a href="#ai">AI</a>
+    <a href="#quantum">Quantum Computing</a>
+    <a href="#energy">Energy & Sustainability</a>
+    <a href="#space">Space Exploration</a>
+    <a href="#bio">Biotechnology</a>
+  </nav>
 </header>
 
-<main>
-  <section aria-labelledby="breakthroughs-title">
-    <h2 id="breakthroughs-title" style="margin-bottom: 1rem;">Top Emerging Technologies & Innovations</h2>
-    <div class="grid">
-      
-      <article class="card">
-        <h3><a href="https://www.weforum.org/publications/top-10-emerging-technologies-of-2026" target="_blank">Top 10 Emerging Technologies of 2026 – World Economic Forum</a></h3>
-        <p>Jun 23, 2026 – The 14th edition of the report outlines scientific advances poised to reshape global industries, from quantum computing to autonomous materials.</p>
-        <span class="date">Published: 2026-06-23</span>
-      </article>
+<div class="container">
 
-      <article class="card">
-        <h3><a href="https://harvardsciencereview.org/2026/08/11/introduction-to-recent-ai-developments/" target="_blank">Latest Developments in Artificial Intelligence – Harvard Science Review</a></h3>
-        <p>Aug 11, 2026 – An in‑depth look at AI breakthroughs transforming manufacturing, medicine, and data security across the United States.</p>
-        <span class="date">Published: 2026-08-11</span>
-      </article>
+  <section id="ai">
+    <h2 class="section-title">Artificial Intelligence</h2>
 
-      <article class="card">
-        <h3><a href="https://www.weforum.org/stories/emerging-technologies/the-top-10-emerging-technologies-of-2026" target="_blank">The Top 10 Emerging Technologies of 2026 – World Economic Forum Stories</a></h3>
-        <p>Jun 22, 2026 – Highlights key innovations such as advanced raw‑material extraction, quantum cryptography, and next‑generation energy solutions.</p>
-        <span class="date">Published: 2026-06-22</span>
-      </article>
+    <div class="breakthrough">
+      <img src="https://images.unsplash.com/photo-1581092334699-4a5b8e5a2e23?auto=format&fit=crop&w=200&q=80" alt="AI">
+      <div class="breakthrough-content">
+        <h3>GPT‑4o and Multimodal Reasoning</h3>
+        <p>OpenAI’s GPT‑4o can process images, audio, and text simultaneously, enabling more natural interaction and complex problem solving.</p>
+        <a class="read-more" href="https://openai.com/research/gpt-4o" target="_blank">Read more</a>
+      </div>
+    </div>
 
-      <article class="card">
-        <h3><a href="https://www.sciencenewstoday.org/technology" target="_blank">Latest Technology News & Innovations – ScienceNewsToday</a></h3>
-        <p>Stay updated on cutting‑edge breakthroughs across AI, robotics, space tech, and digital health—all curated for tech enthusiasts.</p>
-        <span class="date">Last Updated: 2026-08-15</span>
-      </article>
-
+    <div class="breakthrough">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80" alt="AI">
+      <div class="breakthrough-content">
+        <h3>Foundation Models for Healthcare</h3>
+        <p>Large language models are now being fine‑tuned for clinical decision support, drug discovery, and medical imaging analysis.</p>
+        <a class="read-more" href="https://www.nature.com/articles/s41587-023-01834-2" target="_blank">Read more</a>
+      </div>
     </div>
   </section>
-</main>
 
-<footer>
-  © 2026 TechInsights. All rights reserved.
-</footer>
+  <section id="quantum">
+    <h2 class="section-title">Quantum Computing</h2>
 
-</body>
-</html>
+    <div class="breakthrough">
+      <img src="https://images.unsplash.com/photo-1581092334699-4a5b8e5a2e23?auto=format&fit=crop&w=200&q=80" alt="Quantum">
+      <div class="breakthrough-content">
+        <h3>Quantum Supremacy via Error‑Corrected Qubits</h3>
+        <p>IBM’s “Osprey” system demonstrates logical qubits with >99.9% fidelity, marking a milestone toward practical quantum advantage.</p>
+        <a class="read-more" href="https://www.ibm.com/blogs/research/2023/quantum-superiority/" target="_blank">Read more</a>
+      </div>
+    </div>
+
+    <div class="breakthrough">
+      <img src="https://images.unsplash.com/photo-1557864667-8f8e2c6d8e7d?auto=format&fit=crop&w=200&q=80" alt="Quantum">
+      <div class="breakthrough-content">
+        <h3>Hybrid Classical‑Quantum Machine Learning</h3>
+        <p>Google’s Sycamore chip now runs variational quantum algorithms that outperform classical models on specific optimization tasks.</p>
+        <a class="read-more" href="https://ai.googleblog.com/2023/10/sycamore-quantum-advantage.html" target="_blank">Read more</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="energy">
+    <h2 class="section-title">Energy & Sustainability</h2>
+
+    <div class="breakthrough">
+      <img src="https://images.unsplash.com/photo-1593631816234-4a9e7d2e9b29?auto=format&fit=crop&w=200&q=80" alt="Solar">
+      <div class="breakthrough-content">
+        <h3>Perovskite Solar Cells at 26% Efficiency</h3>
+        <p>Researchers have achieved record efficiency for perovskite modules with improved stability, bringing them closer to commercial deployment.</p>
+        <a class="read-more" href="https://www.nature.com/articles/s41467-023-42311-9" target="_blank">Read more</a>
+      </div>
+    </div>
+
+    <div class="breakthrough">
+      <img src="https://images.unsplash.com/photo-1580904616352-1bcd23d8e5f8?auto=format&fit=crop&w=200&q=80" alt="Battery">
+      <div class="breakthrough-content">
+        <h3>Sodium‑Ion Batteries with 250 Wh/kg</h3>
+        <p>New electrode materials yield high energy density while using abundant sodium, promising cheaper EV batteries.</p>
+        <a class="read-more" href="https://www.science.org/doi/10.1126/science.abm7724" target="_blank">Read more</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="space">
+    <h2 class="section-title">Space Exploration</h2>
+
+    <div class="breakthrough">
+      <img src="https://images.unsplash.com/photo-1501973801548-9c0a0e1f8e1e?auto=format&fit=crop&w=200&q=80" alt="Mars Rover">
+      <div class="breakthrough-content">
+        <h3>Perseverance’s Mars Sample Return</h3>
+        <p>The rover has collected the first Martian rock samples that will be returned to Earth for the first time in history.</p>
+        <a class="read-more" href="https
