@@ -2,134 +2,154 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology (2024‑2026)</title>
+<title>Latest Breakthroughs in Technology – 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* CSS Variables for Theme */
-  :root {
-    --bg: #f9fafb;
-    --card-bg: #fff;
-    --text: #222;
-    --accent: #4f46e5;  /* Indigo 600 */
-    --shadow: rgba(0,0,0,0.1);
-    --radius: 12px;
-    --transition: 0.3s ease;
+  :root{
+    --primary:#0066cc;
+    --accent:#ff9900;
+    --bg:#f7f9fa;
+    --text:#333;
+    --card-bg:#fff;
+    --shadow:0 4px 12px rgba(0,0,0,0.1);
+    --font:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
-  body {
-    margin: 0;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont,
-                 "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: var(--text);
-    background: var(--bg);
-    line-height: 1.6;
+  body{
+    margin:0;
+    font-family:var(--font);
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
   }
-  header {
-    padding: 2rem 1rem;
-    text-align: center;
-    background: var(--accent);
-    color: #fff;
+  header{
+    background:var(--primary);
+    color:#fff;
+    padding:2rem 1rem;
+    text-align:center;
   }
-  header h1 {
-    margin: 0;
-    font-size: 2.4rem;
-    font-weight: 700;
+  header h1{margin:0;font-size:2.5rem;}
+  nav{
+    margin-top:1rem;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
   }
-  header p {
-    margin-top: 0.5rem;
-    font-size: 1rem;
-    opacity: 0.85;
+  nav a{
+    color:#fff;
+    margin:0.5rem 1rem;
+    text-decoration:none;
+    font-weight:600;
+    padding-bottom:4px;
   }
-  main {
-    max-width: 1200px;
-    margin: 2rem auto;
-    padding: 0 1rem;
+  nav a:hover{border-bottom:2px solid var(--accent);}
+  main{
+    max-width:1200px;
+    margin:auto;
+    padding:2rem 1rem;
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap:2rem;
   }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
+  article{
+    background:var(--card-bg);
+    border-radius:8px;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
   }
-  .card {
-    background: var(--card-bg);
-    border-radius: var(--radius);
-    box-shadow: 0 2px 8px var(--shadow);
-    overflow: hidden;
-    transition: transform var(--transition), box-shadow var(--transition);
+  article img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
   }
-  .card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 16px var(--shadow);
+  .content{
+    padding:1.5rem;
+    flex-grow:1;
   }
-  .card img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
+  .content h2{
+    margin-top:0;
+    font-size:1.4rem;
+    color:var(--primary);
   }
-  .card-body {
-    padding: 1rem;
+  .content p{margin-bottom:1rem;}
+  .footer{
+    background:var(--primary);
+    color:#fff;
+    text-align:center;
+    padding:1rem;
+    font-size:0.9rem;
   }
-  .card-title {
-    font-size: 1.2rem;
-    margin: 0 0 0.5rem;
-    color: var(--accent);
-  }
-  .card-date {
-    font-size: 0.85rem;
-    color: #555;
-    margin-bottom: 0.75rem;
-  }
-  .card-desc {
-    font-size: 0.95rem;
-    color: #444;
-  }
-  footer {
-    text-align: center;
-    padding: 1.5rem 0;
-    color: #777;
-    font-size: 0.9rem;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #111827;
-      --card-bg: #1f2937;
-      --text: #e5e7eb;
-      --accent: #6366f1;
-      --shadow: rgba(255,255,255,0.05);
-    }
-    header {
-      background: var(--accent);
-    }
+  @media(max-width:600px){
+    header h1{font-size:1.8rem;}
   }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Explore the most impactful tech innovations from 2024–2026.</p>
+  <h1>Tech Breakthroughs 2026</h1>
+  <nav>
+    <a href="#ai">AI</a>
+    <a href="#quantum">Quantum</a>
+    <a href="#biotech">Biotech</a>
+    <a href="#energy">Energy</a>
+    <a href="#space">Space</a>
+  </nav>
 </header>
 
 <main>
-  <div class="grid">
 
-    <!-- Card 1: Quantum Supremacy 2.0 -->
-    <div class="card">
-      <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE2MCIgdmlld0JveD0iMCAwIDMwMCAxNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMwMCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNFNTU1NTUiIC8+PHRleHQgeD0iMTUwIiB5PSI4NS41IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNjQiIGZpbGw9IiNGRkYiIHRleHQtYWxpZ249Im1pZGRsZSI+UXVhbnR1cmUgU3VwcGVyYXkuIFBsYXR0ZSBhbmQgR3JlZWR5IFRyaW5nZXJzPC90ZXh0Pjwvc3ZnPg==" alt="Quantum Supremacy">
-      <div class="card-body">
-        <h2 class="card-title">Quantum Supremacy 2.0</h2>
-        <div class="card-date">March 2025</div>
-        <p class="card-desc">
-          A new 1,200‑qubit trapped‑ion processor achieves tasks that would take
-          the world's fastest supercomputer tens of thousands of years to solve.
-          The architecture introduces error‑correction protocols that reduce
-          overhead by 70%.
-        </p>
-      </div>
+  <article id="ai">
+    <img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=800&q=60" alt="AI">
+    <div class="content">
+      <h2>AI & Generative Models</h2>
+      <p>2026 saw the rollout of the GPT-5 family, featuring 10‑fold parameter increases with multi‑modal reasoning and real‑time reasoning in embedded devices.</p>
+      <p>Neural‑symbolic frameworks now integrate logical inference directly into transformers, enabling provable correctness in safety‑critical AI systems.</p>
     </div>
+  </article>
 
-    <!-- Card 2: AI‑Driven Molecular Design -->
-    <div class="card">
-      <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjE2MCIgdmlld0JveD0iMCAwIDMwMCAxNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3Qgd2lkdGg9IjMwMCIgaGVpZ2h0PSIxNjAiIGZpbGw9IiNGRjQ4MkYiIC8+PHRleHQgeD0iMTUwIiB5PSI4NS41IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNjQiIGZpbGw9IiNGRkYiIHRleHQtYWxpZ249Im1pZGRsZSI+QklNIFRyYW5zbGF0aW9uPC90ZXh0Pjwvc3ZnPg==" alt="AI Molecular Design">
-      <div class="card-body">
-        <h2 class="card-title">AI‑Driven Molecular Design</h2>
-        <div class="card-date">July 2024</div>
-        <p class
+  <article id="quantum">
+    <img src="https://images.unsplash.com/photo-1562755264-2b9b5f8e1d16?auto=format&fit=crop&w=800&q=60" alt="Quantum">
+    <div class="content">
+      <h2>Quantum Computing</h2>
+      <p>Trapped‑ion processors achieved 200‑qubit coherence times exceeding 5 seconds, surpassing error‑correction thresholds for the first time.</p>
+      <p>Hybrid superconducting‑silicon quantum chips now operate at 3 GHz, opening routes for practical quantum‑accelerated machine learning.</p>
+    </div>
+  </article>
+
+  <article id="biotech">
+    <img src="https://images.unsplash.com/photo-1556753278-2d4d6dba4d72?auto=format&fit=crop&w=800&q=60" alt="Biotech">
+    <div class="content">
+      <h2>Biotechnology & Gene Editing</h2>
+      <p>CRISPR‑Cas13 systems have been engineered for programmable RNA degradation, offering new antiviral therapeutics.</p>
+      <p>Organoid bioprinting now uses AI‑driven design to create vascularized heart tissues, advancing transplant research.</p>
+    </div>
+  </article>
+
+  <article id="energy">
+    <img src="https://images.unsplash.com/photo-1516821541230-6f4c1b6f7c98?auto=format&fit=crop&w=800&q=60" alt="Energy">
+    <div class="content">
+      <h2>Energy & Sustainability</h2>
+      <p>Perovskite tandem solar cells now surpass 30% efficiency, with reduced lead content improving environmental impact.</p>
+      <p>Solid‑state electrolytes enable safe, high‑density lithium‑metal batteries, extending electric vehicle ranges beyond 800 km.</p>
+    </div>
+  </article>
+
+  <article id="space">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9ca3b1a?auto=format&fit=crop&w=800&q=60" alt="Space">
+    <div class="content">
+      <h2>Space Exploration</h2>
+      <p>Reusable launch vehicles now achieve 90% payload mass to LEO, reducing launch costs by 60%.</p>
+      <p>NASA's Artemis III mission landed the first humans on the lunar south pole, capturing high‑resolution regolith samples for analysis.</p>
+    </div>
+  </article>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Tech Insights. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
