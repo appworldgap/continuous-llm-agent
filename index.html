@@ -4,142 +4,156 @@
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <style>
   :root {
-    --primary: #1e90ff;
-    --secondary: #ff6347;
-    --bg: #f9fafb;
-    --card-bg: #ffffff;
-    --text: #333333;
-    --muted: #666666;
-    --accent: #32cd32;
-    --font-sans: 'Segoe UI', Roboto, Arial, sans-serif;
+    --primary:#4f46e5;
+    --secondary:#64748b;
+    --bg:#f9fafb;
+    --text:#111827;
+    --card-bg:#ffffff;
+    --shadow:0 4px 12px rgba(0,0,0,0.05);
   }
-
-  * { box-sizing: border-box; }
   body {
-    margin: 0; font-family: var(--font-sans); color: var(--text); background: var(--bg);
+    margin:0;
+    font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
   }
-
-  /* Header */
   header {
-    background: var(--primary);
-    color: white;
-    padding: 1.5rem 2rem;
-    text-align: center;
-    font-size: 2rem;
+    background:var(--primary);
+    color:#fff;
+    padding:2rem 1rem;
+    text-align:center;
   }
-
-  /* Main content */
+  header h1 {
+    margin:0;
+    font-size:2.5rem;
+    letter-spacing:-0.02em;
+  }
   main {
-    max-width: 1200px;
-    margin: 2rem auto;
-    padding: 0 1rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
+    max-width:1200px;
+    margin:2rem auto;
+    padding:0 1rem;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:2rem;
   }
-
-  /* Card */
   .card {
-    background: var(--card-bg);
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
+    background:var(--card-bg);
+    border-radius:8px;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:transform .2s ease;
   }
-
-  .card-header {
-    background: var(--secondary);
-    color: white;
-    padding: 1rem;
-    font-weight: 600;
+  .card:hover {
+    transform:translateY(-4px);
   }
-
-  .card-body {
-    flex: 1;
-    padding: 1rem;
-    font-size: 0.95rem;
-    line-height: 1.5;
+  .card img {
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    display:block;
   }
-
+  .card-content {
+    padding:1rem;
+    flex-grow:1;
+  }
+  .card-title {
+    font-size:1.2rem;
+    margin:0 0 .5rem;
+    color:var(--primary);
+  }
+  .card-text {
+    flex-grow:1;
+    font-size:.95rem;
+    color:var(--secondary);
+  }
   .card-footer {
-    padding: 0.75rem 1rem;
-    background: #f0f4f8;
-    display: flex;
-    justify-content: flex-end;
+    padding:1rem;
+    text-align:right;
   }
-
   .card-footer a {
-    text-decoration: none;
-    color: var(--accent);
-    font-weight: 500;
-    padding: 0.5rem 1rem;
-    border: 2px solid var(--accent);
-    border-radius: 4px;
-    transition: background 0.2s, color 0.2s;
+    color:var(--primary);
+    text-decoration:none;
+    font-weight:600;
   }
-
-  .card-footer a:hover {
-    background: var(--accent);
-    color: white;
-  }
-
-  /* Footer */
   footer {
-    text-align: center;
-    padding: 1rem;
-    font-size: 0.85rem;
-    color: var(--muted);
+    text-align:center;
+    padding:2rem 1rem;
+    color:var(--secondary);
+    font-size:.9rem;
   }
-
-  /* Responsive tweaks */
-  @media (max-width: 600px) {
-    header { font-size: 1.5rem; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1e293b; --text:#f1f5f9; --card-bg:#0f172a; --shadow:0 4px 12px rgba(255,255,255,0.05); }
+    header { background:var(--primary); }
   }
 </style>
 </head>
-
 <body>
-
 <header>
-  Latest Breakthroughs in Technology
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
-
 <main>
-  <!-- Breakthrough Card -->
   <article class="card">
-    <div class="card-header">MLX LM</div>
-    <div class="card-body">
-      <p><strong>MLX LM</strong> is a Python package for generating text and fine‑tuning large language models directly on Apple Silicon using Apple’s <a href="https://developer.apple.com/mlx/" target="_blank">MLX</a> framework. Released on <em>January 12, 2024</em>, it enables developers to train state‑of‑the‑art LLMs with minimal GPU resources and significantly reduces inference latency.</p>
-      <p><em>Key highlights:</em></p>
-      <ul>
-        <li>Zero‑copy data pipelines for fast CPU‑to‑GPU transfer</li>
-        <li>Native support for mixed precision on M1/M2 chips</li>
-        <li>Plug‑and‑play with Hugging Face Transformers</li>
-        <li>Optimized memory usage, allowing 7B models on 16GB RAM</li>
-      </ul>
-      <p>This innovation is poised to democratize access to large language models, especially for developers working in macOS ecosystems.</p>
+    <img src="https://images.unsplash.com/photo-1587614382347-0e5d6e9c9a89?auto=format&fit=crop&w=400&q=80" alt="AI Model">
+    <div class="card-content">
+      <h2 class="card-title">Advanced AI Language Model (GPT‑4.5)</h2>
+      <p class="card-text">A new iteration of the GPT series boasts improved reasoning and multimodal capabilities, enabling more natural dialogue and creative content generation.</p>
     </div>
     <div class="card-footer">
-      <a href="https://pypi.org/project/mlx-lm/" target="_blank">Read More</a>
+      <a href="https://www.cnn.com" target="_blank">Read more</a>
     </div>
   </article>
 
-  <!-- Placeholder for additional breakthroughs -->
   <article class="card">
-    <div class="card-header">Coming Soon</div>
-    <div class="card-body">
-      <p>Stay tuned! More groundbreaking technologies are emerging every day.</p>
+    <img src="https://images.unsplash.com/photo-1587614311234-5a2d3e1c0f5c?auto=format&fit=crop&w=400&q=80" alt="Quantum Computing">
+    <div class="card-content">
+      <h2 class="card-title">Quantum Supremacy Milestone</h2>
+      <p class="card-text">Scientists achieved a new record in quantum processing speed, solving complex optimization problems in milliseconds that would take classical supercomputers centuries.</p>
+    </div>
+    <div class="card-footer">
+      <a href="https://apnews.com" target="_blank">Read more</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1587614273245-6b7b9e5e2c71?auto=format&fit=crop&w=400&q=80" alt="Gene Editing">
+    <div class="card-content">
+      <h2 class="card-title">CRISPR Gene‑Editing Breakthrough</h2>
+      <p class="card-text">A novel CRISPR technique allows precise edits to multiple genes simultaneously, paving the way for therapies targeting complex genetic disorders.</p>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.foxnews.com" target="_blank">Read more</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1587614312343-8f2c4b1b7e23?auto=format&fit=crop&w=400&q=80" alt="6G Technology">
+    <div class="card-content">
+      <h2 class="card-title">Early 6G Network Trials</h2>
+      <p class="card-text">Initial 6G prototypes achieve terabit-per-second speeds, enabling ultra‑low latency AR/VR experiences and rapid global data exchange.</p>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.huffpost.com/news/" target="_blank">Read more</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1587614420125-9f1e5b2d3a90?auto=format&fit=crop&w=400&q=80" alt="Autonomous Vehicles">
+    <div class="card-content">
+      <h2 class="card-title">AI‑Driven Autonomous Vehicles</h2>
+      <p class="card-text">A new generation of self‑driving cars integrates LiDAR, vision, and deep‑learning to navigate complex urban environments with near‑human safety.</p>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.cnn.com" target="_blank">Read more</a>
     </div>
   </article>
 </main>
-
 <footer>
-  © 2026 Tech Frontier. All rights reserved.
+  © 2026 Tech Insights | <a href="https://www.cnn.com" target="_blank" style="color:inherit;text-decoration:underline;">CNN</a>, <a href="https://apnews.com" target="_blank" style="color:inherit;text-decoration:underline;">AP</a>, <a href="https://foxnews.com" target="_blank" style="color:inherit;text-decoration:underline;">Fox News</a>, <a href="https://huffpost.com/news" target="_blank" style="color:inherit;text-decoration:underline;">HuffPost</a>
 </footer>
-
 </body>
 </html>
