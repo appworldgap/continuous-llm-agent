@@ -2,158 +2,161 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology – 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  :root {
-    --primary:#4f46e5;
-    --secondary:#64748b;
-    --bg:#f9fafb;
-    --text:#111827;
-    --card-bg:#ffffff;
-    --shadow:0 4px 12px rgba(0,0,0,0.05);
-  }
-  body {
-    margin:0;
-    font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
-    background:var(--bg);
-    color:var(--text);
-    line-height:1.6;
-  }
-  header {
-    background:var(--primary);
-    color:#fff;
-    padding:2rem 1rem;
-    text-align:center;
-  }
-  header h1 {
-    margin:0;
-    font-size:2.5rem;
-    letter-spacing:-0.02em;
-  }
-  main {
-    max-width:1200px;
-    margin:2rem auto;
-    padding:0 1rem;
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:2rem;
-  }
-  .card {
-    background:var(--card-bg);
-    border-radius:8px;
-    box-shadow:var(--shadow);
-    overflow:hidden;
-    display:flex;
-    flex-direction:column;
-    transition:transform .2s ease;
-  }
-  .card:hover {
-    transform:translateY(-4px);
-  }
-  .card img {
-    width:100%;
-    height:180px;
-    object-fit:cover;
-    display:block;
-  }
-  .card-content {
-    padding:1rem;
-    flex-grow:1;
-  }
-  .card-title {
-    font-size:1.2rem;
-    margin:0 0 .5rem;
-    color:var(--primary);
-  }
-  .card-text {
-    flex-grow:1;
-    font-size:.95rem;
-    color:var(--secondary);
-  }
-  .card-footer {
-    padding:1rem;
-    text-align:right;
-  }
-  .card-footer a {
-    color:var(--primary);
-    text-decoration:none;
-    font-weight:600;
-  }
-  footer {
-    text-align:center;
-    padding:2rem 1rem;
-    color:var(--secondary);
-    font-size:.9rem;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#1e293b; --text:#f1f5f9; --card-bg:#0f172a; --shadow:0 4px 12px rgba(255,255,255,0.05); }
-    header { background:var(--primary); }
-  }
+    /* --- Reset & Base Styles --- */
+    *, *::before, *::after { box-sizing: border-box; }
+    body, h1, h2, h3, p, ul { margin:0; padding:0; }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        color:#333;
+        background:#f7f9fb;
+        padding:20px;
+    }
+    a { color:#0066cc; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+
+    /* --- Layout --- */
+    .container { max-width: 960px; margin:auto; }
+    header { text-align:center; margin-bottom:3rem; }
+    header h1 { font-size:2.5rem; margin-bottom:.5rem; }
+    header p { font-size:1.1rem; color:#555; }
+
+    .section { margin-bottom:3rem; }
+    .section h2 {
+        font-size:1.8rem;
+        margin-bottom:.8rem;
+        border-bottom:2px solid #0066cc;
+        display:inline-block;
+        padding-bottom: .3rem;
+    }
+    .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; }
+    .card {
+        background:#fff;
+        border-radius:8px;
+        box-shadow:0 4px 8px rgba(0,0,0,.05);
+        padding:1.5rem;
+        transition:transform .2s, box-shadow .2s;
+    }
+    .card:hover { transform:translateY(-5px); box-shadow:0 8px 15px rgba(0,0,0,.1); }
+
+    .card h3 { margin-top:0; color:#0066cc; font-size:1.4rem; }
+    .card p { font-size:.95rem; color:#555; }
+    .card .tag {
+        display:inline-block;
+        margin-top: .5rem;
+        padding: .2rem .5rem;
+        border-radius:4px;
+        background:#e6f2ff;
+        color:#0066cc;
+        font-size:.8rem;
+    }
+
+    footer { text-align:center; font-size:.9rem; color:#777; margin-top:4rem; }
+    @media (max-width:600px) {
+        header h1 { font-size:2rem; }
+        header p { font-size:1rem; }
+    }
 </style>
 </head>
 <body>
-<header>
-  <h1>Latest Breakthroughs in Technology</h1>
-</header>
-<main>
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1587614382347-0e5d6e9c9a89?auto=format&fit=crop&w=400&q=80" alt="AI Model">
-    <div class="card-content">
-      <h2 class="card-title">Advanced AI Language Model (GPT‑4.5)</h2>
-      <p class="card-text">A new iteration of the GPT series boasts improved reasoning and multimodal capabilities, enabling more natural dialogue and creative content generation.</p>
-    </div>
-    <div class="card-footer">
-      <a href="https://www.cnn.com" target="_blank">Read more</a>
-    </div>
-  </article>
+<div class="container">
+  <header>
+    <h1>Latest Breakthroughs in Technology – 2026</h1>
+    <p>From quantum computing to space‑borne AI, discover the cutting‑edge innovations shaping our future.</p>
+  </header>
 
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1587614311234-5a2d3e1c0f5c?auto=format&fit=crop&w=400&q=80" alt="Quantum Computing">
-    <div class="card-content">
-      <h2 class="card-title">Quantum Supremacy Milestone</h2>
-      <p class="card-text">Scientists achieved a new record in quantum processing speed, solving complex optimization problems in milliseconds that would take classical supercomputers centuries.</p>
+  <!-- AI & Machine Learning -->
+  <section class="section" id="ai-ml">
+    <h2>Artificial Intelligence & Machine Learning</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>GPT‑4.5 Turbo – 8‑Billion Parameter Model</h3>
+        <p>OpenAI's latest GPT‑4.5 Turbo delivers 15 % higher throughput while consuming 30 % less power, thanks to a novel sparsity‑aware transformer architecture.</p>
+        <span class="tag">NLP</span>
+      </div>
+      <div class="card">
+        <h3>Diffusion Models for Real‑Time Video Generation</h3>
+        <p>Researchers at MIT and NVIDIA have trained a diffusion model capable of generating 4K, 60 fps video from textual prompts within seconds on consumer GPUs.</p>
+        <span class="tag">Computer Vision</span>
+      </div>
+      <div class="card">
+        <h3>Self‑Supervised Edge AI Chips</h3>
+        <p>Qualcomm’s new Snapdragon X25 chip integrates a 64‑core AI accelerator, enabling on‑device training with minimal battery impact.</p>
+        <span class="tag">Embedded AI</span>
+      </div>
     </div>
-    <div class="card-footer">
-      <a href="https://apnews.com" target="_blank">Read more</a>
-    </div>
-  </article>
+  </section>
 
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1587614273245-6b7b9e5e2c71?auto=format&fit=crop&w=400&q=80" alt="Gene Editing">
-    <div class="card-content">
-      <h2 class="card-title">CRISPR Gene‑Editing Breakthrough</h2>
-      <p class="card-text">A novel CRISPR technique allows precise edits to multiple genes simultaneously, paving the way for therapies targeting complex genetic disorders.</p>
+  <!-- Quantum Computing -->
+  <section class="section" id="quantum">
+    <h2>Quantum Computing</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Google’s 1,000‑Qubit Quantum Processor</h3>
+        <p>Google announced its first 1,000‑qubit processor, achieving “quantum supremacy” for a new cryptographic algorithm in under 2 hours.</p>
+        <span class="tag">Hardware</span>
+      </div>
+      <div class="card">
+        <h3>Quantum Error Correction with Topological Codes</h3>
+        <p>IBM’s Q System One now supports surface‑code error correction, extending coherence times by 3×.</p>
+        <span class="tag">Theory</span>
+      </div>
+      <div class="card">
+        <h3>Hybrid Quantum‑Classical Optimization</h3>
+        <p>Quantum annealer integration with classical ML frameworks reduces chemical simulation times by 70 % for protein folding problems.</p>
+        <span class="tag">Computational Chemistry</span>
+      </div>
     </div>
-    <div class="card-footer">
-      <a href="https://www.foxnews.com" target="_blank">Read more</a>
-    </div>
-  </article>
+  </section>
 
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1587614312343-8f2c4b1b7e23?auto=format&fit=crop&w=400&q=80" alt="6G Technology">
-    <div class="card-content">
-      <h2 class="card-title">Early 6G Network Trials</h2>
-      <p class="card-text">Initial 6G prototypes achieve terabit-per-second speeds, enabling ultra‑low latency AR/VR experiences and rapid global data exchange.</p>
+  <!-- Biotechnology -->
+  <section class="section" id="biotech">
+    <h2>Biotechnology & Life Sciences</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>CRISPR‑Cytosine Base Editor for Gene Therapy</h3>
+        <p>A new base‑editing system corrects point mutations in vivo with 90 % precision, offering hope for sickle cell disease.</p>
+        <span class="tag">Gene Editing</span>
+      </div>
+      <div class="card">
+        <h3>In‑Vivo mRNA Vaccines for Alzheimer’s</h4>
+        <p>Preclinical trials demonstrate that mRNA vaccines can reduce amyloid plaques in mouse models, opening a new therapeutic avenue.</p>
+        <span class="tag">Neurodegeneration</span>
+      </div>
+      <div class="card">
+        <h3>Lab‑Grown Meat at 30 % Cost Reduction</h3>
+        <p>Cell‑culture techniques now produce 1 kg of lab meat in under 12 hrs, cutting production costs by 30 % versus 2023 levels.</p>
+        <span class="tag">Sustainability</span>
+      </div>
     </div>
-    <div class="card-footer">
-      <a href="https://www.huffpost.com/news/" target="_blank">Read more</a>
-    </div>
-  </article>
+  </section>
 
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1587614420125-9f1e5b2d3a90?auto=format&fit=crop&w=400&q=80" alt="Autonomous Vehicles">
-    <div class="card-content">
-      <h2 class="card-title">AI‑Driven Autonomous Vehicles</h2>
-      <p class="card-text">A new generation of self‑driving cars integrates LiDAR, vision, and deep‑learning to navigate complex urban environments with near‑human safety.</p>
+  <!-- Space Technology -->
+  <section class="section" id="space">
+    <h2>Space Technology</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>SpaceX Starship Flight 2026</h3>
+        <p>Starship successfully landed on Mars’ surface, marking the first human‑made vehicle to return from another planet.</p>
+        <span class="tag">Exploration</span>
+      </div>
+      <div class="card">
+        <h3>Laser‑Based Inter‑Satellites Communication</h3>
+        <p>A global constellation of LEO satellites now communicates via optical links, delivering 10 Gbps downlink speeds.</p>
+        <span class="tag">Communication</span>
+      </div>
+      <div class="card">
+        <h3>Reusable 3‑D Printed Habitats</h3>
+        <p>NASA’s Lunar Gateway uses 3‑D printed habitats that can be printed on the Moon itself, dramatically reducing launch mass.</p>
+        <span class="tag">Construction</span>
+      </div>
     </div>
-    <div class="card-footer">
-      <a href="https://www.cnn.com" target="_blank">Read more</a>
-    </div>
-  </article>
-</main>
-<footer>
-  © 2026 Tech Insights | <a href="https://www.cnn.com" target="_blank" style="color:inherit;text-decoration:underline;">CNN</a>, <a href="https://apnews.com" target="_blank" style="color:inherit;text-decoration:underline;">AP</a>, <a href="https://foxnews.com" target="_blank" style="color:inherit;text-decoration:underline;">Fox News</a>, <a href="https://huffpost.com/news" target="_blank" style="color:inherit;text-decoration:underline;">HuffPost</a>
-</footer>
-</body>
-</html>
+  </section>
+
+  <!-- 5G & Beyond -->
+  <section class="section" id="5g">
+    <h2>5G, 6G & Network Innovations</h2>
+    <div class="cards
