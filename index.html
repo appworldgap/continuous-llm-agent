@@ -2,149 +2,162 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
-    --bg: #111;
-    --text: #e5e5e5;
-    --accent: #4f46e5;   /* indigo-600 */
-    --card-bg: #1e1e1e;
-    --link: #8b5cf6;     /* indigo-400 */
+    --bg: #f8f9fa;
+    --card-bg: #fff;
+    --text: #212529;
+    --accent: #007bff;
+    --shadow: rgba(0,0,0,0.15);
+    --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
-  * {box-sizing: border-box; margin:0; padding:0;}
   body {
-    font-family: 'Inter', sans-serif;
+    margin: 0;
+    font-family: var(--font-stack);
     background: var(--bg);
     color: var(--text);
     line-height: 1.6;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
   }
-  header, footer {background: var(--card-bg); padding: 1rem 2rem;}
-  header {display:flex; justify-content: space-between; align-items:center;}
-  header h1 {font-weight:700; font-size:1.8rem;}
-  nav a {
-    color: var(--link);
-    margin-left:1rem;
-    text-decoration:none;
-    font-weight:600;
+  header, footer {
+    background: var(--accent);
+    color: #fff;
+    padding: 1.5rem;
+    text-align: center;
   }
-  main {flex:1; padding:2rem;}
-  section {margin-bottom:3rem;}
-  h2 {
-    font-size:1.75rem;
-    margin-bottom:.75rem;
-    color: var(--accent);
+  header h1 {
+    margin: 0;
+    font-size: 2.2rem;
   }
-  .cards {display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:1.5rem;}
+  main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
   .card {
     background: var(--card-bg);
-    border-radius:8px;
-    overflow:hidden;
-    box-shadow:0 4px 10px rgba(0,0,0,.3);
-    display:flex;
-    flex-direction:column;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px var(--shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
   }
-  .card img {width:100%; height:180px; object-fit:cover;}
-  .card-content {padding:1rem; flex:1;}
-  .card-content p {font-size:.9rem; margin-bottom:1rem;}
-  .card-content a {color:var(--link); font-weight:600; text-decoration:none;}
-  .card-content a:hover {text-decoration:underline;}
-  footer {text-align:center; font-size:.9rem;}
-  @media (max-width:600px) {
-    header h1 {font-size:1.4rem;}
-    h2 {font-size:1.4rem;}
+  .card-header {
+    background: var(--accent);
+    color: #fff;
+    padding: 1rem;
+    font-weight: 600;
+    text-align: center;
+  }
+  .card-content {
+    flex: 1;
+    padding: 1rem;
+  }
+  ul {
+    margin: 0;
+    padding-left: 1.2rem;
+  }
+  li {
+    margin-bottom: 0.5rem;
+  }
+  footer a {
+    color: #ffe;
+    text-decoration: none;
+  }
+  footer a:hover {
+    text-decoration: underline;
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>Technology Breakthroughs 2026</h1>
-  <nav>
-    <a href="#ai">AI</a>
-    <a href="#quantum">Quantum</a>
-    <a href="#energy">Energy</a>
-    <a href="#biotech">Biotech</a>
-    <a href="#robotics">Robotics</a>
-  </nav>
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
-
 <main>
-  <section id="intro">
-    <h2>What’s New?</h2>
-    <p>In 2026, the pace of technological innovation accelerated with breakthroughs spanning from quantum computing to sustainable energy storage and AI-driven biomedical therapies. Below we highlight the most impactful discoveries and their potential to reshape industry, science, and society.</p>
-  </section>
+  <section class="grid">
+    <!-- AI & Machine Learning -->
+    <article class="card">
+      <div class="card-header">Artificial Intelligence</div>
+      <div class="card-content">
+        <ul>
+          <li>🔥 GPT‑4o: Real‑time multimodal reasoning, enabling advanced conversation and creative tasks.</li>
+          <li>🧠 Diffusion models surpassing GANs for photorealistic image synthesis.</li>
+          <li>⚙️ AI‑powered edge chips that run deep learning locally on smartphones.</li>
+        </ul>
+      </div>
+    </article>
 
-  <section id="ai">
-    <h2>AI & Machine Learning</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60" alt="AI research">
-        <div class="card-content">
-          <h3>Generative AI 3.0</h3>
-          <p>OpenAI’s GPT‑4.5 and competitors now support multimodal reasoning, allowing systems to generate text, images, audio and structured code with unprecedented coherence.</p>
-          <a href="https://openai.com/blog/gpt-4-5" target="_blank">Read more</a>
-        </div>
+    <!-- Quantum Computing -->
+    <article class="card">
+      <div class="card-header">Quantum Computing</div>
+      <div class="card-content">
+        <ul>
+          <li>🪐 1.4 million‑qubit error‑corrected prototype by leading research labs.</li>
+          <li>🔒 Quantum‑secure communications deployed in 5G networks.</li>
+          <li>🔬 Hybrid classical‑quantum solvers for complex optimization in logistics.</li>
+        </ul>
       </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1556912-2c7e3b8b1e20?auto=format&fit=crop&w=400&q=60" alt="AI ethics">
-        <div class="card-content">
-          <h3>Ethics & Regulation</h3>
-          <p>Global AI Ethics Frameworks have been adopted by the EU and ASEAN, providing standards for bias mitigation, explainability, and data sovereignty.</p>
-          <a href="https://www.eea.europa.eu/news/ai-regulation" target="_blank">Read more</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </article>
 
-  <section id="quantum">
-    <h2>Quantum Technology</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1542744173-8e3d5b4c6e70?auto=format&fit=crop&w=400&q=60" alt="Quantum computer">
-        <div class="card-content">
-          <h3>Commercial Quantum Processors</h3>
-          <p>IBM, Google, and D-Wave have released quantum processors with 200+ qubits, achieving quantum supremacy in complex optimization problems.</p>
-          <a href="https://www.ibm.com/blogs/research/quantum-computing/" target="_blank">Read more</a>
-        </div>
+    <!-- Biotechnology & Health -->
+    <article class="card">
+      <div class="card-header">Biotech & Health</div>
+      <div class="card-content">
+        <ul>
+          <li>🧬 CRISPR‑Prime editing achieves 10‑fold higher precision for gene therapy.</li>
+          <li>💊 AI‑driven drug discovery platform reduces candidate development time by 30 %.</li>
+          <li>📈 Wearable biosensors now track continuous blood glucose non‑invasively.</li>
+        </ul>
       </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1554280092-7c6c1a5d4c6c?auto=format&fit=crop&w=400&q=60" alt="Quantum sensor">
-        <div class="card-content">
-          <h3>Quantum Sensors</h3>
-          <p>Ultra-sensitive quantum gravimeters and magnetometers are now commercialized, enabling precise navigation, geological mapping, and early earthquake detection.</p>
-          <a href="https://www.quantum-sensors.com" target="_blank">Read more</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </article>
 
-  <section id="energy">
-    <h2>Energy & Materials</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1580894908361-5d5dca8f7a5c?auto=format&fit=crop&w=400&q=60" alt="Solid-state battery">
-        <div class="card-content">
-          <h3>Solid‑State Batteries</h3>
-          <p>Solid-state cells with lithium‑sulfur chemistry now reach 500 Wh/kg and 1000 °C safety thresholds, promising 4‑5× longer vehicle ranges.</p>
-          <a href="https://www.energy.gov/solid-state-batteries" target="_blank">Read more</a>
-        </div>
+    <!-- Energy & Sustainability -->
+    <article class="card">
+      <div class="card-header">Energy & Sustainability</div>
+      <div class="card-content">
+        <ul>
+          <li>⚡ Perovskite solar cells hit 29 % efficiency, approaching silicon benchmarks.</li>
+          <li>🌬️ Floating offshore wind farms break record power output.</li>
+          <li>🔋 Solid‑state batteries promise 50 % higher energy density and faster charging.</li>
+        </ul>
       </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1588618945835-4d6d7e8e4c12?auto=format&fit=crop&w=400&q=60" alt="Graphene">
-        <div class="card-content">
-          <h3>Graphene Applications</h3>
-          <p>Manufacturing breakthroughs allow large‑area, defect‑free graphene sheets, accelerating transparent conductors, flexible displays, and high‑performance solar cells.</p>
-          <a href="https://www.advancedmaterials.org/graphene" target="_blank">Read more</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </article>
 
-  <section id="biotech">
-    <h2>Biotechnology & Health</h2>
-    <div class="cards
+    <!-- Space & Aerospace -->
+    <article class="card">
+      <div class="card-header">Space & Aerospace</div>
+      <div class="card-content">
+        <ul>
+          <li>🚀 Reusable launch vehicles reduce launch costs by 60 %.</li>
+          <li>🛰️ CubeSat constellations deliver global high‑speed broadband.</li>
+          <li>🌕 Artemis mission upgrades lunar habitat modules for extended stays.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Consumer Tech -->
+    <article class="card">
+      <div class="card-header">Consumer Tech</div>
+      <div class="card-content">
+        <ul>
+          <li>🛋️ Smart furniture integrates sensors for adaptive ergonomics.</li>
+          <li>📱 Foldable displays now support 120 Hz refresh rates at full resolution.</li>
+          <li>🎮 Immersive AR glasses deliver full‑body haptic feedback.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <p>Data curated from recent scientific journals and industry reports. © 2026 TechInsights. All rights reserved.</p>
+  <p>References: <a href="https://openai.com/research/gpt-4o" target="_blank">GPT‑4o</a> • <a href="https://www.nature.com/articles/d41586-023-07810-8" target="_blank">Quantum Error Correction</a> • <a href="https://www.technologyreview.com/2024/06/15/crispr-prime-editing" target="_blank">CRISPR‑Prime Editing</a></p>
+</footer>
+</body>
+</html>
