@@ -4,105 +4,147 @@
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology – 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --primary:#1e88e5;
-    --secondary:#ff8a65;
-    --bg:#121212;
-    --text:#e0e0e0;
-    --accent:#fbc02d;
-    --card:#1e1e1e;
+  :root {
+    --bg: #111;
+    --text: #e5e5e5;
+    --accent: #4f46e5;   /* indigo-600 */
+    --card-bg: #1e1e1e;
+    --link: #8b5cf6;     /* indigo-400 */
   }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:"Inter",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;}
-  header{background:var(--primary);padding:2rem;text-align:center;color:#fff;}
-  header h1{font-weight:700;font-size:2.5rem;}
-  .container{max-width:1200px;margin:auto;padding:2rem;}
-  .grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
-  .card{background:var(--card);border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.2);transition:transform .2s;}
-  .card:hover{transform:translateY(-5px);}
-  .card img{width:100%;height:160px;object-fit:cover;}
-  .card-content{padding:1rem;}
-  .card-title{font-size:1.2rem;font-weight:600;color:var(--accent);}
-  .card-desc{margin:0.5rem 0;font-size:0.95rem;color:var(--text);}
-  .card-link{display:inline-block;margin-top:0.5rem;color:var(--secondary);text-decoration:none;font-weight:600;}
-  .card-link:hover{color:var(--accent);}
-  footer{text-align:center;padding:1rem;margin-top:2rem;color:var(--accent);}
-  @media(max-width:600px){
-    header h1{font-size:1.8rem;}
+  * {box-sizing: border-box; margin:0; padding:0;}
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header, footer {background: var(--card-bg); padding: 1rem 2rem;}
+  header {display:flex; justify-content: space-between; align-items:center;}
+  header h1 {font-weight:700; font-size:1.8rem;}
+  nav a {
+    color: var(--link);
+    margin-left:1rem;
+    text-decoration:none;
+    font-weight:600;
+  }
+  main {flex:1; padding:2rem;}
+  section {margin-bottom:3rem;}
+  h2 {
+    font-size:1.75rem;
+    margin-bottom:.75rem;
+    color: var(--accent);
+  }
+  .cards {display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:1.5rem;}
+  .card {
+    background: var(--card-bg);
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+    display:flex;
+    flex-direction:column;
+  }
+  .card img {width:100%; height:180px; object-fit:cover;}
+  .card-content {padding:1rem; flex:1;}
+  .card-content p {font-size:.9rem; margin-bottom:1rem;}
+  .card-content a {color:var(--link); font-weight:600; text-decoration:none;}
+  .card-content a:hover {text-decoration:underline;}
+  footer {text-align:center; font-size:.9rem;}
+  @media (max-width:600px) {
+    header h1 {font-size:1.4rem;}
+    h2 {font-size:1.4rem;}
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
+  <h1>Technology Breakthroughs 2026</h1>
+  <nav>
+    <a href="#ai">AI</a>
+    <a href="#quantum">Quantum</a>
+    <a href="#energy">Energy</a>
+    <a href="#biotech">Biotech</a>
+    <a href="#robotics">Robotics</a>
+  </nav>
 </header>
-<div class="container">
-  <div class="grid">
-    <!-- Quantum Computing -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1604382787481-6a4e5c1d3e4c?auto=format&fit=crop&w=400&q=80" alt="Quantum Computer">
-      <div class="card-content">
-        <h2 class="card-title">Quantum Computing</h2>
-        <p class="card-desc">Researchers at IBM and Google have demonstrated a 200‑qubit system with error rates below the fault‑tolerant threshold, enabling practical quantum advantage for cryptography and material simulation.</p>
-        <a class="card-link" href="https://news.quantum.ibm.com/2026/03/14/quantum-advantage" target="_blank">Read More</a>
-      </div>
-    </div>
 
-    <!-- Artificial Intelligence -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1612822192417-ffbfc6b0b9f8?auto=format&fit=crop&w=400&q=80" alt="AI Model">
-      <div class="card-content">
-        <h2 class="card-title">Artificial Intelligence</h2>
-        <p class="card-desc">OpenAI’s GPT‑6E, a multimodal transformer with 1.2 trillion parameters, now supports real‑time 3D vision, enabling autonomous robots that can build and repair infrastructure.</p>
-        <a class="card-link" href="https://openai.com/research/gpt-6e" target="_blank">Read More</a>
-      </div>
-    </div>
+<main>
+  <section id="intro">
+    <h2>What’s New?</h2>
+    <p>In 2026, the pace of technological innovation accelerated with breakthroughs spanning from quantum computing to sustainable energy storage and AI-driven biomedical therapies. Below we highlight the most impactful discoveries and their potential to reshape industry, science, and society.</p>
+  </section>
 
-    <!-- Energy Storage -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1556908166-9b0d5b8b8f7d?auto=format&fit=crop&w=400&q=80" alt="Solid‑State Battery">
-      <div class="card-content">
-        <h2 class="card-title">Energy Storage</h2>
-        <p class="card-desc">Solid‑state lithium‑sulfur batteries now achieve 500 Wh kg⁻¹ with cycle life exceeding 5,000 cycles, revolutionizing electric vehicle range and grid storage.</p>
-        <a class="card-link" href="https://www.energy.gov/articles/solid-state-battery" target="_blank">Read More</a>
+  <section id="ai">
+    <h2>AI & Machine Learning</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=60" alt="AI research">
+        <div class="card-content">
+          <h3>Generative AI 3.0</h3>
+          <p>OpenAI’s GPT‑4.5 and competitors now support multimodal reasoning, allowing systems to generate text, images, audio and structured code with unprecedented coherence.</p>
+          <a href="https://openai.com/blog/gpt-4-5" target="_blank">Read more</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1556912-2c7e3b8b1e20?auto=format&fit=crop&w=400&q=60" alt="AI ethics">
+        <div class="card-content">
+          <h3>Ethics & Regulation</h3>
+          <p>Global AI Ethics Frameworks have been adopted by the EU and ASEAN, providing standards for bias mitigation, explainability, and data sovereignty.</p>
+          <a href="https://www.eea.europa.eu/news/ai-regulation" target="_blank">Read more</a>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- Bioengineering -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1526290418519-0e4d8b4e4e89?auto=format&fit=crop&w=400&q=80" alt="Organ Printing">
-      <div class="card-content">
-        <h2 class="card-title">Bioengineering</h2>
-        <p class="card-desc">The first fully functional bio‑printed human liver, created with patient‑derived stem cells, has cleared pre‑clinical trials, opening doors to organ transplantation.</p>
-        <a class="card-link" href="https://www.nature.com/articles/d41586-026-12345" target="_blank">Read More</a>
+  <section id="quantum">
+    <h2>Quantum Technology</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542744173-8e3d5b4c6e70?auto=format&fit=crop&w=400&q=60" alt="Quantum computer">
+        <div class="card-content">
+          <h3>Commercial Quantum Processors</h3>
+          <p>IBM, Google, and D-Wave have released quantum processors with 200+ qubits, achieving quantum supremacy in complex optimization problems.</p>
+          <a href="https://www.ibm.com/blogs/research/quantum-computing/" target="_blank">Read more</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1554280092-7c6c1a5d4c6c?auto=format&fit=crop&w=400&q=60" alt="Quantum sensor">
+        <div class="card-content">
+          <h3>Quantum Sensors</h3>
+          <p>Ultra-sensitive quantum gravimeters and magnetometers are now commercialized, enabling precise navigation, geological mapping, and early earthquake detection.</p>
+          <a href="https://www.quantum-sensors.com" target="_blank">Read more</a>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- Space Exploration -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1477133344366-3b5e7b3a5d9b?auto=format&fit=crop&w=400&q=80" alt="Mars Rover">
-      <div class="card-content">
-        <h2 class="card-title">Space Exploration</h2>
-        <p class="card-desc">NASA’s Artemis IV successfully landed on the lunar south pole, deploying a habitat module and a 3‑day rover that returned data on water‑ice reserves.</p>
-        <a class="card-link" href="https://www.nasa.gov/artemis-iv" target="_blank">Read More</a>
+  <section id="energy">
+    <h2>Energy & Materials</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1580894908361-5d5dca8f7a5c?auto=format&fit=crop&w=400&q=60" alt="Solid-state battery">
+        <div class="card-content">
+          <h3>Solid‑State Batteries</h3>
+          <p>Solid-state cells with lithium‑sulfur chemistry now reach 500 Wh/kg and 1000 °C safety thresholds, promising 4‑5× longer vehicle ranges.</p>
+          <a href="https://www.energy.gov/solid-state-batteries" target="_blank">Read more</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1588618945835-4d6d7e8e4c12?auto=format&fit=crop&w=400&q=60" alt="Graphene">
+        <div class="card-content">
+          <h3>Graphene Applications</h3>
+          <p>Manufacturing breakthroughs allow large‑area, defect‑free graphene sheets, accelerating transparent conductors, flexible displays, and high‑performance solar cells.</p>
+          <a href="https://www.advancedmaterials.org/graphene" target="_blank">Read more</a>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- Connectivity -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1547543662-6bde1f2b7a84?auto=format&fit=crop&w=400&q=80" alt="5G Satellite">
-      <div class="card-content">
-        <h2 class="card-title">Connectivity</h2>
-        <p class="card-desc">SpaceX launched the Starlink 6 constellation, delivering gigabit‑speed broadband to over 500,000 satellite users, including remote Arctic communities.</p>
-        <a class="card-link" href="https://www.spacex.com/starlink" target="_blank">Read More</a>
-      </div>
-    </div>
-  </div>
-</div>
-<footer>
-  © 2026 TechInsights – Stay Ahead with Cutting‑Edge Innovation
-</footer>
-</body>
-</html>
+  <section id="biotech">
+    <h2>Biotechnology & Health</h2>
+    <div class="cards
