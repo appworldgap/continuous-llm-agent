@@ -5,159 +5,203 @@
 <title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  :root {
-    --bg: #f8f9fa;
-    --card-bg: #fff;
-    --text: #212529;
-    --accent: #007bff;
-    --shadow: rgba(0,0,0,0.15);
-    --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  }
-  body {
+/* --- Global Styles --- */
+body {
     margin: 0;
-    font-family: var(--font-stack);
-    background: var(--bg);
-    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
     line-height: 1.6;
-  }
-  header, footer {
-    background: var(--accent);
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+nav li a {
+    padding: .5rem .75rem;
+    border-radius: 4px;
+    transition: background .3s, color .3s;
+}
+nav li a:hover,
+nav li a:focus {
+    background: #2d3748;
     color: #fff;
-    padding: 1.5rem;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url('https://images.unsplash.com/photo-1555939594-58d7d7a2e0f3?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
     text-align: center;
-  }
-  header h1 {
-    margin: 0;
-    font-size: 2.2rem;
-  }
-  main {
+    padding: 6rem 2rem;
+}
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: .5rem;
+}
+.hero p {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* --- Main Content --- */
+main {
     max-width: 1200px;
     margin: 2rem auto;
-    padding: 0 1rem;
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-  }
-  .card {
-    background: var(--card-bg);
+    padding: 0 2rem;
+}
+section {
+    background: #fff;
     border-radius: 8px;
-    box-shadow: 0 4px 6px var(--shadow);
+    box-shadow: 0 2px 6px rgba(0,0,0,.1);
+    margin-bottom: 2rem;
     overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-  }
-  .card-header {
-    background: var(--accent);
+    transition: transform .3s;
+}
+section:hover {
+    transform: translateY(-4px);
+}
+section header {
+    background: #2d3748;
     color: #fff;
-    padding: 1rem;
-    font-weight: 600;
-    text-align: center;
-  }
-  .card-content {
-    flex: 1;
-    padding: 1rem;
-  }
-  ul {
+    padding: 1rem 1.5rem;
+}
+section header h2 {
     margin: 0;
-    padding-left: 1.2rem;
-  }
-  li {
-    margin-bottom: 0.5rem;
-  }
-  footer a {
-    color: #ffe;
-    text-decoration: none;
-  }
-  footer a:hover {
-    text-decoration: underline;
-  }
+    font-size: 1.75rem;
+}
+section .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+section .content img {
+    border-radius: 4px;
+}
+section .content p {
+    font-size: 1rem;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 1rem 2rem;
+    background: #2d3748;
+    color: #fff;
+    font-size: 0.9rem;
+}
+footer a {
+    color: #63b3ed;
+}
+@media (max-width: 768px) {
+    section .content {
+        grid-template-columns: 1fr;
+    }
+}
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-</header>
-<main>
-  <section class="grid">
-    <!-- AI & Machine Learning -->
-    <article class="card">
-      <div class="card-header">Artificial Intelligence</div>
-      <div class="card-content">
+    <nav>
+        <div class="logo">TechFrontiers</div>
         <ul>
-          <li>🔥 GPT‑4o: Real‑time multimodal reasoning, enabling advanced conversation and creative tasks.</li>
-          <li>🧠 Diffusion models surpassing GANs for photorealistic image synthesis.</li>
-          <li>⚙️ AI‑powered edge chips that run deep learning locally on smartphones.</li>
+            <li><a href="#ai">Artificial Intelligence</a></li>
+            <li><a href="#quantum">Quantum Computing</a></li>
+            <li><a href="#bio">Biotechnology</a></li>
+            <li><a href="#energy">Energy Innovation</a></li>
         </ul>
-      </div>
-    </article>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Latest Breakthroughs in Technology</h1>
+    <p>Explore the cutting‑edge discoveries shaping the future across AI, quantum, biotech, and sustainable energy.</p>
+</section>
+
+<main>
+    <!-- Artificial Intelligence -->
+    <section id="ai">
+        <header><h2>Artificial Intelligence</h2></header>
+        <div class="content">
+            <img src="https://images.unsplash.com/photo-1542744173-8f1a5b7e4b2b?auto=format&fit=crop&w=600&q=80" alt="AI">
+            <p>
+                <strong>Generative Pre‑Trained Transformers 4 (GPT‑4)</strong> has set new benchmarks in natural language understanding, enabling highly nuanced content creation and real‑time language translation. Coupled with <em>diffusion models</em>, AI now generates photorealistic images, audio, and even 3D models directly from textual prompts, accelerating design and prototyping across industries.
+            </p>
+        </div>
+    </section>
 
     <!-- Quantum Computing -->
-    <article class="card">
-      <div class="card-header">Quantum Computing</div>
-      <div class="card-content">
-        <ul>
-          <li>🪐 1.4 million‑qubit error‑corrected prototype by leading research labs.</li>
-          <li>🔒 Quantum‑secure communications deployed in 5G networks.</li>
-          <li>🔬 Hybrid classical‑quantum solvers for complex optimization in logistics.</li>
-        </ul>
-      </div>
-    </article>
+    <section id="quantum">
+        <header><h2>Quantum Computing</h2></header>
+        <div class="content">
+            <img src="https://images.unsplash.com/photo-1580281652210-0f6e0b9f1d93?auto=format&fit=crop&w=600&q=80" alt="Quantum">
+            <p>
+                <strong>5‑qubit superconducting processors</strong> from leading chip makers now achieve error‑corrected logical qubits, pushing the threshold for practical quantum advantage. This milestone paves the way for solving complex optimization problems in logistics, drug discovery, and financial modeling, with demonstrable speed‑ups over classical algorithms.
+            </p>
+        </div>
+    </section>
 
-    <!-- Biotechnology & Health -->
-    <article class="card">
-      <div class="card-header">Biotech & Health</div>
-      <div class="card-content">
-        <ul>
-          <li>🧬 CRISPR‑Prime editing achieves 10‑fold higher precision for gene therapy.</li>
-          <li>💊 AI‑driven drug discovery platform reduces candidate development time by 30 %.</li>
-          <li>📈 Wearable biosensors now track continuous blood glucose non‑invasively.</li>
-        </ul>
-      </div>
-    </article>
+    <!-- Biotechnology -->
+    <section id="bio">
+        <header><h2>Biotechnology</h2></header>
+        <div class="content">
+            <img src="https://images.unsplash.com/photo-1514981443243-4a9b8d4f1c23?auto=format&fit=crop&w=600&q=80" alt="Biotech">
+            <p>
+                <strong>CRISPR‑Prime Editor v2</strong> offers precise, base‑level editing with reduced off‑target effects, enabling safer gene therapies. Parallel advances in <em>lab‑on‑a‑chip</em> microfluidics allow rapid, high‑throughput drug screening, shortening development cycles from years to months.
+            </p>
+        </div>
+    </section>
 
-    <!-- Energy & Sustainability -->
-    <article class="card">
-      <div class="card-header">Energy & Sustainability</div>
-      <div class="card-content">
-        <ul>
-          <li>⚡ Perovskite solar cells hit 29 % efficiency, approaching silicon benchmarks.</li>
-          <li>🌬️ Floating offshore wind farms break record power output.</li>
-          <li>🔋 Solid‑state batteries promise 50 % higher energy density and faster charging.</li>
-        </ul>
-      </div>
-    </article>
-
-    <!-- Space & Aerospace -->
-    <article class="card">
-      <div class="card-header">Space & Aerospace</div>
-      <div class="card-content">
-        <ul>
-          <li>🚀 Reusable launch vehicles reduce launch costs by 60 %.</li>
-          <li>🛰️ CubeSat constellations deliver global high‑speed broadband.</li>
-          <li>🌕 Artemis mission upgrades lunar habitat modules for extended stays.</li>
-        </ul>
-      </div>
-    </article>
-
-    <!-- Consumer Tech -->
-    <article class="card">
-      <div class="card-header">Consumer Tech</div>
-      <div class="card-content">
-        <ul>
-          <li>🛋️ Smart furniture integrates sensors for adaptive ergonomics.</li>
-          <li>📱 Foldable displays now support 120 Hz refresh rates at full resolution.</li>
-          <li>🎮 Immersive AR glasses deliver full‑body haptic feedback.</li>
-        </ul>
-      </div>
-    </article>
-  </section>
+    <!-- Energy Innovation -->
+    <section id="energy">
+        <header><h2>Energy Innovation</h2></header>
+        <div class="content">
+            <img src="https://images.unsplash.com/photo-1525232978700-4bc3c5b2e5e4?auto=format&fit=crop&w=600&q=80" alt="Energy">
+            <p>
+                <strong>Solid‑state batteries</strong> with sodium‑ion chemistry now achieve energy densities exceeding 300 Wh/kg, offering safer, cheaper alternatives to lithium‑ion cells for electric vehicles and grid storage. Additionally, <em>perovskite solar cells</em> have surpassed 25% efficiency in commercial modules, bringing photovoltaic technology closer to the cost parity required for widespread deployment.
+            </p>
+        </div>
+    </section>
 </main>
+
 <footer>
-  <p>Data curated from recent scientific journals and industry reports. © 2026 TechInsights. All rights reserved.</p>
-  <p>References: <a href="https://openai.com/research/gpt-4o" target="_blank">GPT‑4o</a> • <a href="https://www.nature.com/articles/d41586-023-07810-8" target="_blank">Quantum Error Correction</a> • <a href="https://www.technologyreview.com/2024/06/15/crispr-prime-editing" target="_blank">CRISPR‑Prime Editing</a></p>
+    <p>© 2026 TechFrontiers. All rights reserved. | <a href="#">Privacy Policy</a></p>
 </footer>
 </body>
-</html>
+</
