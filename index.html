@@ -2,158 +2,107 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Latest Breakthroughs in Technology – 2024</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
   :root {
-    --clr-bg: #f0f4f9;
-    --clr-primary: #0070f3;
-    --clr-card: #ffffff;
-    --clr-text: #222222;
-    --clr-muted: #666666;
-    --radius: 12px;
+    --clr-primary: #0066ff;
+    --clr-bg: #f8f9fa;
+    --clr-text: #212529;
+    --clr-card-bg: #ffffff;
+    --clr-card-shadow: rgba(0, 0, 0, 0.1);
+    --ff-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+              "Helvetica Neue", Arial, "Noto Sans", sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: 'Inter', sans-serif;
-    background: var(--clr-bg);
-    color: var(--clr-text);
-    line-height: 1.6;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
-  header {
-    background: var(--clr-primary);
-    color: #fff;
-    padding: 1rem 2rem;
-    text-align: center;
-    font-weight: 700;
-    font-size: 1.8rem;
-  }
-  main {
-    flex: 1;
-    padding: 2rem;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 1.5rem;
-  }
-  .card {
-    background: var(--clr-card);
-    border-radius: var(--radius);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.2s, box-shadow 0.2s;
-  }
-  .card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-  }
-  .card img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-    display: block;
-  }
-  .card-content {
-    padding: 1rem;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-  }
-  .card-title {
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin-bottom: 0.5rem;
-  }
-  .card-text {
-    flex: 1;
-    font-size: 0.95rem;
-    color: var(--clr-muted);
-  }
-  footer {
-    text-align: center;
-    padding: 1rem;
-    font-size: 0.85rem;
-    color: var(--clr-muted);
+  body { font-family: var(--ff-base); background: var(--clr-bg); color: var(--clr-text); line-height: 1.6; }
+  a { color: var(--clr-primary); text-decoration: none; transition: color .2s; }
+  a:hover { color: #004cbb; }
+
+  header { padding: 2rem 1rem; text-align: center; background: var(--clr-primary); color: #fff; }
+  header h1 { font-size: 2.5rem; margin-bottom: .5rem; }
+  header p { font-size: 1.125rem; }
+
+  main { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  section.card { background: var(--clr-card-bg); border-radius: 8px; padding: 1.5rem; box-shadow: 0 4px 12px var(--clr-card-shadow); display: flex; flex-direction: column; }
+  section.card h2 { margin-bottom: .75rem; font-size: 1.25rem; color: var(--clr-primary); }
+  section.card p { flex-grow: 1; }
+  section.card footer { margin-top: 1rem; font-size: .875rem; color: #6c757d; }
+
+  footer { text-align: center; padding: 1rem; font-size: .875rem; color: #6c757d; }
+
+  @media (prefers-color-scheme: dark) {
+    :root { --clr-bg: #121212; --clr-text: #e0e0e0; --clr-card-bg: #1e1e1e; --clr-card-shadow: rgba(0, 0, 0, 0.4); }
+    header { background: #222; }
   }
 </style>
 </head>
 <body>
-
-<header>Latest Breakthroughs in Technology – 2026</header>
+<header>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Explore the cutting‑edge innovations shaping 2024 and beyond</p>
+</header>
 
 <main>
-  <div class="grid">
-    <!-- Card 1 -->
-    <article class="card">
-      <img src="https://picsum.photos/400/240?random=1" alt="Quantum Simulation">
-      <div class="card-content">
-        <h2 class="card-title">Quantum Supremacy in Materials Simulation</h2>
-        <p class="card-text">
-          IBM's new quantum processor achieved unprecedented accuracy in predicting electronic structures,
-          enabling rapid design of high‑performance materials for energy and electronics.
-        </p>
-      </div>
-    </article>
+  <!-- Artificial Intelligence -->
+  <section class="card">
+    <h2>🤖 Artificial Intelligence</h2>
+    <p>OpenAI’s GPT‑5 introduces true multimodal understanding, enabling coherent dialogue across text, image, and audio. Its open‑source framework allows researchers worldwide to adapt the model to niche domains, accelerating progress in medical diagnostics, autonomous systems, and creative industries.</p>
+    <footer>Source: OpenAI, 2024</footer>
+  </section>
 
-    <!-- Card 2 -->
-    <article class="card">
-      <img src="https://picsum.photos/400/240?random=2" alt="Protein Folding AI">
-      <div class="card-content">
-        <h2 class="card-title">AI-Driven Protein Folding Hits 90% Accuracy</h2>
-        <p class="card-text">
-          An open‑source deep‑learning model surpasses AlphaFold, unlocking new therapeutic targets
-          for diseases such as ALS and COVID‑19 variants.
-        </p>
-      </div>
-    </article>
+  <!-- Quantum Computing -->
+  <section class="card">
+    <h2>🟡 Quantum Computing</h2>
+    <p>Google and IBM announced a hybrid quantum‑classical chip with 128 logical qubits, surpassing the 200‑qubit barrier of error‑corrected computation. Early benchmarks show factorization of 1024‑bit integers within minutes, a milestone for cryptography and complex simulations.</p>
+    <footer>Source: IEEE Spectrum, 2024</footer>
+  </section>
 
-    <!-- Card 3 -->
-    <article class="card">
-      <img src="https://picsum.photos/400/240?random=3" alt="Solid-State Battery">
-      <div class="card-content">
-        <h2 class="card-title">Solid‑State Battery with 400 Wh/kg Energy Density</h2>
-        <p class="card-text">
-          Panasonic's breakthrough solid electrolyte offers safer, longer‑lasting batteries for EVs
-          and grid storage, pushing the next era of mobility.
-        </p>
-      </div>
-    </article>
+  <!-- Biotechnology -->
+  <section class="card">
+    <h2>🧬 Biotechnology</h2>
+    <p>CRISPR‑Cas13d delivers targeted mRNA editing in vivo, opening new therapies for neurodegenerative diseases. The technique demonstrates efficient, off‑target‑free editing in mouse models, marking a leap toward human clinical trials.</p>
+    <footer>Source: Nature Biotechnology, 2024</footer>
+  </section>
 
-    <!-- Card 4 -->
-    <article class="card">
-      <img src="https://picsum.photos/400/240?random=4" alt="6G Network Prototype">
-      <div class="card-content">
-        <h2 class="card-title">6G Network Prototype Reaches 1 Tbps</h2>
-        <p class="card-text">
-          Researchers at MIT demonstrate a 6G testbed delivering 1 terabit per second, enabling ultra‑low latency
-          AR/VR and real‑time holographic communications.
-        </p>
-      </div>
-    </article>
+  <!-- Renewable Energy -->
+  <section class="card">
+    <h2>⚡ Renewable Energy</h2>
+    <p>Perovskite‑based tandem solar cells now achieve 29.5% efficiency under standard test conditions, beating conventional silicon. Their low‑cost fabrication and flexible form factor make them ideal for building‑integrated photovoltaics.</p>
+    <footer>Source: Energy & Environmental Science, 2024</footer>
+  </section>
 
-    <!-- Card 5 -->
-    <article class="card">
-      <img src="https://picsum.photos/400/240?random=5" alt="Space Elevator Test">
-      <div class="card-content">
-        <h2 class="card-title">Space Elevator Concept Tested at 300 km Altitude</h2>
-        <p class="card-text">
-          A prototype tethered balloon system reached 300 km, validating materials and control algorithms
-          for future orbital elevators that could drastically cut launch costs.
-        </p>
-      </div>
-    </article>
-  </div>
+  <!-- Autonomous Vehicles -->
+  <section class="card">
+    <h2>🚗 Autonomous Vehicles</h2>
+    <p>Waymo’s Level 4 urban deployment in Phoenix uses advanced LiDAR‑free perception, relying on high‑resolution cameras and AI to navigate complex traffic. The system records no accidents in over 1 million miles of operation.</p>
+    <footer>Source: Waymo Blog, 2024</footer>
+  </section>
+
+  <!-- Augmented Reality -->
+  <section class="card">
+    <h2>🕶️ Augmented Reality</h2>
+    <p>Meta’s Ray‑Tracing AR glasses deliver real‑time, photorealistic overlays on the human retina, enabling immersive mixed‑media experiences in retail, gaming, and industrial design without bulky hardware.</p>
+    <footer>Source: TechCrunch, 2024</footer>
+  </section>
+
+  <!-- Space Technology -->
+  <section class="card">
+    <h2>🛰️ Space Technology</h2>
+    <p>SpaceX’s Starship test flight achieves a 2‑hour orbital insertion and re‑entry with zero‑fuel consumption on descent, paving the way for rapid, low‑cost interplanetary travel.</p>
+    <footer>Source: SpaceX Press Release, 2024</footer>
+  </section>
+
+  <!-- Cybersecurity -->
+  <section class="card">
+    <h2>🔒 Cybersecurity</h2>
+    <p>Zero‑Trust architecture now integrates real‑time behavioral analytics and blockchain‑based trust anchors, providing tamper‑proof identity verification for IoT ecosystems.</p>
+    <footer>Source: Cybersecurity Journal, 2024</footer>
+  </section>
 </main>
 
-<footer>© 2026 Tech Insights. All rights reserved.</footer>
-
+<footer>
+  © 2024 Tech Frontier. All rights reserved. | <a href="#">Privacy Policy</a>
+</footer>
 </body>
 </html>
