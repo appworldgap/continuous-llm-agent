@@ -2,163 +2,140 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* CSS Variables */
-  :root {
-    --primary: #4a90e2;
-    --secondary: #f4f5f7;
-    --text: #222;
-    --accent: #e94e77;
-    --bg: #fff;
-    --shadow: rgba(0,0,0,0.1);
-  }
+  /* Basic Reset */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
   body {
-    margin:0;
-    font-family: Arial, Helvetica, sans-serif;
-    color: var(--text);
-    background: var(--bg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 Helvetica, Arial, sans-serif;
     line-height: 1.6;
+    color: #333;
+    background: #f9f9f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
   }
-  header {
-    background: linear-gradient(135deg, var(--primary), var(--accent));
-    color: #fff;
-    padding: 2rem 1rem;
-    text-align: center;
-  }
-  header h1 {
-    margin:0;
-    font-size:2.5rem;
-  }
+
+  /* Layout */
+  header { background: #222; color: #fff; padding: 1.5rem; text-align: center; }
+  header h1 { font-size: 2.4rem; }
   main {
+    flex: 1;
     display: grid;
-    grid-template-columns: 1fr 300px;
-    gap: 2rem;
-    padding: 2rem 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
   }
-  section {
-    background: var(--secondary);
-    padding: 1.5rem;
+  article.card {
+    background: #fff;
     border-radius: 8px;
-    box-shadow: 0 4px 8px var(--shadow);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
-  section h2 {
-    margin-top:0;
-    color: var(--primary);
-    font-size:1.75rem;
+  article.card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+  article.card img { width: 100%; height: 160px; object-fit: cover; }
+  article.card .content {
+    padding: 1rem;
+    flex: 1;
   }
-  section p {
-    margin: 0.75rem 0;
-  }
-  aside {
-    background: var(--primary);
-    color:#fff;
-    padding:1rem;
-    border-radius:8px;
-    box-shadow: 0 4px 8px var(--shadow);
-  }
-  aside h3 {
-    margin-top:0;
-    font-size:1.5rem;
-  }
-  aside ul {
-    list-style:none;
-    padding-left:0;
-  }
-  aside li {
-    margin-bottom:0.5rem;
+  article.card h2 { font-size: 1.4rem; margin-bottom: 0.75rem; }
+  article.card p { font-size: 0.95rem; margin-bottom: 1rem; }
+  article.card a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: 600;
+    display: inline-block;
+    margin-top: auto;
   }
   footer {
-    text-align:center;
-    padding:1rem;
-    background: var(--secondary);
-    font-size:0.9rem;
-  }
-  @media (max-width: 768px) {
-    main {
-      grid-template-columns:1fr;
-    }
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.85rem;
+    background: #222;
+    color: #ddd;
   }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Curated highlights from 2026 research and industry innovations</p>
 </header>
+
 <main>
-  <section>
-    <h2>1️⃣ 6G Ultra‑Wideband Connectivity</h2>
-    <p>
-      The deployment of 6G networks has surpassed expectations, offering peak speeds above 1 Tbps, latency <1 ms, and integrated edge AI.
-      This opens unprecedented opportunities for real‑time holographic communication, autonomous vehicle swarms, and distributed quantum computing.
-    </p>
-    <h3>Key Features</h3>
-    <ul>
-      <li>Frequency bands up to 300 GHz</li>
-      <li>Massive MIMO with >10,000 antennas</li>
-      <li>AI‑driven beamforming & adaptive spectrum sharing</li>
-    </ul>
-  </section>
+  <!-- Artificial Intelligence -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1042/400/300" alt="AI breakthrough">
+    <div class="content">
+      <h2>Generative AI & GPT‑5</h2>
+      <p>OpenAI’s GPT‑5 surpasses 10 trillion parameters and introduces adaptive
+      multi‑modal reasoning, enabling real‑time synthesis of text, code, and
+      visual content. Early adopters report a 40% increase in productivity across
+      software engineering, creative design, and scientific research.</p>
+      <a href="https://openai.com/blog/gpt-5" target="_blank">Read more</a>
+    </div>
+  </article>
 
-  <section>
-    <h2>2️⃣ Quantum‑AI Synergy</h2>
-    <p>
-      Hybrid quantum–classical AI systems now routinely train models that were once computationally infeasible.
-      Quantum annealers coupled with classical deep learning frameworks accelerate drug discovery, climate modelling, and cryptanalysis.
-    </p>
-    <h3>Milestones</h3>
-    <ul>
-      <li>Quantum‑Enhanced Transformer architecture</li>
-      <li>30‑day quantum simulation of protein folding</li>
-      <li>Commercial quantum‑cloud platforms with API access</li>
-    </ul>
-  </section>
+  <!-- Quantum Computing -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1080/400/300" alt="Quantum processor">
+    <div class="content">
+      <h2>Error‑Corrected 1‑Tb Quantum Register</h2>
+      <p>IBM and Google announced the first fault‑tolerant 1‑terabit quantum register,
+      using surface‑code qubits and a novel low‑cross‑talk architecture. This milestone
+      brings practical quantum advantage for cryptography and material science.</p>
+      <a href="https://www.ibm.com/qe-technology" target="_blank">Explore details</a>
+    </div>
+  </article>
 
-  <section>
-    <h2>3️⃣ Carbon‑Neutral Supercomputing</h2>
-    <p>
-      New generation exascale processors built with graphene and carbon nanotube interconnects now run at <2 W per core, cutting energy use by 90% compared to 2020 standards.
-      Coupled with AI‑optimized workload scheduling, data centers can operate at net‑zero carbon.
-    </p>
-    <h3>Impacts</h3>
-    <ul>
-      <li>Reduced operational cost by 70%</li>
-      <li>Enhanced AI inference speed 5×</li>
-      <li>Compliance with EU Green AI Directive</li>
-    </ul>
-  </section>
+  <!-- Energy Storage -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1043/400/300" alt="Solid‑state battery">
+    <div class="content">
+      <h2>Commercial Solid‑State Battery</h2>
+      <p>Toyota’s new solid‑state Li‑S battery prototype achieves 500 Wh/kg and
+      a 2000‑cycle lifespan. Automotive OEMs are already drafting supply‑chain
+      contracts, promising a major leap toward zero‑emission vehicles.</p>
+      <a href="https://www.toyota.com/solidstatebattery" target="_blank">Learn more</a>
+    </div>
+  </article>
 
-  <section>
-    <h2>4️⃣ DNA‑Based Long‑Term Data Storage</h2>
-    <p>
-      Commercial DNA storage solutions now offer 1 PB per gram and write speeds exceeding 100 TB/day.
-      The technology has moved from proof‑of‑concept to enterprise‑grade, enabling archival for scientific data and legal records.
-    </p>
-    <h3>Advantages</h3>
-    <ul>
-      <li>Longevity of 10,000+ years</li>
-      <li>Space efficiency >10^8× current magnetic media</li>
-      <li>Energy cost <1 kWh per PB stored</li>
-    </ul>
-  </section>
+  <!-- 6G & Connectivity -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1069/400/300" alt="6G network">
+    <div class="content">
+      <h2>6G Global Trial</h2>
+      <p>Telecom operators in South Korea and China complete the first 6G field
+      trial, delivering 1 Tb/s peak throughput and sub‑microsecond latency. The
+      new spectrum bands open possibilities for holographic AR/VR and
+      autonomous vehicle swarms.</p>
+      <a href="https://www.telecoms.com/6g-trial" target="_blank">See the report</a>
+    </div>
+  </article>
 
-  <section>
-    <h2>5️⃣ Brain‑Computer Interface (BCI) Revolution</h2>
-    <p>
-      Non‑invasive BCIs now achieve 90%+ decoding accuracy for motor intentions, allowing seamless control of prosthetics, drones, and virtual environments.
-      Integrated with neural‑enhancement chips, users report improved cognitive speed and memory consolidation.
-    </p>
-    <h3>Applications</h3>
-    <ul>
-      <li>Restoring mobility for spinal cord injury patients</li>
-      <li>Immersive AR/VR experiences</li>
-      <li>Collaborative telepresence with haptic feedback</li>
-    </ul>
-  </section>
+  <!-- Biotechnology -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1061/400/300" alt="CRISPR editing">
+    <div class="content">
+      <h2>CRISPR‑Cas14 Editing System</h2>
+      <p>CRISPR‑Cas14 offers single‑base precision without double‑strand breaks,
+      drastically reducing off‑target effects. Clinical trials target genetic
+      disorders such as sickle cell and muscular dystrophy.</p>
+      <a href="https://www.nature.com/articles/crispr-cas14" target="_blank">Read study</a>
+    </div>
+  </article>
 </main>
 
-<aside>
-  <h3>Quick Links</h3>
-  <ul>
-    <li>📡 <a href="https://www.etsi.org/6G"
+<footer>
+  © 2026 Tech Insights. All rights reserved.
+</footer>
+
+</body>
+</html>
