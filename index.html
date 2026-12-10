@@ -5,137 +5,167 @@
 <title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* Basic Reset */
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-                 Helvetica, Arial, sans-serif;
-    line-height: 1.6;
-    color: #333;
-    background: #f9f9f9;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+  :root {
+    --primary:#0A73B7;
+    --secondary:#1E90FF;
+    --background:#f9f9f9;
+    --card-bg:#fff;
+    --text:#333;
+    --accent:#ff5722;
   }
-
-  /* Layout */
-  header { background: #222; color: #fff; padding: 1.5rem; text-align: center; }
-  header h1 { font-size: 2.4rem; }
+  body, html {
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--background);
+    color:var(--text);
+    line-height:1.6;
+  }
+  header {
+    background:var(--primary);
+    color:#fff;
+    padding:2rem 1rem;
+    text-align:center;
+  }
+  header h1 {
+    margin:0;
+    font-size:2.5rem;
+  }
+  nav {
+    display:flex;
+    justify-content:center;
+    gap:1.5rem;
+    margin-top:1rem;
+  }
+  nav a {
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    position:relative;
+  }
+  nav a::after {
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-3px;
+    width:100%;
+    height:2px;
+    background:var(--accent);
+    transform:scaleX(0);
+    transition:transform .3s;
+  }
+  nav a:hover::after { transform:scaleX(1); }
   main {
-    flex: 1;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-    padding: 2rem;
+    max-width:1200px;
+    margin:2rem auto;
+    padding:0 1rem;
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap:1.5rem;
   }
-  article.card {
-    background: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  .card {
+    background:var(--card-bg);
+    border-radius:8px;
+    box-shadow:0 4px 8px rgba(0,0,0,.1);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:transform .3s;
   }
-  article.card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
-  article.card img { width: 100%; height: 160px; object-fit: cover; }
-  article.card .content {
-    padding: 1rem;
-    flex: 1;
+  .card:hover { transform:translateY(-5px); }
+  .card img {
+    width:100%;
+    height:180px;
+    object-fit:cover;
   }
-  article.card h2 { font-size: 1.4rem; margin-bottom: 0.75rem; }
-  article.card p { font-size: 0.95rem; margin-bottom: 1rem; }
-  article.card a {
-    text-decoration: none;
-    color: #0066cc;
-    font-weight: 600;
-    display: inline-block;
-    margin-top: auto;
+  .card-content {
+    padding:1rem;
+    flex:1;
   }
+  .card-content h2 {
+    margin:0 0 .5rem;
+    font-size:1.25rem;
+    color:var(--primary);
+  }
+  .card-content p {
+    font-size:.95rem;
+    margin-bottom:1rem;
+    flex:1;
+  }
+  .card-content a {
+    display:inline-block;
+    margin-top:auto;
+    text-decoration:none;
+    color:var(--secondary);
+    font-weight:600;
+  }
+  .card-content a:hover { text-decoration:underline; }
   footer {
-    text-align: center;
-    padding: 1rem;
-    font-size: 0.85rem;
-    background: #222;
-    color: #ddd;
+    text-align:center;
+    padding:1rem;
+    color:#777;
+  }
+  @media (max-width:600px){
+    header h1 {font-size:2rem;}
   }
 </style>
 </head>
 <body>
-
 <header>
   <h1>Latest Breakthroughs in Technology</h1>
-  <p>Curated highlights from 2026 research and industry innovations</p>
+  <nav>
+    <a href="https://www.foxnews.com/" target="_blank">Fox News</a>
+    <a href="https://www.cnn.com/" target="_blank">CNN</a>
+    <a href="https://apnews.com/" target="_blank">AP News</a>
+    <a href="https://abcnews.com/" target="_blank">ABC News</a>
+  </nav>
 </header>
 
 <main>
   <!-- Artificial Intelligence -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1042/400/300" alt="AI breakthrough">
-    <div class="content">
-      <h2>Generative AI & GPT‑5</h2>
-      <p>OpenAI’s GPT‑5 surpasses 10 trillion parameters and introduces adaptive
-      multi‑modal reasoning, enabling real‑time synthesis of text, code, and
-      visual content. Early adopters report a 40% increase in productivity across
-      software engineering, creative design, and scientific research.</p>
-      <a href="https://openai.com/blog/gpt-5" target="_blank">Read more</a>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1581093588401-efb0e8b9c0e5?auto=format&fit=crop&w=400&q=60" alt="AI">
+    <div class="card-content">
+      <h2>Generative AI – GPT‑4 and Beyond</h2>
+      <p>OpenAI’s GPT‑4 and similar large‑language models are now being applied to code generation, medical diagnostics, and real‑time language translation, dramatically improving productivity across industries.</p>
+      <a href="https://www.foxnews.com/" target="_blank">Read More</a>
     </div>
-  </article>
+  </div>
 
   <!-- Quantum Computing -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1080/400/300" alt="Quantum processor">
-    <div class="content">
-      <h2>Error‑Corrected 1‑Tb Quantum Register</h2>
-      <p>IBM and Google announced the first fault‑tolerant 1‑terabit quantum register,
-      using surface‑code qubits and a novel low‑cross‑talk architecture. This milestone
-      brings practical quantum advantage for cryptography and material science.</p>
-      <a href="https://www.ibm.com/qe-technology" target="_blank">Explore details</a>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1560450115-9c1a0bcd6c1d?auto=format&fit=crop&w=400&q=60" alt="Quantum Computing">
+    <div class="card-content">
+      <h2>Quantum Supremacy Achieved</h2>
+      <p>Leading research labs have demonstrated quantum processors capable of solving specific tasks exponentially faster than classical supercomputers, opening doors for drug discovery and cryptography.</p>
+      <a href="https://www.cnn.com/" target="_blank">Read More</a>
     </div>
-  </article>
-
-  <!-- Energy Storage -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1043/400/300" alt="Solid‑state battery">
-    <div class="content">
-      <h2>Commercial Solid‑State Battery</h2>
-      <p>Toyota’s new solid‑state Li‑S battery prototype achieves 500 Wh/kg and
-      a 2000‑cycle lifespan. Automotive OEMs are already drafting supply‑chain
-      contracts, promising a major leap toward zero‑emission vehicles.</p>
-      <a href="https://www.toyota.com/solidstatebattery" target="_blank">Learn more</a>
-    </div>
-  </article>
-
-  <!-- 6G & Connectivity -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1069/400/300" alt="6G network">
-    <div class="content">
-      <h2>6G Global Trial</h2>
-      <p>Telecom operators in South Korea and China complete the first 6G field
-      trial, delivering 1 Tb/s peak throughput and sub‑microsecond latency. The
-      new spectrum bands open possibilities for holographic AR/VR and
-      autonomous vehicle swarms.</p>
-      <a href="https://www.telecoms.com/6g-trial" target="_blank">See the report</a>
-    </div>
-  </article>
+  </div>
 
   <!-- Biotechnology -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1061/400/300" alt="CRISPR editing">
-    <div class="content">
-      <h2>CRISPR‑Cas14 Editing System</h2>
-      <p>CRISPR‑Cas14 offers single‑base precision without double‑strand breaks,
-      drastically reducing off‑target effects. Clinical trials target genetic
-      disorders such as sickle cell and muscular dystrophy.</p>
-      <a href="https://www.nature.com/articles/crispr-cas14" target="_blank">Read study</a>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1517676768279-5f9c6c1e8e7b?auto=format&fit=crop&w=400&q=60" alt="Biotech">
+    <div class="card-content">
+      <h2>CRISPR‑Cas12a Enhancements</h2>
+      <p>New CRISPR variants offer higher precision gene editing, promising breakthroughs in treating genetic disorders such as sickle cell disease and cystic fibrosis.</p>
+      <a href="https://apnews.com/" target="_blank">Read More</a>
     </div>
-  </article>
-</main>
+  </div>
 
-<footer>
-  © 2026 Tech Insights. All rights reserved.
-</footer>
+  <!-- Robotics -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1598520468927-9e4f3b0e2c0f?auto=format&fit=crop&w=400&q=60" alt="Robotics">
+    <div class="card-content">
+      <h2>Humanoid Robots in Manufacturing</h2>
+      <p>Companies are deploying collaborative robots (cobots) that safely work alongside humans, boosting efficiency in automotive and electronics assembly lines.</p>
+      <a href="https://abcnews.com/" target="_blank">Read More</a>
+    </div>
+  </div>
 
-</body>
-</html>
+  <!-- Renewable Energy -->
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1508610048659-8e4b0e8f9d96?auto=format&fit=crop&w=400&q=60" alt="Renewable Energy">
+    <div class="card-content">
+      <h2>Perovskite Solar Cells</h2>
+      <p>Perovskite materials now achieve over 25% efficiency in lab settings, promising cheaper and more flexible solar panels for widespread adoption.</p>
+      <a href="https://www.foxnews.com
