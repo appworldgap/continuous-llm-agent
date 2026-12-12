@@ -2,124 +2,133 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026 Review</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-/* 1. Base styles */
-html { scroll-behavior: smooth; }
-body {
-  margin:0; font-family:"Inter",sans-serif; line-height:1.6; color:#f5f5f5;
-  background:#121212; min-height:100vh; display:flex; flex-direction:column;
-}
-h1,h2,h3,h4 { margin:0 0 .5rem 0; font-weight:600; color:#ffcf00; }
-a { color:#ffcf00; text-decoration:none; }
-a:hover { text-decoration:underline; }
-ul { padding-left:1.2rem; }
-
-/* 2. Layout */
-header { background:#1e1e1e; padding:1rem 2rem; }
-nav { display:flex; gap:1rem; flex-wrap:wrap; }
-main { flex:1; padding:2rem; max-width:1200px; margin:0 auto; }
-section { margin-bottom:2rem; }
-footer { background:#1e1e1e; text-align:center; padding:1rem; font-size:.9rem; }
-
-/* 3. Nav styling */
-nav a { padding:.5rem .8rem; border-radius:4px; transition:.3s; }
-nav a:hover, nav a:focus { background:#ffcf00; color:#121212; }
-
-/* 4. Cards */
-.card {
-  background:#242424; border-radius:8px; padding:1.5rem; margin-bottom:1.5rem;
-  box-shadow:0 2px 6px rgba(0,0,0,.3);
-}
-.card h3 { margin-bottom:.5rem; }
-.card p { margin:0; }
-
-/* 5. Responsive typography */
-@media (max-width: 600px) {
-  header, main, footer { padding:1rem; }
-  h1 { font-size:1.8rem; }
-}
-
-/* 6. Accent */
-.accent { color:#ffcf00; font-weight:700; }
-
-/* 7. Footer icons (simple) */
-footer svg { width:16px; height:16px; fill:#ffcf00; vertical-align:middle; margin-left:.3rem; }
+  /* Reset & base styles */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, "Helvetica Neue", sans-serif; line-height: 1.6; color: #333; background: #f8f9fa; }
+  a { color: #0066cc; text-decoration: none; transition: color .3s ease; }
+  a:hover { color: #004499; }
+  
+  /* Layout */
+  header { background: #222; color: #fff; padding: 2rem 1rem; text-align: center; }
+  header h1 { margin-bottom: 0.5rem; font-size: 2.5rem; }
+  nav { background: #f0f0f0; padding: 0.5rem 1rem; }
+  nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
+  nav li { margin: 0 1rem; }
+  main { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+  .section { margin-bottom: 3rem; }
+  .section h2 { font-size: 1.75rem; margin-bottom: 0.75rem; color: #222; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+  .card { background: #fff; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,.05); overflow: hidden; transition: transform .3s ease, box-shadow .3s ease; }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 8px 16px rgba(0,0,0,.1); }
+  .card img { width: 100%; height: 160px; object-fit: cover; }
+  .card-content { padding: 1rem; }
+  .card-content p { font-size: 0.95rem; margin-bottom: 1rem; }
+  .card-content a { font-weight: 600; }
+  footer { background: #222; color: #bbb; text-align: center; padding: 1rem; font-size: 0.9rem; }
+  
+  /* Responsive tweaks */
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    nav li { margin: 0 0.5rem; }
+  }
 </style>
 </head>
-
 <body>
 <header>
   <h1>Latest Breakthroughs in Technology</h1>
-  <nav>
-    <a href="#ai">Artificial Intelligence</a>
-    <a href="#quantum">Quantum Computing</a>
-    <a href="#energy">Energy & Materials</a>
-    <a href="#bio">Biotechnology</a>
-    <a href="#transport">Transportation</a>
-  </nav>
+  <p>Explore the cutting‑edge innovations shaping our future.</p>
 </header>
+
+<nav>
+  <ul>
+    <li><a href="#ai">Artificial Intelligence</a></li>
+    <li><a href="#quantum">Quantum Computing</a></li>
+    <li><a href="#biotech">Biotechnology</a></li>
+    <li><a href="#space">Space Tech</a></li>
+    <li><a href="#energy">Energy & Sustainability</a></li>
+  </ul>
+</nav>
 
 <main>
   <!-- AI Section -->
-  <section id="ai">
-    <h2>Artificial Intelligence & Machine Learning</h2>
-    <div class="card">
-      <h3 class="accent">GPT‑4.5 Turbo – Real‑Time Conversational AI</h3>
-      <p>OpenAI released GPT‑4.5 Turbo in early 2026, boasting a 1.4‑billion‑parameter model with real‑time multimodal inference and zero‑shot adaptation. The model powers “Meta‑Assist” platforms, enabling instant code generation, medical diagnostics, and real‑time language translation.</p>
-      <p>Read more: <a href="https://www.openai.com/blog/gpt-4-5-turbo" target="_blank">OpenAI Blog</a></p>
-    </div>
-
-    <div class="card">
-      <h3 class="accent">Self‑Training RLHF – Learning from Human Interaction</h3>
-      <p>Research from DeepMind introduced self‑training reinforcement learning with human feedback (RLHF). The approach reduces the need for curated datasets by letting agents learn through iterative human critique, cutting data labeling costs by 70%.</p>
-      <p>Read more: <a href="https://deepmind.com/blog/self-training-rlhf" target="_blank">DeepMind Blog</a></p>
+  <section class="section" id="ai">
+    <h2>Artificial Intelligence</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="https://picsum.photos/seed/ai1/400/240" alt="AI model">
+        <div class="card-content">
+          <p>Generative AI models are now producing high‑quality text, images, and audio with unprecedented realism, opening new frontiers in creative industries.</p>
+          <a href="https://example.com/ai-generative" target="_blank">Learn More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/ai2/400/240" alt="AI ethics">
+        <div class="card-content">
+          <p>Advances in explainable AI are providing clearer insights into model decisions, helping to build trust in critical systems like healthcare and finance.</p>
+          <a href="https://example.com/ai-ethics" target="_blank">Learn More</a>
+        </div>
+      </article>
     </div>
   </section>
 
-  <!-- Quantum Section -->
-  <section id="quantum">
+  <!-- Quantum Computing Section -->
+  <section class="section" id="quantum">
     <h2>Quantum Computing</h2>
-    <div class="card">
-      <h3 class="accent">IBM Q‑24 “Trent” – 200‑Qubit Processor</h3>
-      <p>IBM unveiled the Q‑24 "Trent", a 200‑qubit silicon‑based processor with error‑correction enabled at 1 % error rates, surpassing the “Quantum Advantage” threshold for complex simulations of high‑temperature superconductors.</p>
-      <p>Read more: <a href="https://www.ibm.com/qe/tech/q-24" target="_blank">IBM Quantum</a></p>
-    </div>
-
-    <div class="card">
-      <h3 class="accent">Google Sycamore‑3 – Photonic Quantum Supremacy</h3>
-      <p>Google's latest Sycamore‑3 leverages photonic qubits to achieve 1 s of coherent computation, enabling the first practical simulation of a 50‑electron molecule.</p>
-      <p>Read more: <a href="https://research.google/technology/sycamore-3" target="_blank">Google AI Blog</a></p>
-    </div>
-  </section>
-
-  <!-- Energy & Materials Section -->
-  <section id="energy">
-    <h2>Energy & Materials</h2>
-    <div class="card">
-      <h3 class="accent">Perovskite Solar Cells – 28 % Efficiency</h3>
-      <p>Researchers at MIT and a consortium of European labs achieved 28 % efficiency in perovskite solar cells using a tandem architecture with silicon, setting a new benchmark for low‑cost photovoltaics.</p>
-      <p>Read more: <a href="https://www.mit.edu/research/perovskite" target="_blank">MIT News</a></p>
-    </div>
-
-    <div class="card">
-      <h3 class="accent">Solid‑State Batteries – 10‑Year Warranty</h3>
-      <p>Solid‑state batteries from QuantumScape now deliver 10 kWh capacity and can be charged in 30 min, with an unprecedented 10‑year warranty, pushing EV range to 800 km.</p>
-      <p>Read more: <a href="https://www.quantumscape.com/solid-state-battery" target="_blank">QuantumScape Press Release</a></p>
+    <div class="cards">
+      <article class="card">
+        <img src="https://picsum.photos/seed/quantum1/400/240" alt="Quantum processor">
+        <div class="card-content">
+          <p>Quantum processors now surpass 100 qubits, bringing practical quantum advantage closer for complex optimization problems.</p>
+          <a href="https://example.com/quantum-advantage" target="_blank">Learn More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/quantum2/400/240" alt="Quantum network">
+        <div class="card-content">
+          <p>New quantum networking protocols enable secure, high‑throughput communication between distant quantum devices.</p>
+          <a href="https://example.com/quantum-networking" target="_blank">Learn More</a>
+        </div>
+      </article>
     </div>
   </section>
 
   <!-- Biotechnology Section -->
-  <section id="bio">
-    <h2>Biotechnology & Gene Editing</h2>
-    <div class="card">
-      <h3 class="accent">CRISPR‑Cas X – Off‑Target Elimination</h3>
-      <p>Biotech startup Edita Therapeutics unveiled CRISPR‑Cas X, a next‑generation editing enzyme that eliminates off‑target effects, making precise gene therapies viable for Huntington’s disease and sickle cell anemia.</p>
-      <p>Read more: <a href="https://www.edita.com/cas-x" target="_blank">Edita Therapeutics</a></p>
+  <section class="section" id="biotech">
+    <h2>Biotechnology</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="https://picsum.photos/seed/biotech1/400/240" alt="CRISPR editing">
+        <div class="card-content">
+          <p>CRISPR‑based gene editing is now delivering precise therapies for rare genetic disorders with minimal off‑target effects.</p>
+          <a href="https://example.com/crispr-therapy" target="_blank">Learn More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/biotech2/400/240" alt="Cellular agriculture">
+        <div class="card-content">
+          <p>Cell‑based meat production has achieved scalability, promising a sustainable alternative to conventional livestock.</p>
+          <a href="https://example.com/cellular-meat" target="_blank">Learn More</a>
+        </div>
+      </article>
     </div>
+  </section>
 
-    <div class="card">
-      <h3 class="accent">mRNA Vaccines – Long‑Lasting Immunity</h3>
-      <p>Pfizer and Moderna developed an mRNA platform that provides up to 24‑month protection against influenza A strains, eliminating the annual vaccine update cycle.</p>
-      <p>Read more: <a href
+  <!-- Space Technology Section -->
+  <section class="section" id="space">
+    <h2>Space Technology</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="https://picsum.photos/seed/space1/400/240" alt="Satellite constellation">
+        <div class="card-content">
+          <p>Low‑Earth‑orbit satellite constellations are delivering global high‑speed internet coverage, bridging digital divides.</p>
+          <a href="https://example.com/satellite-constellations" target="_blank">Learn More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/space2/400/240" alt="Mars rover">
+        <div class="card-content">
+          <p>Mars rovers equipped with autonomous navigation are mapping the planet’s surface in real time, accelerating planetary exploration.</p>
+          <a
