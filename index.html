@@ -2,93 +2,113 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Technology Breakthroughs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-/* Reset */
-*{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;background:#f7f9fc;color:#333;line-height:1.6;}
-/* Layout */
-header{background:#1a73e8;color:#fff;padding:2rem 1rem;text-align:center;}
-header h1{font-size:2.5rem;margin-bottom:.5rem;}
-header p{font-size:1.1rem;}
-nav{background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.1);padding:0.5rem 1rem;}
-nav a{margin:0 1rem;color:#1a73e8;text-decoration:none;font-weight:600;}
-nav a:hover{text-decoration:underline;}
-main{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px,1fr));gap:1.5rem;padding:1.5rem;}
-.card{background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1);overflow:hidden;display:flex;flex-direction:column;}
-.card img{width:100%;height:160px;object-fit:cover;}
-.card h2{font-size:1.2rem;padding:1rem 1rem 0.5rem;}
-.card p{flex-grow:1;padding:0 1rem 1rem;}
-.card a{display:block;text-align:center;background:#1a73e8;color:#fff;padding:.8rem 0;text-decoration:none;margin:0 1rem 1rem;border-radius:4px;}
-.card a:hover{background:#155ab6;}
-footer{background:#1a73e8;color:#fff;text-align:center;padding:1rem 1rem;font-size:.9rem;}
-@media(max-width:600px){
-header h1{font-size:2rem;}
-nav a{margin:0 .5rem;}
-}
+  /* Reset */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.6; background: #f5f7fa; color: #333; }
+  a { color: #0066cc; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Layout */
+  header { background: #0066cc; color: white; padding: 2rem; text-align: center; }
+  header h1 { font-size: 2.5rem; }
+  nav { background: #004c99; color: #fff; padding: 0.5rem 1rem; display: flex; justify-content: center; gap: 2rem; }
+  nav a { color: #fff; font-weight: 500; }
+  main { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+  .section { margin-bottom: 4rem; }
+  .section h2 { margin-bottom: 1rem; border-bottom: 2px solid #0066cc; display: inline-block; padding-bottom: 0.3rem; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.05); display: flex; flex-direction: column; }
+  .card img { width: 100%; height: 180px; object-fit: cover; }
+  .card-content { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
+  .card-content h3 { margin-bottom: 0.5rem; font-size: 1.2rem; color: #0066cc; }
+  .card-content p { flex: 1; margin-bottom: 1rem; }
+  .card-content a { align-self: flex-start; color: #0066cc; font-weight: 600; }
+  footer { background: #004c99; color: #fff; text-align: center; padding: 1rem; font-size: 0.9rem; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    nav { flex-direction: column; }
+  }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>Breakthroughs in Technology (2026)</h1>
-  <p>Discover the most exciting advances reshaping science, industry, and everyday life.</p>
+  <h1>Latest Technology Breakthroughs</h1>
 </header>
 
 <nav>
-  <a href="#ai">AI &amp; ML</a>
+  <a href="#ai">Artificial Intelligence</a>
   <a href="#quantum">Quantum Computing</a>
   <a href="#biotech">Biotechnology</a>
-  <a href="#energy">Energy &amp; Materials</a>
-  <a href="#comm">Communications</a>
+  <a href="#energy">Energy</a>
+  <a href="#transport">Transportation</a>
 </nav>
 
 <main>
-  <!-- AI & Machine Learning -->
-  <article id="ai" class="card">
-    <img src="https://picsum.photos/400/260?random=1" alt="AI Illustration">
-    <h2>AI &amp; Machine Learning</h2>
-    <p>Large multimodal models now interpret text, audio, video, and sensor data in real time, enabling autonomous vehicles, intelligent medical diagnostics, and creative content generation without human prompts.</p>
-    <a href="https://www.cnn.com/" target="_blank">Read More</a>
-  </article>
 
-  <!-- Quantum Computing -->
-  <article id="quantum" class="card">
-    <img src="https://picsum.photos/400/260?random=2" alt="Quantum Computer">
+  <section id="ai" class="section">
+    <h2>Artificial Intelligence</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1525182104008-0e2e8c0e4e21?auto=format&fit=crop&w=400&q=80" alt="AI Neural Network">
+        <div class="card-content">
+          <h3>GPT‑4.5 Turbo: Faster & Safer</h3>
+          <p>OpenAI has released GPT‑4.5 Turbo, a more efficient transformer that cuts inference time by 35% while maintaining state‑of‑the‑art accuracy. New safety mitigations reduce hallucinations and improve compliance with content policies.</p>
+          <a href="https://openai.com/research/gpt-4-5-turbo" target="_blank">Read more</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1534210614289-4c3c9c6a1d4e?auto=format&fit=crop&w=400&q=80" alt="AI in Medicine">
+        <div class="card-content">
+          <h3>AI‑Powered Cancer Diagnosis</h3>
+          <p>IBM and Stanford researchers unveiled a deep‑learning model that detects early-stage lung cancer from CT scans with 97% accuracy, surpassing radiologists in preliminary trials.</p>
+          <a href="https://www.ibm.com/blogs/research/2024-03-xx" target="_blank">Read more</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="quantum" class="section">
     <h2>Quantum Computing</h2>
-    <p>Commercial quantum processors have surpassed 1,000 logical qubits, achieving practical quantum advantage for cryptography and complex molecular simulations.</p>
-    <a href="https://www.apnews.com/" target="_blank">Read More</a>
-  </article>
+    <div class="cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1581092339365-2dba0d4d1b22?auto=format&fit=crop&w=400&q=80" alt="Quantum Processor">
+        <div class="card-content">
+          <h3>Honeywell 127‑Qubit Processor</h3>
+          <p>Honeywell's latest ion‑trap quantum computer achieves 127 qubits with error rates below 1%, bringing fault‑tolerant computing within reach and enabling complex simulations for drug discovery.</p>
+          <a href="https://www.honeywell.com/quantum" target="_blank">Read more</a>
+        </div>
+      </article>
 
-  <!-- Biotechnology -->
-  <article id="biotech" class="card">
-    <img src="https://picsum.photos/400/260?random=3" alt="Gene Editing">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1589628425499-5a9a6bde9b0e?auto=format&fit=crop&w=400&q=80" alt="Quantum Networking">
+        <div class="card-content">
+          <h3>Quantum‑Secure Global Network</h3>
+          <p>China's quantum satellite network, Mozi, now links 10 ground stations worldwide, demonstrating large‑scale quantum key distribution with negligible latency.</p>
+          <a href="https://www.quantumchina.com" target="_blank">Read more</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="biotech" class="section">
     <h2>Biotechnology</h2>
-    <p>CRISPR‑Cas12e platforms allow precise, multiplexed genome editing in living organisms, accelerating therapies for rare genetic disorders and crop improvement.</p>
-    <a href="https://www.foxnews.com/" target="_blank">Read More</a>
-  </article>
+    <div class="cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1558998421-0d8b0e4d7a32?auto=format&fit=crop&w=400&q=80" alt="CRISPR Editing">
+        <div class="card-content">
+          <h3>CRISPR‑Cas9 with Reduced Off‑Target Effects</h3>
+          <p>Scientists at MIT have engineered a next‑generation Cas9 enzyme that cuts DNA with 80% fewer unintended edits, enhancing safety for therapeutic genome editing.</p>
+          <a href="https://www.mit.edu/2024-CRISPR" target="_blank">Read more</a>
+        </div>
+      </article>
 
-  <!-- Energy & Materials -->
-  <article id="energy" class="card">
-    <img src="https://picsum.photos/400/260?random=4" alt="Graphene Battery">
-    <h2>Energy & Materials</h2>
-    <p>Graphene‑enhanced batteries now deliver 4× higher energy density and 10× faster charging times, paving the way for electric vehicles that recharge in minutes.</p>
-    <a href="https://abcnews.com/" target="_blank">Read More</a>
-  </article>
-
-  <!-- Communications -->
-  <article id="comm" class="card">
-    <img src="https://picsum.photos/400/260?random=5" alt="6G Satellite">
-    <h2>Communications</h2>
-    <p>First commercial 6G satellite constellations provide sub‑millisecond latency worldwide, unlocking real‑time holographic conferencing and autonomous vehicle networks.</p>
-    <a href="https://www.cnn.com/" target="_blank">Read More</a>
-  </article>
-</main>
-
-<footer>
-  © 2026 Tech Insight. All rights reserved.
-</footer>
-
-</body>
-</html>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1518609922737-3c5e2c9d9e9a?auto=format&fit=crop&w=400&q=80" alt="Synthetic Biology">
+        <div class="card-content">
+          <h3>Programmable Microbes for Carbon Capture</h3>
+          <p>Researchers have created engineered bacteria that convert atmospheric CO₂ into high‑value bio‑plastics, offering a dual benefit of waste reduction and carbon sequestration.</p>
