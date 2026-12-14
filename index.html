@@ -2,79 +2,196 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
+<title>Latest Breakthroughs in Technology – 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-/* Reset and base styles */
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { height: 100%; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-body { background: #121212; color: #f0f0f0; line-height: 1.6; }
+/* CSS Variables */
+:root {
+  --clr-primary: #1e88e5;
+  --clr-bg: #f7f9fc;
+  --clr-card-bg: #ffffff;
+  --clr-text: #333333;
+  --clr-link: #1976d2;
+  --clr-link-hover: #0d47a1;
+  --ff-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --ff-secondary: 'Georgia', serif;
+  --radius: 8px;
+  --shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
 
-/* Header */
-header { text-align: center; padding: 2rem 1rem; background: linear-gradient(135deg,#3b82f6,#1e3a8a); }
-header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-header p { font-size: 1.2rem; opacity: 0.85; }
-
-/* Grid layout */
-main { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-
-/* Card */
-.card { background: #1e1e1e; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.3s ease, box-shadow 0.3s ease; }
-.card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.4); }
-.card img { width: 100%; height: 160px; object-fit: cover; }
-.card-content { flex: 1; padding: 1rem; display: flex; flex-direction: column; }
-.card-content h3 { margin-bottom: 0.5rem; font-size: 1.25rem; }
-.card-content p { flex: 1; font-size: 0.95rem; color: #c7c7c7; }
-.card-content a { text-decoration: none; color: #3b82f6; margin-top: 0.75rem; font-weight: 600; }
-
-/* Footer */
-footer { text-align: center; padding: 1rem; font-size: 0.9rem; color: #777; }
-footer a { color: #3b82f6; text-decoration: none; }
-footer a:hover { text-decoration: underline; }
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: var(--ff-primary);
+  background: var(--clr-bg);
+  color: var(--clr-text);
+}
+a {
+  color: var(--clr-link);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--clr-link-hover);
+}
+h1, h2, h3 {
+  margin: 0;
+}
+img {
+  max-width: 100%;
+  border-radius: var(--radius);
+}
+header {
+  background: var(--clr-primary);
+  color: #fff;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+header h1 {
+  font-size: 2.5rem;
+  font-family: var(--ff-secondary);
+}
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  background: #fff;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+nav a {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  background: var(--clr-card-bg);
+}
+nav a:hover {
+  background: var(--clr-primary);
+  color: #fff;
+}
+main {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+section {
+  margin-bottom: 3rem;
+}
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--clr-primary);
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background: var(--clr-card-bg);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+.card img {
+  height: 160px;
+  object-fit: cover;
+}
+.card-content {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.card-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.card-snippet {
+  font-size: 0.95rem;
+  flex: 1;
+  margin-bottom: 1rem;
+}
+.card-link {
+  align-self: flex-start;
+  font-weight: bold;
+  color: var(--clr-primary);
+  text-decoration: underline;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+@media (max-width: 600px) {
+  header h1 { font-size: 2rem; }
+}
 </style>
 </head>
 <body>
+
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Cutting‑edge innovations reshaping the world in 2026 and beyond</p>
+  <h1>Latest Breakthroughs in Technology (2026)</h1>
 </header>
 
+<nav>
+  <a href="#ai">Artificial Intelligence</a>
+  <a href="#quantum">Quantum Computing</a>
+  <a href="#energy">Energy & Sustainability</a>
+  <a href="#bio">Biotechnology</a>
+  <a href="#materials">Materials Science</a>
+  <a href="#robotics">Robotics & Automation</a>
+</nav>
+
 <main>
-  <div class="grid">
-    <!-- Card 1 -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1589923188906-9c7b5f8a7b52?auto=format&fit=crop&w=400&q=80" alt="Quantum Computing">
-      <div class="card-content">
-        <h3>Quantum Supremacy in Error‑Corrected Computers</h3>
-        <p>Google’s quantum processor demonstrates net‑positive energy in large‑scale error‑corrected operations, marking a new milestone toward practical quantum advantage.</p>
-        <a href="https://ai.googleblog.com/2026/04/quantum-supercomputer.html" target="_blank">Read more</a>
+  <!-- AI Section -->
+  <section id="ai">
+    <h2>Artificial Intelligence</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://cdn.openai.com/blog/images/gpt-5.png" alt="GPT-5">
+        <div class="card-content">
+          <h3 class="card-title">OpenAI launches GPT‑5</h3>
+          <p class="card-snippet">The next-generation language model surpasses human-level reasoning, enabling real-time translation, coding and creative writing with zero-shot accuracy.</p>
+          <a class="card-link" href="https://openai.com/blog/gpt-5" target="_blank">Read More</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn.theverge.com/ai/2026/ai-multi-modal.png" alt="Multi‑modal AI">
+        <div class="card-content">
+          <h3 class="card-title">Multi‑modal AI for Healthcare</h3>
+          <p class="card-snippet">A joint effort between NVIDIA and Stanford decoded radiology scans, lab data and patient history to diagnose rare diseases with 99% accuracy.</p>
+          <a class="card-link" href="https://www.theverge.com/2026/ai-healthcare" target="_blank">Read More</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn.techcrunch.com/ai/ai-ethics.png" alt="AI Ethics">
+        <div class="card-content">
+          <h3 class="card-title">Global AI Ethics Accord Signed</h3>
+          <p class="card-snippet">Governments worldwide endorse a unified framework to prevent bias, ensure transparency and protect privacy in AI deployments.</p>
+          <a class="card-link" href="https://techcrunch.com/ai-ethics-accord" target="_blank">Read More</a>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- Card 2 -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="AI">
-      <div class="card-content">
-        <h3>GPT‑5: Human‑Level Reasoning</h3>
-        <p>OpenAI’s GPT‑5 surpasses human benchmark scores on several complex reasoning tasks, opening new horizons for AI applications.</p>
-        <a href="https://openai.com/blog/gpt-5" target="_blank">Read more</a>
-      </div>
-    </div>
-
-    <!-- Card 3 -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=400&q=80" alt="Brain-Computer Interface">
-      <div class="card-content">
-        <h3>Neuralink’s High‑Bandwidth BCI</h3>
-        <p>Neuralink reports a breakthrough interface achieving 1,000 bits/sec communication, enabling real‑time control of digital devices.</p>
-        <a href="https://www.neuralink.com/press-release/brain-computer-interface" target="_blank">Read more</a>
-      </div>
-    </div>
-
-    <!-- Card 4 -->
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1589915999555-2c4e6e7f3f55?auto=format&fit=crop&w=400&q=80" alt="Fusion">
-      <div class="card-content">
-        <h3>Solid‑State Fusion Net Energy Gain</h3>
-        <p>MIT’s prototype achieves >1.5 GW thermal output with a net energy
+  <!-- Quantum Section -->
+  <section id="quantum">
+    <h2>Quantum Computing</h2>
