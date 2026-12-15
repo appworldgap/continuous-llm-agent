@@ -5,193 +5,127 @@
 <title>Latest Breakthroughs in Technology – 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-/* CSS Variables */
-:root {
-  --clr-primary: #1e88e5;
-  --clr-bg: #f7f9fc;
-  --clr-card-bg: #ffffff;
-  --clr-text: #333333;
-  --clr-link: #1976d2;
-  --clr-link-hover: #0d47a1;
-  --ff-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  --ff-secondary: 'Georgia', serif;
-  --radius: 8px;
-  --shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
-
-/* Global Styles */
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-  font-family: var(--ff-primary);
-  background: var(--clr-bg);
-  color: var(--clr-text);
-}
-a {
-  color: var(--clr-link);
-  text-decoration: none;
-}
-a:hover {
-  color: var(--clr-link-hover);
-}
-h1, h2, h3 {
-  margin: 0;
-}
-img {
-  max-width: 100%;
-  border-radius: var(--radius);
-}
-header {
-  background: var(--clr-primary);
-  color: #fff;
-  padding: 2rem 1rem;
-  text-align: center;
-}
-header h1 {
-  font-size: 2.5rem;
-  font-family: var(--ff-secondary);
-}
-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  padding: 1rem;
-  background: #fff;
-  box-shadow: var(--shadow);
-  position: sticky;
-  top: 0;
-  z-index: 10;
-}
-nav a {
-  padding: 0.5rem 1rem;
-  border-radius: var(--radius);
-  background: var(--clr-card-bg);
-}
-nav a:hover {
-  background: var(--clr-primary);
-  color: #fff;
-}
-main {
-  max-width: 1200px;
-  margin: 2rem auto;
-  padding: 0 1rem;
-}
-section {
-  margin-bottom: 3rem;
-}
-section h2 {
-  font-size: 1.8rem;
-  margin-bottom: 1rem;
-  border-bottom: 2px solid var(--clr-primary);
-  display: inline-block;
-  padding-bottom: 0.3rem;
-}
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.5rem;
-}
-.card {
-  background: var(--clr-card-bg);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
-}
-.card img {
-  height: 160px;
-  object-fit: cover;
-}
-.card-content {
-  padding: 1rem;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-}
-.card-title {
-  font-size: 1.2rem;
-  margin-bottom: 0.5rem;
-}
-.card-snippet {
-  font-size: 0.95rem;
-  flex: 1;
-  margin-bottom: 1rem;
-}
-.card-link {
-  align-self: flex-start;
-  font-weight: bold;
-  color: var(--clr-primary);
-  text-decoration: underline;
-}
-footer {
-  text-align: center;
-  padding: 1rem;
-  font-size: 0.9rem;
-  color: #777;
-}
-@media (max-width: 600px) {
-  header h1 { font-size: 2rem; }
-}
+  body {
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#f8f9fa;
+    color:#212529;
+    line-height:1.6;
+  }
+  header{
+    background:#343a40;
+    color:#fff;
+    text-align:center;
+    padding:3rem 1rem;
+  }
+  header h1{
+    margin:0;
+    font-size:2.5rem;
+  }
+  main{
+    max-width:1200px;
+    margin:2rem auto;
+    padding:0 1rem;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:1.5rem;
+  }
+  .card{
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    transition:transform .2s ease,box-shadow .2s ease;
+    display:flex;
+    flex-direction:column;
+  }
+  .card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+  }
+  .card a{
+    text-decoration:none;
+    color:#212529;
+    flex-grow:1;
+    display:flex;
+    flex-direction:column;
+  }
+  .card h3{
+    margin:1rem;
+    font-size:1.25rem;
+  }
+  .card p{
+    margin:0 1rem 1rem;
+    flex-grow:1;
+  }
+  .card footer{
+    padding:0.75rem 1rem;
+    background:#f1f3f5;
+    text-align:right;
+    font-size:0.85rem;
+    color:#6c757d;
+  }
+  footer{
+    text-align:center;
+    padding:2rem 0;
+    color:#6c757d;
+  }
+  @media(max-width:500px){
+    header h1{
+      font-size:1.8rem;
+    }
+  }
 </style>
 </head>
 <body>
-
 <header>
-  <h1>Latest Breakthroughs in Technology (2026)</h1>
+  <h1>2026 Technology Breakthroughs</h1>
+  <p>Explore the most groundbreaking innovations shaping our future</p>
 </header>
 
-<nav>
-  <a href="#ai">Artificial Intelligence</a>
-  <a href="#quantum">Quantum Computing</a>
-  <a href="#energy">Energy & Sustainability</a>
-  <a href="#bio">Biotechnology</a>
-  <a href="#materials">Materials Science</a>
-  <a href="#robotics">Robotics & Automation</a>
-</nav>
-
 <main>
-  <!-- AI Section -->
-  <section id="ai">
-    <h2>Artificial Intelligence</h2>
-    <div class="card-grid">
-      <div class="card">
-        <img src="https://cdn.openai.com/blog/images/gpt-5.png" alt="GPT-5">
-        <div class="card-content">
-          <h3 class="card-title">OpenAI launches GPT‑5</h3>
-          <p class="card-snippet">The next-generation language model surpasses human-level reasoning, enabling real-time translation, coding and creative writing with zero-shot accuracy.</p>
-          <a class="card-link" href="https://openai.com/blog/gpt-5" target="_blank">Read More</a>
-        </div>
-      </div>
+  <section class="grid">
+    <!-- Card 1 -->
+    <article class="card">
+      <a href="https://www.popsci.com/technology/best-of-whats-new-2026/" target="_blank" rel="noopener">
+        <h3>The 60 Greatest Innovations of 2026</h3>
+        <p>Popular Science curates the top innovations of 2026, highlighting breakthroughs that will reshape industries and daily life.</p>
+        <footer>Read more →</footer>
+      </a>
+    </article>
 
-      <div class="card">
-        <img src="https://cdn.theverge.com/ai/2026/ai-multi-modal.png" alt="Multi‑modal AI">
-        <div class="card-content">
-          <h3 class="card-title">Multi‑modal AI for Healthcare</h3>
-          <p class="card-snippet">A joint effort between NVIDIA and Stanford decoded radiology scans, lab data and patient history to diagnose rare diseases with 99% accuracy.</p>
-          <a class="card-link" href="https://www.theverge.com/2026/ai-healthcare" target="_blank">Read More</a>
-        </div>
-      </div>
+    <!-- Card 2 -->
+    <article class="card">
+      <a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank" rel="noopener">
+        <h3>7 Breakthrough Medical Technologies</h3>
+        <p>From AI‑driven diagnostics to next‑generation gene therapies, discover the medical tech innovations revolutionizing healthcare.</p>
+        <footer>Read more →</footer>
+      </a>
+    </article>
 
-      <div class="card">
-        <img src="https://cdn.techcrunch.com/ai/ai-ethics.png" alt="AI Ethics">
-        <div class="card-content">
-          <h3 class="card-title">Global AI Ethics Accord Signed</h3>
-          <p class="card-snippet">Governments worldwide endorse a unified framework to prevent bias, ensure transparency and protect privacy in AI deployments.</p>
-          <a class="card-link" href="https://techcrunch.com/ai-ethics-accord" target="_blank">Read More</a>
-        </div>
-      </div>
-    </div>
+    <!-- Card 3 -->
+    <article class="card">
+      <a href="https://www.cas.org/resources/cas-insights/scientific-breakthroughs-2026-emerging-trends-watch" target="_blank" rel="noopener">
+        <h3>Scientific Breakthroughs: Emerging Trends 2026</h3>
+        <p>Explore how renewable energy, green tech, and quantum computing could define the next pivotal year in science.</p>
+        <footer>Read more →</footer>
+      </a>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="card">
+      <a href="https://www.sciencedaily.com/news/matter_energy/technology/" target="_blank" rel="noopener">
+        <h3>Technology News – ScienceDaily</h3>
+        <p>Stay up to date with the latest gadgets, prototypes, and research breakthroughs shaping the technology landscape.</p>
+        <footer>Read more →</footer>
+      </a>
+    </article>
   </section>
+</main>
 
-  <!-- Quantum Section -->
-  <section id="quantum">
-    <h2>Quantum Computing</h2>
+<footer>
+  &copy; 2026 Tech Breakthroughs | All rights reserved
+</footer>
+</body>
+</html>
