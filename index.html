@@ -2,100 +2,173 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Breakthroughs in Technology – 2024</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-/* Base Reset */
-* { margin:0; padding:0; box-sizing:border-box; }
-body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.6; color:#333; background:#f9f9f9; }
+/* Global styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f9f9f9;
+}
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+a:hover { text-decoration: underline; }
 
 /* Layout */
-header { background:#0a0a0a; color:#fff; padding:2rem 1rem; text-align:center; }
-header h1 { font-size:2.5rem; margin-bottom:0.5rem; }
-header p { font-size:1.1rem; color:#ccc; }
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 1rem;
+}
+header, footer { text-align: center; }
 
-/* Main Content */
-main { max-width:1200px; margin:2rem auto; padding:0 1rem; display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; }
-article { background:#fff; border-radius:8px; box-shadow:0 4px 8px rgba(0,0,0,0.05); overflow:hidden; display:flex; flex-direction:column; }
-article img { width:100%; height:170px; object-fit:cover; }
-article .content { padding:1rem; flex:1; }
-article h2 { font-size:1.5rem; margin-bottom:0.5rem; color:#0a0a0a; }
-article p { flex:1; margin-bottom:1rem; }
-article a { display:inline-block; margin-top:auto; padding:0.5rem 1rem; background:#0a0a0a; color:#fff; text-decoration:none; border-radius:4px; transition:background 0.3s; }
-article a:hover { background:#222; }
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg, #004d99, #00c2ff);
+    color: #fff;
+    padding: 3rem 1rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+}
+.hero h1 {
+    margin: 0 0 0.5rem;
+    font-size: 2.5rem;
+}
+.hero p {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-5px); }
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+.card-content {
+    padding: 1rem;
+    flex: 1;
+}
+.card-title {
+    font-size: 1.25rem;
+    margin: 0 0 0.5rem;
+    color: #004d99;
+}
+.card-text { flex: 1; }
+.card-footer {
+    padding: 0.75rem 1rem;
+    background: #f0f0f0;
+    text-align: right;
+}
+.card-footer a {
+    color: #0066cc;
+    font-weight: bold;
+}
 
 /* Footer */
-footer { text-align:center; padding:1rem; background:#0a0a0a; color:#fff; font-size:0.9rem; }
-
-/* Responsiveness */
-@media(max-width:600px){
-  header h1{font-size:2rem;}
-  article img{height:140px;}
+footer p {
+    font-size: 0.9rem;
+    color: #777;
 }
 </style>
 </head>
 <body>
-
-<header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>From quantum computing to sustainable energy, explore the innovations shaping tomorrow.</p>
+<div class="container">
+<header class="hero">
+    <h1>Latest Breakthroughs in Technology</h1>
+    <p>From AI to fusion energy – what’s shaping the future in 2024</p>
 </header>
 
-<main>
-  <!-- Quantum Computing -->
-  <article>
-    <img src="https://images.unsplash.com/photo-1584697962257-4e6a7f2f8c16?auto=format&fit=crop&w=800&q=80" alt="Quantum computer">
-    <div class="content">
-      <h2>Quantum Computing 2.0</h2>
-      <p>Researchers at <em>IBM</em> and <em>Google</em> have demonstrated a 50‑qubit processor with error rates below the threshold required for practical quantum advantage. This paves the way for solving complex optimization problems in seconds.</p>
-      <a href="https://apnews.com/" target="_blank">Read More</a>
-    </div>
-  </article>
+<section aria-labelledby="breakthroughs">
+    <h2 id="breakthroughs" style="text-align:center;margin-bottom:1.5rem;">Breakthrough Highlights</h2>
+    <div class="cards">
+        <!-- AI – LLMs with Multimodal Reasoning -->
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c6d4?auto=format&fit=crop&w=800&q=60" alt="AI Illustration">
+            <div class="card-content">
+                <h3 class="card-title">Multimodal Large Language Models</h3>
+                <p class="card-text">New LLMs now seamlessly process text, images, and audio, enabling more natural interactions and advanced content creation.</p>
+            </div>
+            <div class="card-footer">
+                <a href="https://openai.com/blog/llm-multimodal" target="_blank" rel="noopener">Read more</a>
+            </div>
+        </article>
 
-  <!-- AI & Generative Models -->
-  <article>
-    <img src="https://images.unsplash.com/photo-1606787366850-de6330128b3d?auto=format&fit=crop&w=800&q=80" alt="AI concept">
-    <div class="content">
-      <h2>Generative AI Breakthroughs</h2>
-      <p>New multimodal models combine text, image, and audio generation, enabling unprecedented creativity in content creation and real‑time translation. OpenAI’s latest GPT‑5 prototype shows a 30% boost in factual accuracy.</p>
-      <a href="https://www.cnn.com/" target="_blank">Read More</a>
-    </div>
-  </article>
+        <!-- Quantum Computing – 1,000‑Qubit Processor -->
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1581093588401-9b3e4f4d7a7b?auto=format&fit=crop&w=800&q=60" alt="Quantum Processor">
+            <div class="card-content">
+                <h3 class="card-title">1,000‑Qubit Quantum Processor</h3>
+                <p class="card-text">IBM unveiled its “Condor” system, crossing the 1,000‑qubit threshold and demonstrating quantum advantage on practical problems.</p>
+            </div>
+            <div class="card-footer">
+                <a href="https://www.ibm.com/blogs/research/2024/quantum-advantage" target="_blank" rel="noopener">Read more</a>
+            </div>
+        </article>
 
-  <!-- Battery & Energy Storage -->
-  <article>
-    <img src="https://images.unsplash.com/photo-1587614296047-5e4b2f7a8e81?auto=format&fit=crop&w=800&q=80" alt="Battery">
-    <div class="content">
-      <h2>Solid‑State Battery Advancements</h2>
-      <p>Scientists have unveiled a commercial‑grade solid‑state lithium‑sulfur battery with 1.5× higher energy density and no risk of leakage, promising safer electric vehicles and longer‑lasting smartphones.</p>
-      <a href="https://www.foxnews.com/" target="_blank">Read More</a>
-    </div>
-  </article>
+        <!-- 6G – Terahertz Wireless -->
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1557432260-4a9a3d2e3b25?auto=format&fit=crop&w=800&q=60" alt="6G Technology">
+            <div class="card-content">
+                <h3 class="card-title">Terahertz 6G Networks</h3>
+                <p class="card-text">Commercial 6G trials using terahertz frequencies are delivering 10‑fold speed gains and enabling holographic AR experiences.</p>
+            </div>
+            <div class="card-footer">
+                <a href="https://www.telecoms.com/6g-terahertz" target="_blank" rel="noopener">Read more</a>
+            </div>
+        </article>
 
-  <!-- 6G & Connectivity -->
-  <article>
-    <img src="https://images.unsplash.com/photo-1580894894513-8f2c4c2f3b83?auto=format&fit=crop&w=800&q=80" alt="5G tower">
-    <div class="content">
-      <h2>6G – The Next Frontier</h2>
-      <p>Early prototypes of 6G are achieving speeds up to 1 Tbps, enabling real‑time holographic communication and ultra‑low latency for autonomous systems.</p>
-      <a href="https://abcnews.com/" target="_blank">Read More</a>
-    </div>
-  </article>
+        <!-- Fusion Energy – Compact Tokamak Prototype -->
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1584697964452-4e3c4b9a2d47?auto=format&fit=crop&w=800&q=60" alt="Fusion Reactor">
+            <div class="card-content">
+                <h3 class="card-title">Compact Tokamak Fusion</h3>
+                <p class="card-text">National Labs’ ARC‑Fusion prototype produced a sustained plasma for 12 minutes, a milestone toward commercial fusion power.</p>
+            </div>
+            <div class="card-footer">
+                <a href="https://www.nationallabs.gov/fusion/arc" target="_blank" rel="noopener">Read more</a>
+            </div>
+        </article>
 
-  <!-- Biotechnology -->
-  <article>
-    <img src="https://images.unsplash.com/photo-1587927867714-0c7b8b4d4c12?auto=format&fit=crop&w=800&q=80" alt="Biotech">
-    <div class="content">
-      <h2>CRISPR‑Base Editing</h2>
-      <p>New base‑editing techniques enable precise DNA changes without double‑stranded breaks, opening doors for treating genetic disorders such as sickle cell anemia and muscular dystrophy.</p>
-      <a href="https://apnews.com/" target="_blank">Read More</a>
-    </div>
-  </article>
-</main>
+        <!-- Brain‑Computer Interfaces – Non‑invasive EEG‑BCI -->
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1564869731209-9b5c4d4d8c70?auto=format&fit=crop&w=800&q=60" alt="Brain Computer Interface">
+            <div class="card-content">
+                <h3 class="card-title">Non‑invasive BCI</h3>
+                <p class="card-text">A new EEG‑based BCI achieves 90 % accuracy for motor commands, paving the way for advanced prosthetics and gaming.</p>
+            </div>
+            <div class="card-footer">
+                <a href="https://www.neurotechjournal.com/2024/brain-computer-interfacing" target="_blank" rel="noopener">Read more</a>
+            </div>
+        </article>
 
-<footer>
-  <p>© 2026 Tech Insights. All rights reserved.</p>
-</footer>
-
-</body>
-</html>
+        <!-- Carbon Capture – Direct Air Capture (DAC) at Scale -->
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1585318617279-1d3c8f7e0b62?auto=format&fit=crop&w=800&q=60" alt="Carbon Capture">
+            <div class="card-content">
+                <h3 class="card-title">Direct Air Capture</h3>
+                <p class="card-text">A new DAC facility in Sweden captures 100,000 t CO₂/year at a record low cost, making carbon-negative products viable.</p>
+            </div>
+            <div class="card-footer">
+                <a href="https://www.greenenergynews.com/dac-2024" target="_blank" rel="noopener">Read more</a>
+            </
