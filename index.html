@@ -2,109 +2,100 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  /* Root variables */
-  :root {
-    --bg: #111;
-    --text: #f4f4f4;
-    --accent: #00aaff;
-    --muted: #555;
-    --card-bg: #1e1e1e;
-    --card-border: #333;
-    --link: var(--accent);
-    --header-height: 4.5rem;
-  }
+/* Base Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height:1.6; color:#333; background:#f9f9f9; }
 
-  /* Global reset */
-  *, *::before, *::after { box-sizing: border-box; }
-  body, h1, h2, h3, h4, p, ul, li, figure, figcaption {
-    margin: 0; padding: 0;
-  }
-  body { 
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    color: var(--text);
-    background: var(--bg);
-    line-height: 1.6;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
-  a { color: var(--link); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  header, footer { background: var(--card-bg); }
-  header { height: var(--header-height); display: flex; align-items: center; padding: 0 1.5rem; }
-  header h1 { font-size: clamp(1.5rem, 3vw, 2rem); }
-  nav { margin-left: auto; }
-  nav a { margin: 0 1rem; font-weight: 500; }
+/* Layout */
+header { background:#0a0a0a; color:#fff; padding:2rem 1rem; text-align:center; }
+header h1 { font-size:2.5rem; margin-bottom:0.5rem; }
+header p { font-size:1.1rem; color:#ccc; }
 
-  main { flex: 1; padding: 2rem 1.5rem; display: grid; gap: 2rem; }
-  @media(min-width: 600px) {
-    main { grid-template-columns: 1fr 3fr; }
-  }
+/* Main Content */
+main { max-width:1200px; margin:2rem auto; padding:0 1rem; display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; }
+article { background:#fff; border-radius:8px; box-shadow:0 4px 8px rgba(0,0,0,0.05); overflow:hidden; display:flex; flex-direction:column; }
+article img { width:100%; height:170px; object-fit:cover; }
+article .content { padding:1rem; flex:1; }
+article h2 { font-size:1.5rem; margin-bottom:0.5rem; color:#0a0a0a; }
+article p { flex:1; margin-bottom:1rem; }
+article a { display:inline-block; margin-top:auto; padding:0.5rem 1rem; background:#0a0a0a; color:#fff; text-decoration:none; border-radius:4px; transition:background 0.3s; }
+article a:hover { background:#222; }
 
-  .hero { grid-column: 1 / -1; text-align: center; }
-  .hero h2 { font-size: clamp(2rem, 5vw, 3rem); margin: 0.5rem 0; }
-  .hero p { color: var(--muted); font-size: clamp(1rem, 2.5vw, 1.2rem); }
+/* Footer */
+footer { text-align:center; padding:1rem; background:#0a0a0a; color:#fff; font-size:0.9rem; }
 
-  article { background: var(--card-bg); padding: 1.5rem; border: 1px solid var(--card-border); border-radius: 0.5rem; }
-  article h3 { margin-bottom: 0.75rem; font-size: clamp(1.3rem, 3vw, 1.5rem); }
-  article ul { margin: 0.5rem 0; }
-  article li { margin-bottom: 0.4rem; }
-  article .source { margin-top: 1rem; font-size: 0.85rem; color: var(--muted); }
-
-  footer { padding: 1rem 1.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
-  footer a { color: var(--link); }
+/* Responsiveness */
+@media(max-width:600px){
+  header h1{font-size:2rem;}
+  article img{height:140px;}
+}
 </style>
 </head>
 <body>
 
 <header>
-  <h1>Tech Frontier 2026</h1>
-  <nav>
-    <a href="#ai">AI</a>
-    <a href="#quantum">Quantum</a>
-    <a href="#energy">Energy</a>
-    <a href="#bio">Biotech</a>
-    <a href="#space">Space</a>
-  </nav>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>From quantum computing to sustainable energy, explore the innovations shaping tomorrow.</p>
 </header>
 
 <main>
-  <section class="hero">
-    <h2>Breakthroughs That Are Shaping Tomorrow</h2>
-    <p>From quantum processors to solid‑state batteries, discover the technologies that are redefining limits in 2026.</p>
-  </section>
-
-  <!-- AI Section -->
-  <article id="ai">
-    <h3>Artificial Intelligence – GPT‑5 & Beyond</h3>
-    <ul>
-      <li><strong>GPT‑5 Launch (2024):</strong> 30B‑parameter model with 90% less compute than GPT‑4, enabling real‑time multimodal reasoning.</li>
-      <li><strong>Edge AI Chips:</strong> NVIDIA and Intel release 1.5× faster inference GPUs powered by new Tensor Core architecture.</li>
-      <li><strong>Federated Learning Standards:</strong> OpenAI & Google publish “FedLearn 2.0”, allowing millions of devices to train models without sharing raw data.</li>
-    </ul>
-    <p class="source">Sources: <a href="https://openai.com/research/gpt-5" target="_blank">OpenAI</a>, <a href="https://www.nvidia.com/en-us/research/edge-ai" target="_blank">NVIDIA</a></p>
+  <!-- Quantum Computing -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1584697962257-4e6a7f2f8c16?auto=format&fit=crop&w=800&q=80" alt="Quantum computer">
+    <div class="content">
+      <h2>Quantum Computing 2.0</h2>
+      <p>Researchers at <em>IBM</em> and <em>Google</em> have demonstrated a 50‑qubit processor with error rates below the threshold required for practical quantum advantage. This paves the way for solving complex optimization problems in seconds.</p>
+      <a href="https://apnews.com/" target="_blank">Read More</a>
+    </div>
   </article>
 
-  <!-- Quantum Section -->
-  <article id="quantum">
-    <h3>Quantum Computing – From Bench to Cloud</h3>
-    <ul>
-      <li><strong>IBM Quantum Condor (2025):</strong> 1,000‑qubit processor with 99.9% error suppression via topological encoding.</li>
-      <li><strong>Google Sycamore 2.0:</strong> Achieves 300 qubits with 99.99% gate fidelity, completing a 50‑qubit quantum advantage benchmark.</li>
-      <li><strong>Commercial Quantum‑as‑a‑Service:</strong> Amazon Braket expands to support hybrid quantum‑classical workflows for pharmaceutical optimization.</li>
-    </ul>
-    <p class="source">Sources: <a href="https://www.ibm.com/quantum-computing/condor" target="_blank">IBM</a>, <a href="https://research.google/quantum" target="_blank">Google</a></p>
+  <!-- AI & Generative Models -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1606787366850-de6330128b3d?auto=format&fit=crop&w=800&q=80" alt="AI concept">
+    <div class="content">
+      <h2>Generative AI Breakthroughs</h2>
+      <p>New multimodal models combine text, image, and audio generation, enabling unprecedented creativity in content creation and real‑time translation. OpenAI’s latest GPT‑5 prototype shows a 30% boost in factual accuracy.</p>
+      <a href="https://www.cnn.com/" target="_blank">Read More</a>
+    </div>
   </article>
 
-  <!-- Energy Section -->
-  <article id="energy">
-    <h3>Energy – Solid‑State Batteries & Perovskite Solar Cells</h3>
-    <ul>
-      <li><strong>Solid‑State Battery (2025):</strong> Toyota releases a 250 Wh/kg Li‑S battery, doubling energy density and cutting charging time to 10 min.</li>
-      <li><strong>Perovskite Tandem Solar Cells (2026):</strong> Achieve 33% efficiency with >20 years of stability, surpassing crystalline silicon.</li>
-      <li><strong>Green Hydrogen Scaling:</strong> Siemens Energy rolls out a 10 MW electrolyzer network in Europe, cutting production cost to <$2/kg.</li>
-    </ul>
-    <p class="source">Sources: <a href="https://www.toyota-technology.com/solidstate" target="_blank">Toyota</a>,
+  <!-- Battery & Energy Storage -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1587614296047-5e4b2f7a8e81?auto=format&fit=crop&w=800&q=80" alt="Battery">
+    <div class="content">
+      <h2>Solid‑State Battery Advancements</h2>
+      <p>Scientists have unveiled a commercial‑grade solid‑state lithium‑sulfur battery with 1.5× higher energy density and no risk of leakage, promising safer electric vehicles and longer‑lasting smartphones.</p>
+      <a href="https://www.foxnews.com/" target="_blank">Read More</a>
+    </div>
+  </article>
+
+  <!-- 6G & Connectivity -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1580894894513-8f2c4c2f3b83?auto=format&fit=crop&w=800&q=80" alt="5G tower">
+    <div class="content">
+      <h2>6G – The Next Frontier</h2>
+      <p>Early prototypes of 6G are achieving speeds up to 1 Tbps, enabling real‑time holographic communication and ultra‑low latency for autonomous systems.</p>
+      <a href="https://abcnews.com/" target="_blank">Read More</a>
+    </div>
+  </article>
+
+  <!-- Biotechnology -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1587927867714-0c7b8b4d4c12?auto=format&fit=crop&w=800&q=80" alt="Biotech">
+    <div class="content">
+      <h2>CRISPR‑Base Editing</h2>
+      <p>New base‑editing techniques enable precise DNA changes without double‑stranded breaks, opening doors for treating genetic disorders such as sickle cell anemia and muscular dystrophy.</p>
+      <a href="https://apnews.com/" target="_blank">Read More</a>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <p>© 2026 Tech Insights. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
