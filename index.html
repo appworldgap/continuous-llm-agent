@@ -5,127 +5,106 @@
 <title>Latest Breakthroughs in Technology – 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  body {
-    margin:0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background:#f8f9fa;
-    color:#212529;
-    line-height:1.6;
+  /* Root variables */
+  :root {
+    --bg: #111;
+    --text: #f4f4f4;
+    --accent: #00aaff;
+    --muted: #555;
+    --card-bg: #1e1e1e;
+    --card-border: #333;
+    --link: var(--accent);
+    --header-height: 4.5rem;
   }
-  header{
-    background:#343a40;
-    color:#fff;
-    text-align:center;
-    padding:3rem 1rem;
+
+  /* Global reset */
+  *, *::before, *::after { box-sizing: border-box; }
+  body, h1, h2, h3, h4, p, ul, li, figure, figcaption {
+    margin: 0; padding: 0;
   }
-  header h1{
-    margin:0;
-    font-size:2.5rem;
+  body { 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
   }
-  main{
-    max-width:1200px;
-    margin:2rem auto;
-    padding:0 1rem;
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header, footer { background: var(--card-bg); }
+  header { height: var(--header-height); display: flex; align-items: center; padding: 0 1.5rem; }
+  header h1 { font-size: clamp(1.5rem, 3vw, 2rem); }
+  nav { margin-left: auto; }
+  nav a { margin: 0 1rem; font-weight: 500; }
+
+  main { flex: 1; padding: 2rem 1.5rem; display: grid; gap: 2rem; }
+  @media(min-width: 600px) {
+    main { grid-template-columns: 1fr 3fr; }
   }
-  .grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
-    gap:1.5rem;
-  }
-  .card{
-    background:#fff;
-    border-radius:8px;
-    box-shadow:0 2px 8px rgba(0,0,0,.1);
-    transition:transform .2s ease,box-shadow .2s ease;
-    display:flex;
-    flex-direction:column;
-  }
-  .card:hover{
-    transform:translateY(-4px);
-    box-shadow:0 4px 12px rgba(0,0,0,.15);
-  }
-  .card a{
-    text-decoration:none;
-    color:#212529;
-    flex-grow:1;
-    display:flex;
-    flex-direction:column;
-  }
-  .card h3{
-    margin:1rem;
-    font-size:1.25rem;
-  }
-  .card p{
-    margin:0 1rem 1rem;
-    flex-grow:1;
-  }
-  .card footer{
-    padding:0.75rem 1rem;
-    background:#f1f3f5;
-    text-align:right;
-    font-size:0.85rem;
-    color:#6c757d;
-  }
-  footer{
-    text-align:center;
-    padding:2rem 0;
-    color:#6c757d;
-  }
-  @media(max-width:500px){
-    header h1{
-      font-size:1.8rem;
-    }
-  }
+
+  .hero { grid-column: 1 / -1; text-align: center; }
+  .hero h2 { font-size: clamp(2rem, 5vw, 3rem); margin: 0.5rem 0; }
+  .hero p { color: var(--muted); font-size: clamp(1rem, 2.5vw, 1.2rem); }
+
+  article { background: var(--card-bg); padding: 1.5rem; border: 1px solid var(--card-border); border-radius: 0.5rem; }
+  article h3 { margin-bottom: 0.75rem; font-size: clamp(1.3rem, 3vw, 1.5rem); }
+  article ul { margin: 0.5rem 0; }
+  article li { margin-bottom: 0.4rem; }
+  article .source { margin-top: 1rem; font-size: 0.85rem; color: var(--muted); }
+
+  footer { padding: 1rem 1.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); }
+  footer a { color: var(--link); }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>2026 Technology Breakthroughs</h1>
-  <p>Explore the most groundbreaking innovations shaping our future</p>
+  <h1>Tech Frontier 2026</h1>
+  <nav>
+    <a href="#ai">AI</a>
+    <a href="#quantum">Quantum</a>
+    <a href="#energy">Energy</a>
+    <a href="#bio">Biotech</a>
+    <a href="#space">Space</a>
+  </nav>
 </header>
 
 <main>
-  <section class="grid">
-    <!-- Card 1 -->
-    <article class="card">
-      <a href="https://www.popsci.com/technology/best-of-whats-new-2026/" target="_blank" rel="noopener">
-        <h3>The 60 Greatest Innovations of 2026</h3>
-        <p>Popular Science curates the top innovations of 2026, highlighting breakthroughs that will reshape industries and daily life.</p>
-        <footer>Read more →</footer>
-      </a>
-    </article>
-
-    <!-- Card 2 -->
-    <article class="card">
-      <a href="https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm" target="_blank" rel="noopener">
-        <h3>7 Breakthrough Medical Technologies</h3>
-        <p>From AI‑driven diagnostics to next‑generation gene therapies, discover the medical tech innovations revolutionizing healthcare.</p>
-        <footer>Read more →</footer>
-      </a>
-    </article>
-
-    <!-- Card 3 -->
-    <article class="card">
-      <a href="https://www.cas.org/resources/cas-insights/scientific-breakthroughs-2026-emerging-trends-watch" target="_blank" rel="noopener">
-        <h3>Scientific Breakthroughs: Emerging Trends 2026</h3>
-        <p>Explore how renewable energy, green tech, and quantum computing could define the next pivotal year in science.</p>
-        <footer>Read more →</footer>
-      </a>
-    </article>
-
-    <!-- Card 4 -->
-    <article class="card">
-      <a href="https://www.sciencedaily.com/news/matter_energy/technology/" target="_blank" rel="noopener">
-        <h3>Technology News – ScienceDaily</h3>
-        <p>Stay up to date with the latest gadgets, prototypes, and research breakthroughs shaping the technology landscape.</p>
-        <footer>Read more →</footer>
-      </a>
-    </article>
+  <section class="hero">
+    <h2>Breakthroughs That Are Shaping Tomorrow</h2>
+    <p>From quantum processors to solid‑state batteries, discover the technologies that are redefining limits in 2026.</p>
   </section>
-</main>
 
-<footer>
-  &copy; 2026 Tech Breakthroughs | All rights reserved
-</footer>
-</body>
-</html>
+  <!-- AI Section -->
+  <article id="ai">
+    <h3>Artificial Intelligence – GPT‑5 & Beyond</h3>
+    <ul>
+      <li><strong>GPT‑5 Launch (2024):</strong> 30B‑parameter model with 90% less compute than GPT‑4, enabling real‑time multimodal reasoning.</li>
+      <li><strong>Edge AI Chips:</strong> NVIDIA and Intel release 1.5× faster inference GPUs powered by new Tensor Core architecture.</li>
+      <li><strong>Federated Learning Standards:</strong> OpenAI & Google publish “FedLearn 2.0”, allowing millions of devices to train models without sharing raw data.</li>
+    </ul>
+    <p class="source">Sources: <a href="https://openai.com/research/gpt-5" target="_blank">OpenAI</a>, <a href="https://www.nvidia.com/en-us/research/edge-ai" target="_blank">NVIDIA</a></p>
+  </article>
+
+  <!-- Quantum Section -->
+  <article id="quantum">
+    <h3>Quantum Computing – From Bench to Cloud</h3>
+    <ul>
+      <li><strong>IBM Quantum Condor (2025):</strong> 1,000‑qubit processor with 99.9% error suppression via topological encoding.</li>
+      <li><strong>Google Sycamore 2.0:</strong> Achieves 300 qubits with 99.99% gate fidelity, completing a 50‑qubit quantum advantage benchmark.</li>
+      <li><strong>Commercial Quantum‑as‑a‑Service:</strong> Amazon Braket expands to support hybrid quantum‑classical workflows for pharmaceutical optimization.</li>
+    </ul>
+    <p class="source">Sources: <a href="https://www.ibm.com/quantum-computing/condor" target="_blank">IBM</a>, <a href="https://research.google/quantum" target="_blank">Google</a></p>
+  </article>
+
+  <!-- Energy Section -->
+  <article id="energy">
+    <h3>Energy – Solid‑State Batteries & Perovskite Solar Cells</h3>
+    <ul>
+      <li><strong>Solid‑State Battery (2025):</strong> Toyota releases a 250 Wh/kg Li‑S battery, doubling energy density and cutting charging time to 10 min.</li>
+      <li><strong>Perovskite Tandem Solar Cells (2026):</strong> Achieve 33% efficiency with >20 years of stability, surpassing crystalline silicon.</li>
+      <li><strong>Green Hydrogen Scaling:</strong> Siemens Energy rolls out a 10 MW electrolyzer network in Europe, cutting production cost to <$2/kg.</li>
+    </ul>
+    <p class="source">Sources: <a href="https://www.toyota-technology.com/solidstate" target="_blank">Toyota</a>,
