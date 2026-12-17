@@ -2,173 +2,126 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2024</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-/* Global styles */
-body {
-    margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-    color: #333;
-    background: #f9f9f9;
-}
-a {
-    color: #0066cc;
-    text-decoration: none;
-}
-a:hover { text-decoration: underline; }
+  /* Global Resets */
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; background:#f5f6f7; color:#333; }
+  a { color:#0066cc; text-decoration:none; }
+  a:hover { text-decoration:underline; }
 
-/* Layout */
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 2rem 1rem;
-}
-header, footer { text-align: center; }
+  /* Layout */
+  header, footer { background:#222; color:#fff; text-align:center; padding:2rem 1rem; }
+  header h1 { margin:0; font-size:2.5rem; }
+  nav { margin-top:1rem; }
+  nav a { margin:0 1rem; color:#fff; }
+  main { max-width:1200px; margin:auto; padding:2rem 1rem; }
+  .section { margin-bottom:3rem; }
+  .section h2 { margin-bottom:0.75rem; color:#222; }
+  .card-grid { display:grid; grid-template-columns: repeat(auto-fill,minmax(280px,1fr)); gap:1.5rem; }
 
-/* Hero section */
-.hero {
-    background: linear-gradient(135deg, #004d99, #00c2ff);
-    color: #fff;
-    padding: 3rem 1rem;
-    margin-bottom: 2rem;
-    border-radius: 8px;
-}
-.hero h1 {
-    margin: 0 0 0.5rem;
-    font-size: 2.5rem;
-}
-.hero p {
-    margin: 0;
-    font-size: 1.2rem;
-}
+  /* Card Styles */
+  .card { background:#fff; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.1); overflow:hidden; display:flex; flex-direction:column; }
+  .card img { width:100%; height:160px; object-fit:cover; }
+  .card-body { padding:1rem; flex-grow:1; display:flex; flex-direction:column; }
+  .card-body p { flex-grow:1; }
+  .card-footer { padding:1rem; text-align:right; }
 
-/* Cards */
-.cards {
-    display: grid;
-    gap: 1.5rem;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-}
-.card {
-    background: #fff;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.2s;
-}
-.card:hover { transform: translateY(-5px); }
-.card img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-}
-.card-content {
-    padding: 1rem;
-    flex: 1;
-}
-.card-title {
-    font-size: 1.25rem;
-    margin: 0 0 0.5rem;
-    color: #004d99;
-}
-.card-text { flex: 1; }
-.card-footer {
-    padding: 0.75rem 1rem;
-    background: #f0f0f0;
-    text-align: right;
-}
-.card-footer a {
-    color: #0066cc;
-    font-weight: bold;
-}
+  /* Footer */
+  footer p { margin:0; font-size:0.9rem; }
 
-/* Footer */
-footer p {
-    font-size: 0.9rem;
-    color: #777;
-}
+  /* Responsive */
+  @media (max-width: 600px) {
+    header h1 { font-size:2rem; }
+  }
 </style>
 </head>
 <body>
-<div class="container">
-<header class="hero">
-    <h1>Latest Breakthroughs in Technology</h1>
-    <p>From AI to fusion energy – what’s shaping the future in 2024</p>
+
+<header>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <nav>
+    <a href="#ai">AI</a>
+    <a href="#quantum">Quantum</a>
+    <a href="#6g">6G</a>
+    <a href="#energy">Energy</a>
+    <a href="#bio">Biotech</a>
+  </nav>
 </header>
 
-<section aria-labelledby="breakthroughs">
-    <h2 id="breakthroughs" style="text-align:center;margin-bottom:1.5rem;">Breakthrough Highlights</h2>
-    <div class="cards">
-        <!-- AI – LLMs with Multimodal Reasoning -->
-        <article class="card">
-            <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c6d4?auto=format&fit=crop&w=800&q=60" alt="AI Illustration">
-            <div class="card-content">
-                <h3 class="card-title">Multimodal Large Language Models</h3>
-                <p class="card-text">New LLMs now seamlessly process text, images, and audio, enabling more natural interactions and advanced content creation.</p>
-            </div>
-            <div class="card-footer">
-                <a href="https://openai.com/blog/llm-multimodal" target="_blank" rel="noopener">Read more</a>
-            </div>
-        </article>
+<main>
+  <section id="ai" class="section">
+    <h2>Generative AI & LLMs</h2>
+    <p>
+      In 2024, generative models have transcended text and image generation, venturing into multimodal synthesis and real‑time interactive applications. New architectures reduce token‑level latency by 70%, enabling seamless conversational agents for healthcare, design, and education. Open-source releases are democratizing access, while rigorous safety benchmarks are guiding responsible deployment.
+    </p>
+  </section>
 
-        <!-- Quantum Computing – 1,000‑Qubit Processor -->
-        <article class="card">
-            <img src="https://images.unsplash.com/photo-1581093588401-9b3e4f4d7a7b?auto=format&fit=crop&w=800&q=60" alt="Quantum Processor">
-            <div class="card-content">
-                <h3 class="card-title">1,000‑Qubit Quantum Processor</h3>
-                <p class="card-text">IBM unveiled its “Condor” system, crossing the 1,000‑qubit threshold and demonstrating quantum advantage on practical problems.</p>
-            </div>
-            <div class="card-footer">
-                <a href="https://www.ibm.com/blogs/research/2024/quantum-advantage" target="_blank" rel="noopener">Read more</a>
-            </div>
-        </article>
+  <section id="quantum" class="section">
+    <h2>Quantum Computing Milestones</h2>
+    <p>
+      Quantum processors now achieve >1,000 qubits with error rates below 1%. Hybrid quantum‑classical workflows are being integrated into cloud platforms, allowing researchers to solve optimization and simulation problems previously out of reach. Recent demonstrations of fault‑tolerant subroutines hint at practical applications in drug discovery and cryptography.
+    </p>
+  </section>
 
-        <!-- 6G – Terahertz Wireless -->
-        <article class="card">
-            <img src="https://images.unsplash.com/photo-1557432260-4a9a3d2e3b25?auto=format&fit=crop&w=800&q=60" alt="6G Technology">
-            <div class="card-content">
-                <h3 class="card-title">Terahertz 6G Networks</h3>
-                <p class="card-text">Commercial 6G trials using terahertz frequencies are delivering 10‑fold speed gains and enabling holographic AR experiences.</p>
-            </div>
-            <div class="card-footer">
-                <a href="https://www.telecoms.com/6g-terahertz" target="_blank" rel="noopener">Read more</a>
-            </div>
-        </article>
+  <section id="6g" class="section">
+    <h2>6G & Next‑Gen Connectivity</h2>
+    <p>
+      Research prototypes showcase ultra‑low latency (<1 ms) and terabit‑per‑second data rates using millimeter‑wave and terahertz spectra. Integrated satellite‑terrestrial networks promise global broadband coverage, while AI‑driven network slicing optimizes traffic for autonomous vehicles, AR/VR, and industrial automation.
+    </p>
+  </section>
 
-        <!-- Fusion Energy – Compact Tokamak Prototype -->
-        <article class="card">
-            <img src="https://images.unsplash.com/photo-1584697964452-4e3c4b9a2d47?auto=format&fit=crop&w=800&q=60" alt="Fusion Reactor">
-            <div class="card-content">
-                <h3 class="card-title">Compact Tokamak Fusion</h3>
-                <p class="card-text">National Labs’ ARC‑Fusion prototype produced a sustained plasma for 12 minutes, a milestone toward commercial fusion power.</p>
-            </div>
-            <div class="card-footer">
-                <a href="https://www.nationallabs.gov/fusion/arc" target="_blank" rel="noopener">Read more</a>
-            </div>
-        </article>
+  <section id="energy" class="section">
+    <h2>Battery & Renewable Energy Advances</h2>
+    <p>
+      Solid‑state lithium‑sulfur batteries have achieved >500 Wh/kg energy density, while perovskite tandem solar cells surpass 30 % efficiency in outdoor tests. Innovations in green hydrogen production and carbon‑neutral electrolyzers are accelerating the shift toward a decarbonized grid.
+    </p>
+  </section>
 
-        <!-- Brain‑Computer Interfaces – Non‑invasive EEG‑BCI -->
-        <article class="card">
-            <img src="https://images.unsplash.com/photo-1564869731209-9b5c4d4d8c70?auto=format&fit=crop&w=800&q=60" alt="Brain Computer Interface">
-            <div class="card-content">
-                <h3 class="card-title">Non‑invasive BCI</h3>
-                <p class="card-text">A new EEG‑based BCI achieves 90 % accuracy for motor commands, paving the way for advanced prosthetics and gaming.</p>
-            </div>
-            <div class="card-footer">
-                <a href="https://www.neurotechjournal.com/2024/brain-computer-interfacing" target="_blank" rel="noopener">Read more</a>
-            </div>
-        </article>
+  <section id="bio" class="section">
+    <h2>Biotechnology & Gene Editing</h2>
+    <p>
+      Base‑editing tools now exhibit >99.9 % precision, enabling correction of pathogenic mutations without double‑strand breaks. CRISPR‑Cas12f variants allow programmable regulation of gene expression at single‑cell resolution. Parallel advances in synthetic biology are enabling the production of biodegradable polymers and bio‑derived fuels.
+    </p>
+  </section>
 
-        <!-- Carbon Capture – Direct Air Capture (DAC) at Scale -->
-        <article class="card">
-            <img src="https://images.unsplash.com/photo-1585318617279-1d3c8f7e0b62?auto=format&fit=crop&w=800&q=60" alt="Carbon Capture">
-            <div class="card-content">
-                <h3 class="card-title">Direct Air Capture</h3>
-                <p class="card-text">A new DAC facility in Sweden captures 100,000 t CO₂/year at a record low cost, making carbon-negative products viable.</p>
-            </div>
-            <div class="card-footer">
-                <a href="https://www.greenenergynews.com/dac-2024" target="_blank" rel="noopener">Read more</a>
-            </
+  <section class="section card-grid">
+    <h2>Explore More Breakthroughs</h2>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1587829741301-dc6c8c6e1b71?auto=format&fit=crop&w=400&q=80" alt="AI Research Lab">
+      <div class="card-body">
+        <p>Deep learning for autonomous systems: breakthroughs in perception and control.</p>
+      </div>
+      <div class="card-footer"><a href="#">Read More</a></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1525599471238-4d5bfa9a4e34?auto=format&fit=crop&w=400&q=80" alt="Quantum Lab">
+      <div class="card-body">
+        <p>Quantum supremacy: real‑world applications emerging from noisy processors.</p>
+      </div>
+      <div class="card-footer"><a href="#">Read More</a></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1508921912186-1d1a8c2f6b6d?auto=format&fit=crop&w=400&q=80" alt="Renewable Energy">
+      <div class="card-body">
+        <p>Innovations in solar, wind, and battery technologies powering clean energy.</p>
+      </div>
+      <div class="card-footer"><a href="#">Read More</a></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542293787930-6d93e5d9f1fb?auto=format&fit=crop&w=400&q=80" alt="Biotech">
+      <div class="card-body">
+        <p>Gene editing & synthetic biology shaping the future of medicine.</p>
+      </div>
+      <div class="card-footer"><a href="#">Read More</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2024 TechBreakthroughs.com | All rights reserved</p>
+</footer>
+
+</body>
+</html>
