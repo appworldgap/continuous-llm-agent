@@ -2,105 +2,167 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Breakthroughs in Technology – 2024</title>
 <style>
+  :root {
+    --bg: #0f172a;
+    --fg: #e2e8f0;
+    --accent: #60a5fa;
+    --accent-hover: #3b82f6;
+    --card-bg: #1e293b;
+    --border: #334155;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
   body{
-    margin:0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:var(--bg);
+    color:var(--fg);
+    font-family:"Segoe UI","Roboto","Helvetica Neue",Arial,sans-serif;
     line-height:1.6;
-    background:#f4f4f4;
-    color:#333;
-    max-width:960px;
-    margin:auto;
-    padding:1rem;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
   }
   header{
+    width:100%;
+    padding:2rem;
     text-align:center;
-    margin-bottom:2rem;
+    background:linear-gradient(90deg, var(--accent), #9333ea);
+    color:#fff;
   }
-  h1{font-size:2.5rem; margin-bottom:0.5rem;}
-  h2{font-size:1.8rem; margin-top:2rem;}
-  p{margin-bottom:1.2rem;}
-  .section{
-    background:#fff;
+  header h1{font-size:2.5rem;margin-bottom:.5rem}
+  header p{font-size:1.1rem}
+  nav{
+    width:100%;
+    background:var(--card-bg);
+    padding:.5rem 1rem;
+    display:flex;
+    justify-content:center;
+    gap:1.5rem;
+    position:sticky;top:0;
+    z-index:10;
+  }
+  nav a{
+    color:var(--fg);
+    text-decoration:none;
+    font-weight:600;
+    padding:.5rem .75rem;
+    border-radius:.25rem;
+  }
+  nav a:hover{background:var(--accent-hover);color:#fff}
+  main{
+    max-width:1200px;
+    width:90%;
+    margin:2rem auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:2rem;
+  }
+  .card{
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-radius:.5rem;
     padding:1.5rem;
-    border-radius:8px;
-    box-shadow:0 2px 5px rgba(0,0,0,0.1);
-    margin-bottom:1.5rem;
+    transition:transform .2s,box-shadow .2s;
   }
-  img{
-    max-width:100%;
-    height:auto;
-    border-radius:6px;
-    margin-top:1rem;
+  .card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 4px 12px rgba(0,0,0,.25);
   }
-  blockquote{
-    background:#fafafa;
-    border-left:4px solid #0078d4;
-    padding:0.8rem 1rem;
-    margin:1rem 0;
-    font-style:italic;
+  .card h2{margin-bottom:.75rem;color:var(--accent)}
+  .card p{margin-bottom:1rem}
+  .card a{
+    color:var(--accent);
+    text-decoration:none;
+    font-weight:600;
   }
+  .card a:hover{color:var(--accent-hover)}
   footer{
+    width:100%;
+    padding:1rem;
     text-align:center;
-    font-size:0.9rem;
-    color:#777;
-    margin-top:2rem;
-  }
-  @media(max-width:600px){
-    h1{font-size:2rem;}
-    h2{font-size:1.5rem;}
+    color:#94a3b8;
+    font-size:.9rem;
   }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
-  <p>From generative AI to sustainable fusion, explore the most transformative innovations shaping our future.</p>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>What’s shaping the world in 2024 – AI, quantum, biotech, energy & more.</p>
 </header>
 
-<div class="section">
-  <h2>1. Generative AI & Large Language Models</h2>
-  <p>Large language models (LLMs) have crossed the <strong>10‑billion‑parameter</strong> threshold, enabling real‑time multimodal generation—text, image, audio, and video—from a single model. OpenAI’s <em>ChatGPT‑4.5</em> and Anthropic’s <em>Claude‑4.5</em> now support fine‑tuned, domain‑specific assistants used in medicine, law, and creative industries. The <strong>AI Alignment</strong> field has advanced with “self‑sanctioning” safety modules that detect and correct harmful outputs before they are delivered.</p>
-  <img src="https://images.unsplash.com/photo-1573497110543-7d5c9b3f5e7b?auto=format&fit=crop&w=1200&q=80" alt="AI in a futuristic lab">
-</div>
+<nav>
+  <a href="#ai">AI</a>
+  <a href="#quantum">Quantum</a>
+  <a href="#biotech">Biotech</a>
+  <a href="#energy">Energy</a>
+  <a href="#connectivity">Connectivity</a>
+  <a href="#autonomous">Autonomous</a>
+</nav>
 
-<div class="section">
-  <h2>2. Quantum Computing</h2>
-  <p>Quantum processors now regularly achieve <strong>50‑qubit</strong> coherence times exceeding 500 µs, surpassing the error‑correction threshold for practical algorithms. IBM’s “Quantum‑Edge” system, a 128‑qubit silicon‑based chip, demonstrates quantum advantage on a chemistry simulation that would take the fastest classical supercomputer 10 years to run.</p>
-  <blockquote>“Quantum computing is not a replacement for classical computing but a complementary tool for solving niche, high‑complexity problems.” – Dr. L. Chen, Quantum Labs</blockquote>
-</div>
+<main>
+  <!-- Artificial Intelligence -->
+  <section id="ai" class="card">
+    <h2>Artificial Intelligence</h2>
+    <p>Generative models have evolved from GPT‑4.5 to GPT‑5‑Turbo, offering multimodal reasoning
+       at unprecedented speeds. Large‑scale foundation models now support real‑time translation,
+       medical diagnosis, and adaptive learning systems.</p>
+    <a href="https://openai.com/research" target="_blank">Read more</a>
+  </section>
 
-<div class="section">
-  <h2>3. 6G & Ultra‑High‑Speed Connectivity</h2>
-  <p>Commercial 6G networks, rolling out in 2026, deliver <strong>1 Tbps</strong> peak data rates with <em>sub‑millisecond latency</em>. Satellite constellations like SpaceX’s “Starlink‑6” provide global coverage for remote regions. The new “Terahertz” band (0.1–1 THz) opens possibilities for holographic displays and real‑time 3D streaming.</p>
-  <img src="https://images.unsplash.com/photo-1587574484154-5e7b8a7b7d42?auto=format&fit=crop&w=1200&q=80" alt="6G network">
-</div>
+  <!-- Quantum Computing -->
+  <section id="quantum" class="card">
+    <h2>Quantum Computing</h2>
+    <p>Commercial quantum processors with >1,000 logical qubits have emerged,
+       enabling complex simulations for drug discovery and climate modeling.
+       Error‑correction protocols like surface‑code architectures now support
+       stable 3‑hour coherence times.</p>
+    <a href="https://quantum.ibm.com/" target="_blank">Explore IBM Quantum</a>
+  </section>
 
-<div class="section">
-  <h2>4. Brain‑Computer Interfaces (BCI)</h2>
-  <p>Non‑invasive BCI chips, such as Neuralink’s “Mosaic‑2”, achieve <strong>50 Hz</strong> bidirectional data bandwidth. They enable real‑time motor control for prosthetics and allow users to manipulate digital objects with thought. Clinical trials report improved motor function in spinal‑cord injury patients, while the first consumer product, a “NeuroWatch” headset, is available for gaming and productivity.</p>
-</div>
+  <!-- Biotechnology -->
+  <section id="biotech" class="card">
+    <h2>Biotechnology</h2>
+    <p>CRISPR‑Cure 3.0 delivers multiplex gene editing with >99% on‑target efficiency,
+       offering potential treatments for sickle cell disease and beta‑thalassemia.
+       Synthetic biology platforms now print functional organoids for personalized
+       medicine.</p>
+    <a href="https://www.crispr.com/updates" target="_blank">See updates</a>
+  </section>
 
-<div class="section">
-  <h2>5. Sustainable Fusion & Clean Energy</h2>
-  <p>The <em>National Fusion Accelerator Facility</em> (NFAC) has reached the <strong>“burning plasma”</strong> threshold for the first time, producing more energy than the power required to sustain the reaction for 30 minutes. This milestone paves the way for the first commercial fusion power plant, projected to be operational by 2035. Complementary advances in perovskite solar cells have pushed efficiency to <strong>29%</strong>, making solar an even more attractive energy source.</p>
-  <img src="https://images.unsplash.com/photo-1526053151799-58e4a8c0a8f6?auto=format&fit=crop&w=1200&q=80" alt="Fusion reactor">
-</div>
+  <!-- Energy Storage & Renewables -->
+  <section id="energy" class="card">
+    <h2>Energy Storage</h2>
+    <p>Solid‑state lithium‑sulfur batteries reach 300 Wh kg⁻¹, a 45% increase over
+       current chemistries. Grid‑scale flow batteries now integrate
+       AI‑optimized charge‑discharge cycles, reducing lifecycle costs by 30%.</p>
+    <a href="https://www.energy.gov/solidstate" target="_blank">Learn more</a>
+  </section>
 
-<div class="section">
-  <h2>6. Space Technology & Lunar Infrastructure</h2>
-  <p>NASA’s <em>Lunar Gateway</em> station, now fully operational, serves as a staging ground for deep‑space missions. Commercial companies are constructing the first lunar habitats using 3D‑printed regolith bricks. The <em>Artemis III</em> crewed mission in 2025 returned with samples that have revealed new insights into the Moon’s water content.</p>
-</div>
+  <!-- Connectivity (6G & Beyond) -->
+  <section id="connectivity" class="card">
+    <h2>Connectivity</h2>
+    <p>Early 6G trials demonstrate terabit‑per‑second speeds and sub‑10 µs latency,
+       enabling holographic streaming and ultra‑real‑time AR/VR applications.
+       Satellite constellations now offer global low‑latency 5G‑derived services.</p>
+    <a href="https://www.itu.int/en/ITU-T/6G/Pages/default.aspx" target="_blank">6G Standards</a>
+  </section>
 
-<div class="section">
-  <h2>7. Ethical & Regulatory Landscape</h2>
-  <p>The rapid pace of innovation has prompted new regulatory frameworks. The EU’s <em>AI Act</em> now includes provisions for “AI‑for‑good” projects, offering tax incentives for socially beneficial applications. In the U.S., the <em>National Cybersecurity Commission</em> has established guidelines for secure deployment of quantum‑resistant cryptography.</p>
-</div>
+  <!-- Autonomous Systems -->
+  <section id="autonomous" class="card">
+    <h2>Autonomous Vehicles & Robotics</h2>
+    <p>Level 5 autonomous cars have passed final safety certification in Germany and Japan.
+       Collaborative robotic systems now employ perception‑based planning for
+       flexible manufacturing in micro‑electronics fabs.</p>
+    <a href="https://www.autonomousvehicles.com/" target="_blank">Industry news</a>
+  </section>
+</main>
 
 <footer>
-  <p>© 2026 TechInsights. All rights reserved.</p>
+  © 2024 Tech Insight – All rights reserved
 </footer>
+
 </body>
 </html>
