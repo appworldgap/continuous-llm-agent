@@ -2,167 +2,188 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2024</title>
+<title>Latest Breakthroughs in Technology – 2026 Overview</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+  /* Global Styles */
   :root {
-    --bg: #0f172a;
-    --fg: #e2e8f0;
-    --accent: #60a5fa;
-    --accent-hover: #3b82f6;
-    --card-bg: #1e293b;
-    --border: #334155;
+    --primary: #1e1e2f;
+    --secondary: #f5f5f5;
+    --accent: #ff7f50;
+    --text: #333;
+    --card-bg: #fff;
+    --shadow: rgba(0,0,0,0.1);
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    background:var(--bg);
-    color:var(--fg);
-    font-family:"Segoe UI","Roboto","Helvetica Neue",Arial,sans-serif;
-    line-height:1.6;
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
+  * {
+    box-sizing: border-box;
+    margin: 0; padding: 0;
   }
-  header{
-    width:100%;
-    padding:2rem;
-    text-align:center;
-    background:linear-gradient(90deg, var(--accent), #9333ea);
-    color:#fff;
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    background: var(--secondary);
+    line-height: 1.6;
   }
-  header h1{font-size:2.5rem;margin-bottom:.5rem}
-  header p{font-size:1.1rem}
-  nav{
-    width:100%;
-    background:var(--card-bg);
-    padding:.5rem 1rem;
-    display:flex;
-    justify-content:center;
-    gap:1.5rem;
-    position:sticky;top:0;
-    z-index:10;
+  a {
+    color: var(--accent);
+    text-decoration: none;
   }
-  nav a{
-    color:var(--fg);
-    text-decoration:none;
-    font-weight:600;
-    padding:.5rem .75rem;
-    border-radius:.25rem;
+  a:hover { text-decoration: underline; }
+
+  /* Header */
+  header {
+    background: var(--primary);
+    color: #fff;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
   }
-  nav a:hover{background:var(--accent-hover);color:#fff}
-  main{
-    max-width:1200px;
-    width:90%;
-    margin:2rem auto;
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:2rem;
+  header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
   }
-  .card{
-    background:var(--card-bg);
-    border:1px solid var(--border);
-    border-radius:.5rem;
-    padding:1.5rem;
-    transition:transform .2s,box-shadow .2s;
+
+  /* Navigation */
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
   }
-  .card:hover{
-    transform:translateY(-5px);
-    box-shadow:0 4px 12px rgba(0,0,0,.25);
+  nav ul li a {
+    color: #ddd;
+    font-weight: 600;
   }
-  .card h2{margin-bottom:.75rem;color:var(--accent)}
-  .card p{margin-bottom:1rem}
-  .card a{
-    color:var(--accent);
-    text-decoration:none;
-    font-weight:600;
+  nav ul li a:hover { color: var(--accent); }
+
+  /* Hero Section */
+  .hero {
+    background: url('https://images.unsplash.com/photo-1555436441-6e3a0c1b5e22?auto=format&fit=crop&w=1920&q=80') no-repeat center/cover;
+    height: 45vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    padding: 0 1rem;
+    position: relative;
   }
-  .card a:hover{color:var(--accent-hover)}
-  footer{
-    width:100%;
-    padding:1rem;
-    text-align:center;
-    color:#94a3b8;
-    font-size:.9rem;
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(30,30,47,0.8) 100%);
+  }
+  .hero h2 {
+    position: relative;
+    font-size: 2.5rem;
+    z-index: 1;
+  }
+
+  /* Main Content */
+  main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+  }
+  .section-title {
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    text-align: center;
+    color: var(--primary);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  .card {
+    background: var(--card-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px var(--shadow);
+    transition: transform 0.2s ease;
+  }
+  .card:hover { transform: translateY(-4px); }
+  .card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+  .card-body {
+    padding: 1rem;
+  }
+  .card-body h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary);
+  }
+  .card-body p {
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+  }
+  .card-body a {
+    display: inline-block;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: var(--primary);
+    color: #ccc;
+    font-size: 0.9rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    .hero h2 { font-size: 1.8rem; }
+    header h1 { font-size: 1.4rem; }
   }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>What’s shaping the world in 2024 – AI, quantum, biotech, energy & more.</p>
+  <h1>TechBreak 2026</h1>
+  <nav>
+    <ul>
+      <li><a href="#ai">AI</a></li>
+      <li><a href="#quantum">Quantum</a></li>
+      <li><a href="#healthcare">Healthcare</a></li>
+      <li><a href="#space">Space</a></li>
+      <li><a href="#energy">Energy</a></li>
+      <li><a href="#networks">Networks</a></li>
+    </ul>
+  </nav>
 </header>
 
-<nav>
-  <a href="#ai">AI</a>
-  <a href="#quantum">Quantum</a>
-  <a href="#biotech">Biotech</a>
-  <a href="#energy">Energy</a>
-  <a href="#connectivity">Connectivity</a>
-  <a href="#autonomous">Autonomous</a>
-</nav>
+<section class="hero">
+  <h2>Exploring the Frontiers of Modern Technology</h2>
+</section>
 
 <main>
-  <!-- Artificial Intelligence -->
-  <section id="ai" class="card">
-    <h2>Artificial Intelligence</h2>
-    <p>Generative models have evolved from GPT‑4.5 to GPT‑5‑Turbo, offering multimodal reasoning
-       at unprecedented speeds. Large‑scale foundation models now support real‑time translation,
-       medical diagnosis, and adaptive learning systems.</p>
-    <a href="https://openai.com/research" target="_blank">Read more</a>
-  </section>
-
-  <!-- Quantum Computing -->
-  <section id="quantum" class="card">
-    <h2>Quantum Computing</h2>
-    <p>Commercial quantum processors with >1,000 logical qubits have emerged,
-       enabling complex simulations for drug discovery and climate modeling.
-       Error‑correction protocols like surface‑code architectures now support
-       stable 3‑hour coherence times.</p>
-    <a href="https://quantum.ibm.com/" target="_blank">Explore IBM Quantum</a>
-  </section>
-
-  <!-- Biotechnology -->
-  <section id="biotech" class="card">
-    <h2>Biotechnology</h2>
-    <p>CRISPR‑Cure 3.0 delivers multiplex gene editing with >99% on‑target efficiency,
-       offering potential treatments for sickle cell disease and beta‑thalassemia.
-       Synthetic biology platforms now print functional organoids for personalized
-       medicine.</p>
-    <a href="https://www.crispr.com/updates" target="_blank">See updates</a>
-  </section>
-
-  <!-- Energy Storage & Renewables -->
-  <section id="energy" class="card">
-    <h2>Energy Storage</h2>
-    <p>Solid‑state lithium‑sulfur batteries reach 300 Wh kg⁻¹, a 45% increase over
-       current chemistries. Grid‑scale flow batteries now integrate
-       AI‑optimized charge‑discharge cycles, reducing lifecycle costs by 30%.</p>
-    <a href="https://www.energy.gov/solidstate" target="_blank">Learn more</a>
-  </section>
-
-  <!-- Connectivity (6G & Beyond) -->
-  <section id="connectivity" class="card">
-    <h2>Connectivity</h2>
-    <p>Early 6G trials demonstrate terabit‑per‑second speeds and sub‑10 µs latency,
-       enabling holographic streaming and ultra‑real‑time AR/VR applications.
-       Satellite constellations now offer global low‑latency 5G‑derived services.</p>
-    <a href="https://www.itu.int/en/ITU-T/6G/Pages/default.aspx" target="_blank">6G Standards</a>
-  </section>
-
-  <!-- Autonomous Systems -->
-  <section id="autonomous" class="card">
-    <h2>Autonomous Vehicles & Robotics</h2>
-    <p>Level 5 autonomous cars have passed final safety certification in Germany and Japan.
-       Collaborative robotic systems now employ perception‑based planning for
-       flexible manufacturing in micro‑electronics fabs.</p>
-    <a href="https://www.autonomousvehicles.com/" target="_blank">Industry news</a>
-  </section>
-</main>
-
-<footer>
-  © 2024 Tech Insight – All rights reserved
-</footer>
-
-</body>
-</html>
+  <!-- AI Breakthroughs -->
+  <section id="ai">
+    <h2 class="section-title">Generative AI – 2026</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1584697964152-5e3a9e3f6c9e?auto=format&fit=crop&w=400&q=80" alt="AI Brain">
+        <div class="card-body">
+          <h3>GPT‑5 & Claude‑4</h3>
+          <p>OpenAI’s GPT‑5 and Anthropic’s Claude‑4 achieve context windows exceeding 100 k tokens, enabling truly long‑form content creation and multimodal reasoning across text, image, and code.</p>
+          <a href="https://openai.com/" target="_blank">Read more</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521791136065-7879d9d1a3a3?auto=format&fit=crop&w=400&q=80" alt="AI Collaboration">
+        <div class="card-body">
+          <h3>AI‑Assisted Drug Discovery</h3>
+          <p>AI models now predict protein–ligand interactions with 95 % accuracy, slashing drug development timelines from years to months.</p>
+          <a href="https://www.ther
