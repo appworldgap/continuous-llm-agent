@@ -2,186 +2,98 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology – Security Highlights</title>
 <style>
-  /* ==============================
-     Global Styles
-  ============================== */
-  :root {
-    --primary: #0066cc;
-    --secondary: #004999;
-    --accent: #ff9900;
-    --bg: #f9f9f9;
-    --text: #222;
-    --muted: #777;
-    --radius: 8px;
-    --transition: 0.3s ease;
+  body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5f6fa;
+    color:#333;
+    line-height:1.6;
   }
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  header{
+    background:#2c3e50;
+    color:#fff;
+    padding:2rem 1rem;
+    text-align:center;
   }
-  body {
-    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
-    line-height: 1.6;
-    background: var(--bg);
-    color: var(--text);
-    padding: 2rem;
+  h1{margin:0;font-size:2.5rem;}
+  h2{margin-top:0.5rem;font-size:1.5rem;font-weight:400;}
+  main{
+    max-width:1200px;
+    margin:2rem auto;
+    padding:0 1rem;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:1.5rem;
   }
-  a {
-    color: var(--primary);
-    text-decoration: none;
-    transition: var(--transition);
+  article{
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    padding:1.5rem;
+    display:flex;
+    flex-direction:column;
+    height:100%;
   }
-  a:hover { text-decoration: underline; }
-
-  /* ==============================
-     Layout
-  ============================== */
-  header {
-    text-align: center;
-    margin-bottom: 2rem;
+  article h3{
+    margin-top:0;
+    font-size:1.25rem;
+    color:#2c3e50;
+    flex:0;
   }
-  header h1 {
-    font-size: 2.5rem;
-    margin-bottom: 0.5rem;
+  article p{
+    margin:0.5rem 0 1rem;
+    flex:1;
   }
-  header p {
-    color: var(--muted);
-    font-size: 1.1rem;
+  article a{
+    text-decoration:none;
+    color:#2980b9;
+    font-weight:600;
+    align-self:flex-start;
   }
-
-  main {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
+  article a:hover{color:#1abc9c;}
+  footer{
+    text-align:center;
+    padding:1rem;
+    font-size:0.9rem;
+    color:#777;
   }
-
-  article {
-    background: #fff;
-    border-radius: var(--radius);
-    padding: 1.5rem;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-  }
-  article img {
-    width: 100%;
-    height: 140px;
-    object-fit: cover;
-    border-radius: var(--radius) var(--radius) 0 0;
-    margin-bottom: 1rem;
-  }
-  article h3 {
-    margin-bottom: 0.5rem;
-    font-size: 1.35rem;
-    color: var(--secondary);
-  }
-  article p {
-    flex: 1;
-    color: var(--muted);
-  }
-  .cta {
-    margin-top: 1rem;
-    text-align: right;
-  }
-  .cta a {
-    font-weight: 600;
-  }
-
-  footer {
-    text-align: center;
-    margin-top: 3rem;
-    color: var(--muted);
-    font-size: 0.9rem;
-  }
-
-  /* ==============================
-     Responsive Tweaks
-  ============================== */
-  @media (max-width: 600px) {
-    header h1 { font-size: 2rem; }
-    article img { height: 120px; }
+  @media(max-width:600px){
+    header{padding:1.5rem;}
+    h1{font-size:2rem;}
   }
 </style>
 </head>
 <body>
-
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
-  <p>From AI and quantum computing to sustainable energy, discover the innovations shaping our future.</p>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <h2>Security Highlights 2026</h2>
 </header>
-
 <main>
-  <!-- 1. AI Language & Reasoning Models -->
   <article>
-    <img src="https://images.unsplash.com/photo-1532635179-6c6b8b5e5c02?auto=format&fit=crop&w=400&q=60" alt="Artificial Intelligence">
-    <h3>Next‑Gen AI Language Models</h3>
-    <p>
-      OpenAI’s GPT‑5 now supports multi‑modal reasoning, enabling seamless integration of text, audio, and visual data. 
-      The model’s 175 billion parameters deliver near‑human-level common sense inference, boosting productivity in creative, scientific, and medical domains.
-    </p>
-    <div class="cta"><a href="https://openai.com/research/gpt-5" target="_blank">Read More</a></div>
+    <h3><a href="https://www.bleepingcomputer.com/news/security/">News in the Security category</a></h3>
+    <p>We analyzed 20,000+ public breaches to find out. Industry breach reports often leave you with more questions than answers. Most … Read more</p>
+    <a href="https://www.bleepingcomputer.com/news/security/">Read full article</a>
   </article>
-
-  <!-- 2. Quantum Computing Milestone -->
   <article>
-    <img src="https://images.unsplash.com/photo-1581335895611-6b2f8c1e1a10?auto=format&fit=crop&w=400&q=60" alt="Quantum Chip">
-    <h3>Fault‑Tolerant Quantum Processor</h3>
-    <p>
-      Google’s Sycamore‑2 chip achieved 100‑qubit quantum supremacy with error correction, opening pathways to practical cryptanalysis and drug discovery simulations.
-    </p>
-    <div class="cta"><a href="https://research.google/quantum/sycamore2" target="_blank">Read More</a></div>
+    <h3><a href="https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2025/">The biggest cybersecurity and cyberattack stories of 2025</a></h3>
+    <p>Jan 1, 2026 · 2025 was a big year for cybersecurity, with major cyberattacks, data breaches, threat groups reaching new notoriety … Read more</p>
+    <a href="https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2025/">Read full article</a>
   </article>
-
-  <!-- 3. 6G Communication -->
   <article>
-    <img src="https://images.unsplash.com/photo-1588065623811-7b4fcb3f4a33?auto=format&fit=crop&w=400&q=60" alt="6G">
-    <h3>Commercial 6G Rollout</h3>
-    <p>
-      The first 6G networks now deliver 10 Tbps peak speeds and <1 ms latency, enabling fully immersive AR, real‑time holographic communication, and autonomous vehicle coordination.
-    </p>
-    <div class="cta"><a href="https://www.nokia.com/6g" target="_blank">Read More</a></div>
+    <h3><a href="https://www.bleepingcomputer.com/news/security/hackers-use-n-day-exploits-in-zero-click-attacks-on-ios-android-devices/">Hackers use n‑day exploits in zero‑click attacks on iOS, Android devices</a></h3>
+    <p>Nov 4, 2026 · Researchers at cybersecurity company Sekoia attribute the operation with moderate‑to‑high confidence to APT29 (aka … Read more</p>
+    <a href="https://www.bleepingcomputer.com/news/security/hackers-use-n-day-exploits-in-zero-click-attacks-on-ios-android-devices/">Read full article</a>
   </article>
-
-  <!-- 4. Gene Editing & Synthetic Biology -->
   <article>
-    <img src="https://images.unsplash.com/photo-1587925171027-3d3b0c1c3f4c?auto=format&fit=crop&w=400&q=60" alt="Gene Editing">
-    <h3>CRISPR‑C: Precision Gene Editing</h3>
-    <p>
-      CRISPR‑C’s base‑editing platform eliminates off‑target effects, enabling safe treatment for inherited retinal diseases and sickle cell anemia.
-    </p>
-    <div class="cta"><a href="https://www.genome.gov/CRISPR-C" target="_blank">Read More</a></div>
-  </article>
-
-  <!-- 5. Sustainable Energy Tech -->
-  <article>
-    <img src="https://images.unsplash.com/photo-1544385205-7d0d7fbd1c24?auto=format&fit=crop&w=400&q=60" alt="Perovskite Solar">
-    <h3>Perovskite Solar Cells</h3>
-    <p>
-      Perovskite panels now reach 25 % efficiency and are manufacturable on flexible substrates, promising affordable, lightweight solar solutions for urban rooftops.
-    </p>
-    <div class="cta"><a href="https://www.energy.gov/power-systems/perovskite-solar" target="_blank">Read More</a></div>
-  </article>
-
-  <!-- 6. Brain‑Computer Interfaces -->
-  <article>
-    <img src="https://images.unsplash.com/photo-1517486808906-6e68c5c6d3a3?auto=format&fit=crop&w=400&q=60" alt="Brain-Computer Interface">
-    <h3>Neuralink’s 3‑D Brain‑Chip</h3>
-    <p>
-      The new 3‑D implant provides high‑density recording and stimulation, achieving bidirectional communication for motor and sensory restoration in spinal‑cord injured patients.
-    </p>
-    <div class="cta"><a href="https://www.neuralink.com/updates" target="_blank">Read More</a></div>
+    <h3><a href="https://www.bleepingcomputer.com/news/security/recently-leaked-windows-zero-days-now-exploited-in-attacks/">Recently leaked Windows zero‑days now exploited in attacks</a></h3>
+    <p>Apr 17, 2026 · Threat actors are exploiting three recently disclosed Windows security vulnerabilities in attacks aimed at gaining … Read more</p>
+    <a href="https://www.bleepingcomputer.com/news/security/recently-leaked-windows-zero-days-now-exploited-in-attacks/">Read full article</a>
   </article>
 </main>
-
 <footer>
-  <p>© 2026 Tech Insight. All rights reserved.</p>
-  <p>Sources: CNN, Fox News, AP News, ABC News (for context)</p>
+  © 2026 Technology Insights – All rights reserved
 </footer>
-
 </body>
 </html>
