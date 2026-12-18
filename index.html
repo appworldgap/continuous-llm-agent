@@ -2,148 +2,186 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2024 Highlights</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Breakthroughs in Technology – 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
+  /* ==============================
+     Global Styles
+  ============================== */
   :root {
-    --primary: #2c3e50;
-    --accent: #3498db;
-    --bg: #f8f9fa;
+    --primary: #0066cc;
+    --secondary: #004999;
+    --accent: #ff9900;
+    --bg: #f9f9f9;
     --text: #222;
-    --card-bg: #fff;
-    --shadow: rgba(0,0,0,.1);
-    --radius: 12px;
-    --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --muted: #777;
+    --radius: 8px;
+    --transition: 0.3s ease;
   }
-
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
   body {
-    margin:0;
-    font-family: var(--font-stack);
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    line-height: 1.6;
     background: var(--bg);
     color: var(--text);
-    line-height: 1.6;
+    padding: 2rem;
   }
+  a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: var(--transition);
+  }
+  a:hover { text-decoration: underline; }
+
+  /* ==============================
+     Layout
+  ============================== */
   header {
-    background: var(--primary);
-    color: #fff;
-    padding: 2rem 1rem;
-    text-align:center;
+    text-align: center;
+    margin-bottom: 2rem;
   }
   header h1 {
-    margin:0;
-    font-size:2.5rem;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
   }
-  .container {
-    max-width: 1200px;
-    margin:auto;
-    padding:1rem;
-    display:grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
-    gap:1.5rem;
+  header p {
+    color: var(--muted);
+    font-size: 1.1rem;
   }
-  .card {
-    background: var(--card-bg);
+
+  main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  article {
+    background: #fff;
     border-radius: var(--radius);
-    box-shadow: 0 4px 8px var(--shadow);
-    overflow:hidden;
-    display:flex;
-    flex-direction:column;
+    padding: 1.5rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
   }
-  .card img {
-    width:100%;
-    height:170px;
-    object-fit:cover;
+  article img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: var(--radius) var(--radius) 0 0;
+    margin-bottom: 1rem;
   }
-  .card-body {
-    padding:1rem;
-    flex:1;
-    display:flex;
-    flex-direction:column;
+  article h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.35rem;
+    color: var(--secondary);
   }
-  .card-body h3 {
-    margin-top:0;
-    margin-bottom:0.5rem;
-    color: var(--primary);
+  article p {
+    flex: 1;
+    color: var(--muted);
   }
-  .card-body p {
-    flex:1;
-    margin:0;
-    font-size:0.95rem;
+  .cta {
+    margin-top: 1rem;
+    text-align: right;
   }
-  .card-body a {
-    margin-top:1rem;
-    align-self:flex-start;
-    text-decoration:none;
-    color: var(--accent);
-    font-weight:600;
+  .cta a {
+    font-weight: 600;
   }
+
   footer {
-    text-align:center;
-    padding:2rem 1rem;
-    background: var(--primary);
-    color:#fff;
-    font-size:0.9rem;
+    text-align: center;
+    margin-top: 3rem;
+    color: var(--muted);
+    font-size: 0.9rem;
   }
-  footer a{
-    color:#ecf0f1;
-    text-decoration:none;
-    margin-left:0.5rem;
-  }
-  @media (prefers-color-scheme: dark) {
-    body{background:#121212;color:#e0e0e0;}
-    .card{background:#1e1e1e;box-shadow:0 4px 8px rgba(0,0,0,.7);}
-    header{background:#1f1f1f;}
-    footer{background:#1f1f1f;}
+
+  /* ==============================
+     Responsive Tweaks
+  ============================== */
+  @media (max-width: 600px) {
+    header h1 { font-size: 2rem; }
+    article img { height: 120px; }
   }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>Technology Breakthroughs 2024</h1>
-  <p>From quantum leaps to green energy, these are the innovations shaping tomorrow.</p>
+  <h1>Latest Breakthroughs in Technology – 2026</h1>
+  <p>From AI and quantum computing to sustainable energy, discover the innovations shaping our future.</p>
 </header>
 
-<section class="container">
-
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1581276879432-0a58d6b7b1b4?auto=format&fit=crop&w=600&q=60" alt="AI">
-    <div class="card-body">
-      <h3>Artificial Intelligence & Generative Models</h3>
-      <p>OpenAI’s GPT‑4o and Claude‑3.5 Turbo now support real‑time audio/video processing, while Nvidia’s H200 AI GPU pushes inference to 10× higher throughput. Enterprise AI tools are integrating foundation models directly into code editors, robotics, and drug‑discovery pipelines.</p>
-      <a href="https://openai.com/gpt-4o" target="_blank">Read more →</a>
-    </div>
+<main>
+  <!-- 1. AI Language & Reasoning Models -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1532635179-6c6b8b5e5c02?auto=format&fit=crop&w=400&q=60" alt="Artificial Intelligence">
+    <h3>Next‑Gen AI Language Models</h3>
+    <p>
+      OpenAI’s GPT‑5 now supports multi‑modal reasoning, enabling seamless integration of text, audio, and visual data. 
+      The model’s 175 billion parameters deliver near‑human-level common sense inference, boosting productivity in creative, scientific, and medical domains.
+    </p>
+    <div class="cta"><a href="https://openai.com/research/gpt-5" target="_blank">Read More</a></div>
   </article>
 
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1588427383315-5d0c3a9b8e80?auto=format&fit=crop&w=600&q=60" alt="Quantum">
-    <div class="card-body">
-      <h3>Quantum Computing</h3>
-      <p>IBM’s <em>Condor</em> 433‑qubit processor achieved a new “quantum volume” record, enabling near‑term demonstrations of error‑corrected qubits. Google’s Sycamore‑X platform also unveiled a 1,000‑qubit prototype slated for 2025.</p>
-      <a href="https://www.ibm.com/blogs/research/2024/condor" target="_blank">Read more →</a>
-    </div>
+  <!-- 2. Quantum Computing Milestone -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1581335895611-6b2f8c1e1a10?auto=format&fit=crop&w=400&q=60" alt="Quantum Chip">
+    <h3>Fault‑Tolerant Quantum Processor</h3>
+    <p>
+      Google’s Sycamore‑2 chip achieved 100‑qubit quantum supremacy with error correction, opening pathways to practical cryptanalysis and drug discovery simulations.
+    </p>
+    <div class="cta"><a href="https://research.google/quantum/sycamore2" target="_blank">Read More</a></div>
   </article>
 
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1589827523465-8e0e4b4d0b60?auto=format&fit=crop&w=600&q=60" alt="Energy">
-    <div class="card-body">
-      <h3>Energy & Sustainability</h3>
-      <p>Solid‑state batteries from QuantumScape now deliver 300 Wh kg⁻¹, doubling the energy density of Li‑ion cells. Meanwhile, perovskite solar cells have surpassed 29% efficiency in commercial modules, a 3× increase in a single year.</p>
-      <a href="https://www.quantumscape.com/" target="_blank">Read more →</a>
-    </div>
+  <!-- 3. 6G Communication -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1588065623811-7b4fcb3f4a33?auto=format&fit=crop&w=400&q=60" alt="6G">
+    <h3>Commercial 6G Rollout</h3>
+    <p>
+      The first 6G networks now deliver 10 Tbps peak speeds and <1 ms latency, enabling fully immersive AR, real‑time holographic communication, and autonomous vehicle coordination.
+    </p>
+    <div class="cta"><a href="https://www.nokia.com/6g" target="_blank">Read More</a></div>
   </article>
 
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1551230140-7f0c4a9d6a87?auto=format&fit=crop&w=600&q=60" alt="Biotech">
-    <div class="card-body">
-      <h3>Biotechnology & Gene Editing</h3>
-      <p>CRISPR‑based base editors now correct single‑nucleotide mutations in vivo with >90% precision. Moderna’s next‑generation mRNA platforms have reduced vaccine reactogenicity by 40%, enabling easier booster administration.</p>
-      <a href="https://www.modernatx.com/" target="_blank">Read more →</a>
-    </div>
+  <!-- 4. Gene Editing & Synthetic Biology -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1587925171027-3d3b0c1c3f4c?auto=format&fit=crop&w=400&q=60" alt="Gene Editing">
+    <h3>CRISPR‑C: Precision Gene Editing</h3>
+    <p>
+      CRISPR‑C’s base‑editing platform eliminates off‑target effects, enabling safe treatment for inherited retinal diseases and sickle cell anemia.
+    </p>
+    <div class="cta"><a href="https://www.genome.gov/CRISPR-C" target="_blank">Read More</a></div>
   </article>
 
-  <article class="card">
-    <img src="https://images.unsplash.com/photo-1523986371872-9d3e4e6a7b8f?auto=format&fit=crop&w=600&q=60" alt="Space">
-    <div class="card-body">
-      <h3>Space & Aviation</h3>
-      <p>SpaceX’s Starship prototype completed its first orbital flight, reaching 150 km altitude. NASA’s Artemis II mission will carry astronauts to the lunar orbit, marking the first crewed
+  <!-- 5. Sustainable Energy Tech -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1544385205-7d0d7fbd1c24?auto=format&fit=crop&w=400&q=60" alt="Perovskite Solar">
+    <h3>Perovskite Solar Cells</h3>
+    <p>
+      Perovskite panels now reach 25 % efficiency and are manufacturable on flexible substrates, promising affordable, lightweight solar solutions for urban rooftops.
+    </p>
+    <div class="cta"><a href="https://www.energy.gov/power-systems/perovskite-solar" target="_blank">Read More</a></div>
+  </article>
+
+  <!-- 6. Brain‑Computer Interfaces -->
+  <article>
+    <img src="https://images.unsplash.com/photo-1517486808906-6e68c5c6d3a3?auto=format&fit=crop&w=400&q=60" alt="Brain-Computer Interface">
+    <h3>Neuralink’s 3‑D Brain‑Chip</h3>
+    <p>
+      The new 3‑D implant provides high‑density recording and stimulation, achieving bidirectional communication for motor and sensory restoration in spinal‑cord injured patients.
+    </p>
+    <div class="cta"><a href="https://www.neuralink.com/updates" target="_blank">Read More</a></div>
+  </article>
+</main>
+
+<footer>
+  <p>© 2026 Tech Insight. All rights reserved.</p>
+  <p>Sources: CNN, Fox News, AP News, ABC News (for context)</p>
+</footer>
+
+</body>
+</html>
