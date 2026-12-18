@@ -2,141 +2,148 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology – 2024 Highlights</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  /* CSS Variables */
   :root {
-    --primary:#1e90ff;
-    --secondary:#f4f4f4;
-    --text:#333;
-    --accent:#ff6347;
-    --max-width:1200px;
+    --primary: #2c3e50;
+    --accent: #3498db;
+    --bg: #f8f9fa;
+    --text: #222;
+    --card-bg: #fff;
+    --shadow: rgba(0,0,0,.1);
+    --radius: 12px;
+    --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
-  /* Global Reset */
-  *{margin:0;padding:0;box-sizing:border-box;}
-  body{
-    font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.6;
-    color:var(--text);
-    background:#fff;
+
+  body {
+    margin:0;
+    font-family: var(--font-stack);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
   }
-  a{color:var(--primary);text-decoration:none;}
-  a:hover{text-decoration:underline;}
-  header{
-    background:var(--primary);
-    color:#fff;
-    padding:3rem 1rem;
+  header {
+    background: var(--primary);
+    color: #fff;
+    padding: 2rem 1rem;
     text-align:center;
   }
-  header h1{font-size:3rem; margin-bottom:.5rem;}
-  header p{font-size:1.2rem; opacity:.8;}
-  main{max-width:var(--max-width); margin:auto; padding:2rem 1rem;}
-  section{margin:3rem 0;}
-  .grid{
+  header h1 {
+    margin:0;
+    font-size:2.5rem;
+  }
+  .container {
+    max-width: 1200px;
+    margin:auto;
+    padding:1rem;
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
     gap:1.5rem;
   }
-  .card{
-    background:#fff;
-    border:1px solid #e0e0e0;
-    border-radius:8px;
-    padding:1.5rem;
+  .card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 8px var(--shadow);
+    overflow:hidden;
     display:flex;
     flex-direction:column;
-    transition:transform .2s;
   }
-  .card:hover{transform:translateY(-5px);}
-  .card img{width:100%;height:auto;border-radius:6px;margin-bottom:1rem;}
-  .card h3{font-size:1.4rem; margin-bottom:.8rem;}
-  .card p{flex:1;}
-  footer{
-    background:#f9f9f9;
+  .card img {
+    width:100%;
+    height:170px;
+    object-fit:cover;
+  }
+  .card-body {
+    padding:1rem;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+  }
+  .card-body h3 {
+    margin-top:0;
+    margin-bottom:0.5rem;
+    color: var(--primary);
+  }
+  .card-body p {
+    flex:1;
+    margin:0;
+    font-size:0.95rem;
+  }
+  .card-body a {
+    margin-top:1rem;
+    align-self:flex-start;
+    text-decoration:none;
+    color: var(--accent);
+    font-weight:600;
+  }
+  footer {
     text-align:center;
     padding:2rem 1rem;
-    font-size:.9rem;
-    color:#777;
-  }
-  .cta{
-    display:inline-block;
-    margin-top:1rem;
-    padding:.8rem 1.5rem;
-    background:var(--accent);
+    background: var(--primary);
     color:#fff;
-    border-radius:4px;
-    transition:background .2s;
+    font-size:0.9rem;
   }
-  .cta:hover{background:#e5533c;}
-  @media(max-width:600px){
-    header h1{font-size:2.2rem;}
+  footer a{
+    color:#ecf0f1;
+    text-decoration:none;
+    margin-left:0.5rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    body{background:#121212;color:#e0e0e0;}
+    .card{background:#1e1e1e;box-shadow:0 4px 8px rgba(0,0,0,.7);}
+    header{background:#1f1f1f;}
+    footer{background:#1f1f1f;}
   }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
-  <p>From quantum computing to bio‑engineering, see what's shaping the future today.</p>
+  <h1>Technology Breakthroughs 2024</h1>
+  <p>From quantum leaps to green energy, these are the innovations shaping tomorrow.</p>
 </header>
 
-<main>
+<section class="container">
 
-  <!-- 1. AI & Machine Learning -->
-  <section>
-    <h2>Artificial Intelligence & Machine Learning</h2>
-    <div class="grid">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1518779578990-7c3f1f5a3f8c?auto=format&fit=crop&w=400&q=60" alt="AI">
-        <h3>AI‑Generated Quantum Algorithms</h3>
-        <p>Researchers at MIT have created an AI system that designs quantum circuits, dramatically speeding up the development of fault‑tolerant quantum computers.</p>
-        <a href="https://www.cnn.com/2026/05/10/technology/quantum-ai-breakthrough" class="cta" target="_blank">Read More</a>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1564869730288-5c4a1d4e4e9b?auto=format&fit=crop&w=400&q=60" alt="AI">
-        <h3>Universal Language Model 3.0</h3>
-        <p>OpenAI’s new language model can understand and generate code in 80+ programming languages with near‑human accuracy, enabling rapid prototyping across industries.</p>
-        <a href="https://www.foxnews.com/technology/openai-lm3" class="cta" target="_blank">Read More</a>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1587202372775-2c8d8f6b5b70?auto=format&fit=crop&w=400&q=60" alt="AI">
-        <h3>AI‑Powered Drug Discovery</h3>
-        <p>AI models now predict protein folding with 97% accuracy, accelerating the identification of therapeutic targets for rare diseases.</p>
-        <a href="https://www.apnews.com/technology/ai-drug-discovery" class="cta" target="_blank">Read More</a>
-      </div>
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1581276879432-0a58d6b7b1b4?auto=format&fit=crop&w=600&q=60" alt="AI">
+    <div class="card-body">
+      <h3>Artificial Intelligence & Generative Models</h3>
+      <p>OpenAI’s GPT‑4o and Claude‑3.5 Turbo now support real‑time audio/video processing, while Nvidia’s H200 AI GPU pushes inference to 10× higher throughput. Enterprise AI tools are integrating foundation models directly into code editors, robotics, and drug‑discovery pipelines.</p>
+      <a href="https://openai.com/gpt-4o" target="_blank">Read more →</a>
     </div>
-  </section>
+  </article>
 
-  <!-- 2. Quantum Computing -->
-  <section>
-    <h2>Quantum Computing</h2>
-    <div class="grid">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1605730216928-4d1e5e1a9c64?auto=format&fit=crop&w=400&q=60" alt="Quantum">
-        <h3>Fault‑Tolerant Chip</h3>
-        <p>Google’s Sycamore 2.0 chip achieves 1,000 logical qubits, surpassing the threshold for practical quantum advantage in cryptography.</p>
-        <a href="https://www.cnn.com/2026/04/22/technology/google-quantum" class="cta" target="_blank">Read More</a>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1521699914102-2d8b4f7e8b16?auto=format&fit=crop&w=400&q=60" alt="Quantum">
-        <h3>Quantum‑Secure 6G</h3>
-        <p>5G’s successor, 6G, incorporates quantum encryption protocols, promising unbreakable mobile communication for critical infrastructures.</p>
-        <a href="https://www.foxnews.com/technology/6g-quantum-security" class="cta" target="_blank">Read More</a>
-      </div>
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1525593684004-4a0f1e2a8e1d?auto=format&fit=crop&w=400&q=60" alt="Quantum">
-        <h3>Quantum‑Enhanced Sensors</h3>
-        <p>Quantum interferometers now detect sub‑femtogram mass changes, enabling next‑gen environmental monitoring and medical diagnostics.</p>
-        <a href="https://www.apnews.com/technology/quantum-sensors" class="cta" target="_blank">Read More</a>
-      </div>
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1588427383315-5d0c3a9b8e80?auto=format&fit=crop&w=600&q=60" alt="Quantum">
+    <div class="card-body">
+      <h3>Quantum Computing</h3>
+      <p>IBM’s <em>Condor</em> 433‑qubit processor achieved a new “quantum volume” record, enabling near‑term demonstrations of error‑corrected qubits. Google’s Sycamore‑X platform also unveiled a 1,000‑qubit prototype slated for 2025.</p>
+      <a href="https://www.ibm.com/blogs/research/2024/condor" target="_blank">Read more →</a>
     </div>
-  </section>
+  </article>
 
-  <!-- 3. Bio‑Engineering & Health Tech -->
-  <section>
-    <h2>Biotech & Health Technology</h2>
-    <div class="grid">
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1587614382348-1c3b8b4a6d6f?auto=format&fit=crop&w=400&q=60" alt="Health">
-        <h3>CRISPR Gene‑Editing Kit</h3>
-        <p>A new CR
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1589827523465-8e0e4b4d0b60?auto=format&fit=crop&w=600&q=60" alt="Energy">
+    <div class="card-body">
+      <h3>Energy & Sustainability</h3>
+      <p>Solid‑state batteries from QuantumScape now deliver 300 Wh kg⁻¹, doubling the energy density of Li‑ion cells. Meanwhile, perovskite solar cells have surpassed 29% efficiency in commercial modules, a 3× increase in a single year.</p>
+      <a href="https://www.quantumscape.com/" target="_blank">Read more →</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1551230140-7f0c4a9d6a87?auto=format&fit=crop&w=600&q=60" alt="Biotech">
+    <div class="card-body">
+      <h3>Biotechnology & Gene Editing</h3>
+      <p>CRISPR‑based base editors now correct single‑nucleotide mutations in vivo with >90% precision. Moderna’s next‑generation mRNA platforms have reduced vaccine reactogenicity by 40%, enabling easier booster administration.</p>
+      <a href="https://www.modernatx.com/" target="_blank">Read more →</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://images.unsplash.com/photo-1523986371872-9d3e4e6a7b8f?auto=format&fit=crop&w=600&q=60" alt="Space">
+    <div class="card-body">
+      <h3>Space & Aviation</h3>
+      <p>SpaceX’s Starship prototype completed its first orbital flight, reaching 150 km altitude. NASA’s Artemis II mission will carry astronauts to the lunar orbit, marking the first crewed
