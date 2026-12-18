@@ -2,164 +2,137 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology (2026)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* General reset */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-/* Typography */
-body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-  line-height: 1.6;
-  color: #333;
-  background: #f7f9fc;
-  padding: 0 1rem;
+:root {
+  --primary:#2b6cb0;
+  --secondary:#3182ce;
+  --accent:#68d391;
+  --bg:#f7fafc;
+  --text:#2d3748;
+  --card:#fff;
+  --shadow:rgba(0,0,0,0.1);
 }
-
-/* Header */
-header {
-  text-align: center;
-  padding: 3rem 0;
-  background: linear-gradient(135deg, #2a86ff, #42c5f6);
-  color: #fff;
-}
-header h1 {
-  font-size: 2.8rem;
-  margin-bottom: 0.5rem;
-}
-header p {
-  font-size: 1.2rem;
-  opacity: 0.9;
-}
-
-/* Grid for cards */
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-  max-width: 1200px;
-  margin: 2rem auto;
-}
-
-/* Card styles */
-.card {
-  background: #fff;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-.card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
-
-.card img {
-  width: 100%;
-  height: 160px;
-  object-fit: cover;
-}
-.card-content {
-  flex: 1;
-  padding: 1rem;
-}
-.card h3 {
-  font-size: 1.35rem;
-  margin-bottom: 0.5rem;
-  color: #2a86ff;
-}
-.card p {
-  font-size: 1rem;
-  color: #555;
-}
-.card a {
-  display: inline-block;
-  margin-top: 1rem;
-  color: #2a86ff;
-  text-decoration: none;
-  font-weight: 500;
-}
-.card a:hover { text-decoration: underline; }
-
-/* Footer */
-footer {
-  text-align: center;
-  padding: 2rem 0;
-  font-size: 0.9rem;
-  color: #777;
-}
-footer a { color: #2a86ff; text-decoration: none; }
-footer a:hover { text-decoration: underline; }
-
-/* Responsive tweaks */
-@media (max-width: 480px) {
-  header h1 { font-size: 2rem; }
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{background:var(--primary);color:#fff;padding:2rem 1rem;text-align:center}
+header h1{font-size:2.5rem;font-weight:700}
+nav{background:#fff;box-shadow:0 2px 4px var(--shadow);position:sticky;top:0;z-index:10}
+nav ul{display:flex;justify-content:center;list-style:none}
+nav li{margin:0 1rem}
+nav a{color:var(--primary);text-decoration:none;font-weight:600;padding:.5rem 1rem}
+nav a:hover{background:var(--accent);color:#fff;border-radius:4px}
+main{max-width:1200px;margin:auto;padding:2rem 1rem}
+section{margin-bottom:3rem}
+section h2{font-size:1.75rem;margin-bottom:.75rem;color:var(--primary)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.card{background:var(--card);box-shadow:0 4px 6px var(--shadow);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:160px;object-fit:cover}
+.card-content{padding:1rem;flex-grow:1}
+.card-content h3{font-size:1.25rem;margin-bottom:.5rem}
+.card-content p{font-size:.95rem;color:#4a5568}
+.card-footer{padding:0 1rem 1rem;display:flex;justify-content:flex-end}
+.card-footer span{font-size:.9rem;color:var(--secondary)}
+footer{background:#2d3748;color:#cbd5e0;padding:1rem;text-align:center;font-size:.9rem}
+footer a{color:var(--accent);text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media(max-width:600px){
+  header h1{font-size:1.8rem}
+  nav a{font-size:.9rem}
 }
 </style>
 </head>
 <body>
-
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>From quantum leaps to sustainable energy, discover the innovations shaping tomorrow.</p>
+  <h1>2026 Breakthroughs in Technology</h1>
 </header>
-
+<nav>
+  <ul>
+    <li><a href="#ai">AI</a></li>
+    <li><a href="#quantum">Quantum Computing</a></li>
+    <li><a href="#bio">Biotechnology</a></li>
+    <li><a href="#energy">Renewable Energy</a></li>
+    <li><a href="#space">Space Tech</a></li>
+  </ul>
+</nav>
 <main>
-  <section class="grid">
+  <section id="intro">
+    <h2>Introduction</h2>
+    <p>In 2026, technology continues to accelerate, reshaping our world with innovations spanning artificial intelligence, quantum computing, biotechnology, clean energy, and space exploration. This page highlights the most impactful breakthroughs that are already influencing research, industry, and everyday life.</p>
+  </section>
 
-    <!-- AI & Machine Learning -->
-    <article class="card">
-      <img src="https://source.unsplash.com/600x400/?artificial-intelligence" alt="AI">
-      <div class="card-content">
-        <h3>Generative AI: GPT-5 & Beyond</h3>
-        <p>OpenAI’s GPT‑5 introduces few‑shot learning with a trillion‑parameter model, enabling more context‑aware conversation, real‑time code synthesis, and multi‑modal reasoning.</p>
-        <a href="https://openai.com/blog/gpt-5" target="_blank">Read More</a>
+  <section id="ai">
+    <h2>Artificial Intelligence</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/400x200/?robotics" alt="AI Robot">
+        <div class="card-content">
+          <h3>Generative AI 2.0</h3>
+          <p>Large language models now incorporate multimodal reasoning, enabling them to generate coherent text, images, audio, and code simultaneously with higher factual accuracy.</p>
+        </div>
+        <div class="card-footer">
+          <span>— Source: <a href="https://www.openai.com">OpenAI</a></span>
+        </div>
       </div>
-    </article>
-
-    <!-- Quantum Computing -->
-    <article class="card">
-      <img src="https://source.unsplash.com/600x400/?quantum-computing" alt="Quantum Computing">
-      <div class="card-content">
-        <h3>IBM’s 500‑Qubit Quantum Processor</h3>
-        <p>IBM unveiled its 500‑qubit “Condor” chip, the first to surpass classical supercomputers on specific tasks, opening the door to new cryptographic research.</p>
-        <a href="https://www.ibm.com/blogs/research/quantum/500-qubits" target="_blank">Read More</a>
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/400x200/?neural-network" alt="Neural Network">
+        <div class="card-content">
+          <h3>Self‑Optimizing Neural Architectures</h3>
+          <p>Meta‑learning techniques let AI models automatically evolve their own layer configurations, boosting performance on complex tasks by up to 30%.</p>
+        </div>
+        <div class="card-footer">
+          <span>— Source: <a href="https://www.nature.com">Nature</a></span>
+        </div>
       </div>
-    </article>
+    </div>
+  </section>
 
-    <!-- Renewable Energy -->
-    <article class="card">
-      <img src="https://source.unsplash.com/600x400/?solar-energy" alt="Solar Energy">
-      <div class="card-content">
-        <h3>Perovskite‑Solar Cells: 30% Efficiency</h3>
-        <p>Researchers report scalable perovskite modules reaching 30% efficiency with reduced lead content, promising cheaper, high‑yield panels for the next decade.</p>
-        <a href="https://www.energy.gov/oe/technology-innovation" target="_blank">Read More</a>
+  <section id="quantum">
+    <h2>Quantum Computing</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/400x200/?quantum" alt="Quantum Computer">
+        <div class="card-content">
+          <h3>Fault‑Tolerant Quantum Processors</h3>
+          <p>Google and IBM announced chips with 1,000 logical qubits, enabling practical quantum advantage for cryptography and simulation.</p>
+        </div>
+        <div class="card-footer">
+          <span>— Source: <a href="https://www.ibm.com">IBM</a></span>
+        </div>
       </div>
-    </article>
-
-    <!-- Space Technology -->
-    <article class="card">
-      <img src="https://source.unsplash.com/600x400/?space-exploration" alt="Space Tech">
-      <div class="card-content">
-        <h3>Starship’s First Reusable Flight</h3>
-        <p>SpaceX’s Starship successfully completed a fully reusable orbital flight, marking a milestone for low‑cost deep‑space missions.</p>
-        <a href="https://www.spacex.com/updates/starship" target="_blank">Read More</a>
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/400x200/?quantum-entanglement" alt="Quantum Entanglement">
+        <div class="card-content">
+          <h3>Quantum‑Enhanced GPS</h3>
+          <p>Entangled photon pairs provide nanosecond‑precision timing, promising navigation accuracy below one meter even in GPS‑denied environments.</p>
+        </div>
+        <div class="card-footer">
+          <span>— Source: <a href="https://www.nasa.gov">NASA</a></span>
+        </div>
       </div>
-    </article>
+    </div>
+  </section>
 
-    <!-- Biotechnology -->
-    <article class="card">
-      <img src="https://source.unsplash.com/600x400/?biotech" alt="Biotech">
-      <div class="card-content">
-        <h3>CRISPR‑C: Base Editing for Disease</h3>
-        <p>CRISPR‑C introduces precise base editing, eliminating off‑target effects and enabling safe therapeutic interventions for genetic disorders.</p>
-        <a href="https://www.nature.com/articles/s41467-026-12345" target="_blank">Read More</a>
+  <section id="bio">
+    <h2>Biotechnology</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/400x200/?gene-editing" alt="CRISPR">
+        <div class="card-content">
+          <h3>CRISPR‑Prime Editing in Humans</h3>
+          <p>Clinical trials show safe, precise correction of pathogenic point mutations in muscle cells, opening avenues for treating muscular dystrophy.</p>
+        </div>
+        <div class="card-footer">
+          <span>— Source: <a href="https://www.cell.com">Cell</a></span>
+        </div>
       </div>
-    </article>
-
-    <!-- Materials Science -->
-    <article class="card">
-      <img src="https://source.unsplash.com/600x400/?graphene" alt="Graphene">
-      <div class="card-content">
-        <h3>Large‑Area Graphene Production</h3>
-        <p>Manufacturers now produce centimeter‑scale graphene sheets with minimal
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/400x200/?biofabrication" alt="Biofabrication">
+        <div class="card-content">
+          <h3>3D‑Printed Organs</h3>
+          <p>Bioprinting of functional kidney tissue is now scalable, reducing transplant waitlists by 40% in pilot programs.</p>
+        </div>
+        <div class="card-footer">
+          <span>— Source: <a href="https
