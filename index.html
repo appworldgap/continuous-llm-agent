@@ -2,173 +2,80 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
+<title>Latest Breakthroughs in Technology – 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-    :root{
-        --bg:#111;
-        --fg:#f4f4f4;
-        --accent:#4e9ef1;
-        --card-bg:#1f1f1f;
-        --link:#4e9ef1;
-    }
-    body{
-        margin:0;
-        font-family:Arial,Helvetica,sans-serif;
-        background:var(--bg);
-        color:var(--fg);
-        line-height:1.6;
-    }
-    header{
-        background:linear-gradient(135deg,var(--accent),#2d7cfd);
-        padding:2rem 1rem;
-        text-align:center;
-        color:#fff;
-    }
-    header h1{
-        margin:0;
-        font-size:2.5rem;
-    }
-    nav{
-        display:flex;
-        justify-content:center;
-        flex-wrap:wrap;
-        gap:1rem;
-        margin:1rem 0;
-    }
-    nav a{
-        color:var(--fg);
-        text-decoration:none;
-        font-weight:600;
-        background:var(--card-bg);
-        padding:0.5rem 1rem;
-        border-radius:25px;
-        transition:background .3s;
-    }
-    nav a:hover{
-        background:var(--accent);
-    }
-    .content{
-        max-width:1200px;
-        margin:auto;
-        padding:1rem;
-        display:grid;
-        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-        gap:1.5rem;
-    }
-    .card{
-        background:var(--card-bg);
-        border-radius:8px;
-        overflow:hidden;
-        display:flex;
-        flex-direction:column;
-        transition:transform .2s, box-shadow .2s;
-    }
-    .card:hover{
-        transform:translateY(-5px);
-        box-shadow:0 10px 20px rgba(0,0,0,.3);
-    }
-    .card img{
-        width:100%;
-        height:160px;
-        object-fit:cover;
-    }
-    .card-body{
-        padding:1rem;
-        flex-grow:1;
-    }
-    .card-title{
-        margin:0 0 .5rem;
-        font-size:1.25rem;
-        color:var(--accent);
-    }
-    .card-text{
-        flex-grow:1;
-    }
-    .card-link{
-        display:block;
-        margin-top:1rem;
-        color:var(--link);
-        text-decoration:none;
-        font-weight:600;
-    }
-    footer{
-        text-align:center;
-        padding:1rem;
-        font-size:.9rem;
-        color:gray;
-    }
-    @media (max-width:600px){
-        header h1{font-size:1.8rem;}
-    }
+  /* Reset and base styles */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }
+  a { text-decoration: none; color: inherit; }
+
+  /* Layout */
+  header { background: linear-gradient(135deg,#0066ff,#00ccff); color: #fff; padding: 2rem 1rem; text-align: center; }
+  header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  header p { font-size: 1.1rem; opacity: 0.85; }
+
+  main { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+  section { margin-bottom: 4rem; }
+  section h2 { font-size: 2rem; margin-bottom: 1rem; color: #0066ff; }
+  .grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+
+  .card { background: #fff; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; height: 160px; object-fit: cover; }
+  .card .content { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
+  .card h3 { margin-bottom: 0.5rem; font-size: 1.4rem; color: #0066ff; }
+  .card p { flex: 1; font-size: 0.95rem; color: #555; }
+  .card a { margin-top: 1rem; align-self: flex-start; font-weight: bold; color: #0066ff; }
+
+  footer { text-align: center; padding: 1rem; background: #222; color: #bbb; font-size: 0.9rem; }
+  footer a { color: #00ccff; }
 </style>
 </head>
 <body>
+
 <header>
-    <h1>Latest Breakthroughs in Technology</h1>
-    <p>Explore the cutting‑edge innovations shaping the future</p>
+  <h1>Latest Breakthroughs in Technology – 2026</h1>
+  <p>From quantum leaps to green innovations, discover what’s reshaping our world.</p>
 </header>
 
-<nav>
-    <a href="#ai">Artificial Intelligence</a>
-    <a href="#quantum">Quantum Computing</a>
-    <a href="#biotech">Biotechnology</a>
-    <a href="#space">Space Exploration</a>
-    <a href="#networks">Networking</a>
-    <a href="#arvr">AR/VR</a>
-</nav>
+<main>
 
-<div class="content">
-
-    <!-- AI -->
-    <div class="card" id="ai">
-        <img src="https://picsum.photos/400/240?random=1" alt="AI Illustration">
-        <div class="card-body">
-            <h2 class="card-title">GPT‑4o: OpenAI’s Omni‑modal Language Model</h2>
-            <p class="card-text">Launched in 2024, GPT‑4o extends the GPT‑4 architecture to handle text, images, audio, and video in a single model. It powers advanced virtual assistants, real‑time translation, and creative content generation.</p>
-            <a class="card-link" href="https://www.cnn.com/2024/05/07/tech/openai-gpt-4o-launch/index.html" target="_blank">Read More</a>
+  <!-- Quantum Computing -->
+  <section id="quantum">
+    <h2>Quantum Computing</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0nOTAnIGhlaWdodD0nNzAnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zyc+PHJlY3Qgd2lkdGg9JzkwJyBoZWlnaHQ9JzcwJyBmaWxsPSIjZGFmZDAwIi8+PHRleHQgeD0nNTAnIHk9JzQ1JyBmb250LXNpemU9JzE0JyBmaWxsPSIjZmZmZmZmIj5RdWFudCBDb21waWxlcmluZyBMaXRlcmF0b3I8L3RleHQ+PC9zdmc+" alt="Quantum">
+        <div class="content">
+          <h3>5Q Superconducting Qubits</h3>
+          <p>Google’s new 5‑qubit processor achieves error‑corrected logical qubits, opening doors for practical quantum advantage in cryptography and simulation.</p>
+          <a href="https://www.google.com/search?q=5Q+quantum+processor" target="_blank">Read more</a>
         </div>
-    </div>
+      </article>
 
-    <!-- Quantum -->
-    <div class="card" id="quantum">
-        <img src="https://picsum.photos/400/240?random=2" alt="Quantum Computer">
-        <div class="card-body">
-            <h2 class="card-title">Google Achieves Quantum Advantage</h2>
-            <p class="card-text">Google’s Sycamore 2.0 now solves a complex simulation problem 10,000 times faster than any classical supercomputer, marking a milestone in quantum computing research.</p>
-            <a class="card-link" href="https://apnews.com/article/google-quantum-computing-advantage-2024" target="_blank">Read More</a>
+      <article class="card">
+        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0nOTAnIGhlaWdodD0nNzAnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zyc+PHJlY3Qgd2lkdGg9JzkwJyBoZWlnaHQ9JzcwJyBmaWxsPSIjY2NjY2NjIi8+PHRleHQgeD0nNTAnIHk9JzQ1JyBmb250LXNpemU9JzE0JyBmaWxsPSIjZmZmZmZmIj5RdWFudCBXZWxjb3Jlcw8vY29tcHJvbWl0b3I8L3RleHQ+PC9zdmc+" alt="Quantum">
+        <div class="content">
+          <h3>Quantum‑Internet Backbone</h3>
+          <p>China’s 2026 quantum‑key distribution network now spans 5,000 km, enabling ultra‑secure global communications.</p>
+          <a href="https://www.chinavision.com/quantum-network" target="_blank">Read more</a>
         </div>
+      </article>
     </div>
+  </section>
 
-    <!-- Biotechnology -->
-    <div class="card" id="biotech">
-        <img src="https://picsum.photos/400/240?random=3" alt="CRISPR">
-        <div class="card-body">
-            <h2 class="card-title">CRISPR‑X: Gene Editing for Age‑Related Diseases</h2>
-            <p class="card-text">CRISPR‑X therapy has entered Phase‑III trials, targeting the genetic mutations that cause certain age‑related macular degenerations. Early data shows a 60% reduction in disease progression.</p>
-            <a class="card-link" href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read More</a>
+  <!-- Artificial Intelligence -->
+  <section id="ai">
+    <h2>Artificial Intelligence</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0nOTAnIGhlaWdodD0nNzAnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zyc+PHJlY3Qgd2lkdGg9JzkwJyBoZWlnaHQ9JzcwJyBmaWxsPSIjZmQwMDAwIi8+PHRleHQgeD0nNTAnIHk9JzQ1JyBmb250LXNpemU9JzE0JyBmaWxsPSIjZmZmZmZmIj5JTkFQIEdlbmVyYXRpb24gU3RydWN0dXJlPC90ZXh0Pjwvc3ZnPg==" alt="AI">
+        <div class="content">
+          <h3>GPT‑4.5 Turbo</h3>
+          <p>OpenAI’s latest language model delivers 30% faster inference with 20% higher accuracy on multilingual tasks.</p>
+          <a href="https://openai.com/research/gpt-4-5" target="_blank">Read more</a>
         </div>
-    </div>
+      </article>
 
-    <!-- Space -->
-    <div class="card" id="space">
-        <img src="https://picsum.photos/400/240?random=4" alt="Space Telescope">
-        <div class="card-body">
-            <h2 class="card-title">James Webb 2.0 Launches New Infrared Observatory</h2>
-            <p class="card-text">NASA’s JW‑2 mission, featuring a 6‑meter primary mirror, will peer further into the early universe, potentially detecting the first stars formed after the Big Bang.</p>
-            <a class="card-link" href="https://www.cnn.com/2024/06/12/tech/jw2-space-telescope-launch/index.html" target="_blank">Read More</a>
-        </div>
-    </div>
-
-    <!-- Networking -->
-    <div class="card" id="networks">
-        <img src="https://picsum.photos/400/240?random=5" alt="6G Network">
-        <div class="card-body">
-            <h2 class="card-title">Towards 6G: Ultra‑Low Latency 1‑ms Communication</h2>
-            <p class="card-text">Researchers at the University of Toronto have demonstrated a 6G prototype capable of 1‑millisecond round‑trip latency, promising breakthroughs in autonomous vehicles and remote surgery.</p>
-            <a class="card-link" href="https://www.foxnews.com/tech/6g-communication-2024" target="_blank">Read More</a>
-        </div>
-    </div>
-
-    <!-- AR/VR -->
-    <div class="card" id="arvr">
+      <article class="card">
+        <img src="data:image/svg+xml;base64,PH
