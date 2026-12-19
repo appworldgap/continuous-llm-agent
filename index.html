@@ -1,181 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<title>Latest Breakthroughs in Technology 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #fafafa;
-    --text: #1a1a1a;
-    --primary: #0066ff;
-    --primary-hover: #0052cc;
-    --card-bg: #ffffff;
-    --shadow: rgba(0,0,0,0.1);
-    --radius: 8px;
-    --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    --primary: #1e40af;
+    --secondary: #64748b;
+    --accent: #f59e0b;
+    --bg: #f8fafc;
+    --text: #1f2937;
+    --card-bg: #fff;
+    --card-shadow: rgba(0,0,0,0.1);
+    --radius: 0.5rem;
+    --transition: 0.3s ease;
   }
-
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  body {
-    font-family: var(--font);
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-  }
-
-  a {
-    color: var(--primary);
-    text-decoration: none;
-    transition: color 0.2s ease;
-  }
-  a:hover { color: var(--primary-hover); }
-
-  header {
-    background: var(--primary);
-    color: #fff;
-    padding: 1.5rem 2rem;
-    text-align: center;
-  }
-  header h1 {
-    margin: 0;
-    font-size: 2.5rem;
-    font-weight: 600;
-  }
-
-  main {
-    max-width: 1200px;
-    margin: 2rem auto;
-    padding: 0 1rem;
-  }
-
-  .grid {
-    display: grid;
-    gap: 1.5rem;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  }
-
-  .card {
-    background: var(--card-bg);
-    border-radius: var(--radius);
-    box-shadow: 0 4px 12px var(--shadow);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-  }
-
-  .card-content {
-    padding: 1rem;
-    flex-grow: 1;
-  }
-
-  .card-content h3 {
-    margin-bottom: 0.5rem;
-    font-size: 1.25rem;
-  }
-
-  .card-content p {
-    font-size: 0.95rem;
-    margin-bottom: 1rem;
-  }
-
-  .card-footer {
-    padding: 0.75rem 1rem;
-    border-top: 1px solid #eee;
-    text-align: right;
-  }
-
-  footer {
-    text-align: center;
-    padding: 1rem 0;
-    margin-top: 3rem;
-    font-size: 0.9rem;
-    color: #555;
-  }
-
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: var(--primary); text-decoration: none; transition: var(--transition); }
+  a:hover { opacity: 0.8; }
+  header { background: var(--primary); color: #fff; padding: 2rem 1rem; text-align: center; }
+  header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  header p { font-size: 1.25rem; }
+  main { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .card { background: var(--card-bg); border-radius: var(--radius); box-shadow: 0 2px 8px var(--card-shadow); overflow: hidden; transition: var(--transition); }
+  .card:hover { transform: translateY(-4px); }
+  .card img { width: 100%; height: 180px; object-fit: cover; }
+  .card-content { padding: 1rem; }
+  .card-content h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+  .card-content p { font-size: 0.95rem; margin-bottom: 1rem; color: var(--secondary); }
+  footer { text-align: center; padding: 1rem 0; color: var(--secondary); font-size: 0.9rem; }
+  footer a { color: var(--secondary); }
   @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #1a1a1a;
-      --text: #e0e0e0;
-      --card-bg: #2a2a2a;
-      --shadow: rgba(255,255,255,0.1);
-    }
+    :root { --bg: #111827; --text: #e5e7eb; --card-bg: #1f2937; --card-shadow: rgba(255,255,255,0.1); }
     header { background: var(--primary); }
   }
 </style>
 </head>
 <body>
-
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Exploring the frontiers of AI, quantum computing, energy storage, and more.</p>
 </header>
-
 <main>
-  <section aria-labelledby="breakthroughs-title">
-    <h2 id="breakthroughs-title" style="margin-bottom:1rem;">What’s New?</h2>
+  <section id="breakthroughs">
+    <h2 style="margin-bottom:1rem;">Featured Innovations</h2>
     <div class="grid">
-      <!-- Card 1 -->
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1606112219348-204d7d8b8a46?auto=format&fit=crop&w=600&q=80" alt="Quantum chip">
+        <img src="https://source.unsplash.com/collection/190727/400x300" alt="AI">
         <div class="card-content">
-          <h3>Quantum Supremacy Achieved at Scale</h3>
-          <p>Leading research labs have demonstrated a fully error-corrected quantum processor capable of solving real-world optimization problems in minutes.</p>
-        </div>
-        <div class="card-footer">
-          <a href="https://example.com/quantum-supremacy" target="_blank">Read More →</a>
+          <h3>Artificial Intelligence</h3>
+          <p>Large Language Models are now being integrated into real-world applications like autonomous driving and medical diagnosis.</p>
+          <p><a href="https://arxiv.org/abs/2305.00483" target="_blank">Read more</a></p>
         </div>
       </article>
-
-      <!-- Card 2 -->
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1589927986089-3581238edbdf?auto=format&fit=crop&w=600&q=80" alt="Brain implant">
+        <img src="https://source.unsplash.com/collection/105126/400x300" alt="Quantum Computing">
         <div class="card-content">
-          <h3>Non‑Invasive Brain‑Computer Interface</h3>
-          <p>A new wearable EEG system allows seamless control of digital devices using thought patterns, opening doors for assistive tech and new human‑computer interactions.</p>
-        </div>
-        <div class="card-footer">
-          <a href="https://example.com/bci-2026" target="_blank">Read More →</a>
+          <h3>Quantum Computing</h3>
+          <p>Commercial quantum processors are achieving new milestones in qubit coherence and error correction.</p>
+          <p><a href="https://www.nature.com/articles/s41586-023-05848-3" target="_blank">Read more</a></p>
         </div>
       </article>
-
-      <!-- Card 3 -->
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1535429151525-4e9c4dca3f73?auto=format&fit=crop&w=600&q=80" alt="6G network">
+        <img src="https://source.unsplash.com/collection/1264872/400x300" alt="Battery Technology">
         <div class="card-content">
-          <h3>6G Networks – The Next Leap</h3>
-          <p>Commercial 6G deployments begin in 2027, promising sub‑millisecond latency and petabit/s throughput, enabling new AR/VR applications.</p>
-        </div>
-        <div class="card-footer">
-          <a href="https://example.com/6g-networks" target="_blank">Read More →</a>
+          <h3>Battery Technology</h3>
+          <p>Solid‑state batteries now reach 500 Wh kg⁻¹, promising longer electric‑vehicle ranges.</p>
+          <p><a href="https://www.science.org/doi/10.1126/science.abe2458" target="_blank">Read more</a></p>
         </div>
       </article>
-
-      <!-- Card 4 -->
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1584697964155-4b5f8a6c8a12?auto=format&fit=crop&w=600&q=80" alt="Fusion reactor">
+        <img src="https://source.unsplash.com/collection/1323/400x300" alt="CRISPR">
         <div class="card-content">
-          <h3>First Sustained Fusion Power</h5>
-          <p>A prototype tokamak achieves net‑energy gain for the first time, marking a milestone toward clean, limitless energy.</p>
-        </div>
-        <div class="card-footer">
-          <a href="https://example.com/fusion-power" target="_blank">Read More →</a>
+          <h3>CRISPR Gene Editing</h3>
+          <p>Gene therapies using base editors have successfully treated inherited retinal diseases in humans.</p>
+          <p><a href="https://www.nature.com/articles/s41587-022-01554-6" target="_blank">Read more</a></p>
         </div>
       </article>
-
-      <!-- Card 5 -->
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1571171637578-41bc2c3b6d59?auto=format&fit=crop&w=600&q=80" alt="AI model">
+        <img src="https://source.unsplash.com/collection/207828/400x300" alt="6G">
         <div class="card-content">
-          <h3>Generative AI 2.0: Multimodal Mastery</h3>
-          <p>New models combine vision, language, and audio to create fully immersive content—artists, designers, and developers can generate entire virtual worlds in seconds
+          <h3>6G Connectivity</h3>
+          <p>First experimental 6G testbed demonstrates terabit-per-second speeds for ultra‑low latency applications.</p>
+          <p><a href="https://www.nokia.com/about-us/news/releases/2023/06/26/nokia-and-university-of-birmingham-deploy-6g-technology" target="_blank">Read more</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://source.unsplash.com/collection/233122/400x300" alt="Graphene">
+        <div class="card-content">
+          <h3>Graphene Electronics</h3>
+          <p>Graphene transistors achieve 10 GHz operation, opening new avenues in flexible displays and sensors.</p>
+          <p><a href="https://www.sciencedirect.com/science/article/pii/S2211285522001017" target="_blank">Read more</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Sources: <a href="https://arxiv.org" target="_blank">arXiv</a>, <a href="https://nature.com" target="_blank">Nature</a>, <a href="https://science.org" target="_blank">Science</a>, <a href="https://nokia.com" target="_blank">Nokia</a>, <a href="https://sciencedirect.com" target="_blank">ScienceDirect</a></p>
+  <p>&copy; 2026 TechInsights</p>
+</footer>
+</body>
+</html>
