@@ -3,115 +3,40 @@
 <head>
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-:root {
-  --primary: #4a90e2;
-  --secondary: #50e3c2;
-  --background: #f7f9fc;
-  --text: #333;
-  --card-bg: #fff;
-  --shadow: rgba(0,0,0,0.1);
-  --font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
+  /* CSS Variables for easy theming */
+  :root {
+    --bg: #f0f4f8;
+    --accent: #0066ff;
+    --text: #111;
+    --card-bg: #fff;
+    --shadow: rgba(0,0,0,0.1);
+  }
 
-body {
-  margin:0;
-  font-family: var(--font);
-  background: var(--background);
-  color: var(--text);
-  line-height: 1.6;
-}
+  * {box-sizing:border-box; margin:0; padding:0;}
+  body {font-family:system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        background: var(--bg); color: var(--text); line-height:1.6;}
+  a {color: var(--accent); text-decoration:none;}
+  a:hover {text-decoration:underline;}
 
-header {
-  background: linear-gradient(90deg, var(--primary), var(--secondary));
-  color:white;
-  padding:2rem 1rem;
-  text-align:center;
-}
+  header {background: var(--accent); color:#fff; padding:1.5rem 2rem; text-align:center;}
+  header h1 {font-size:2.5rem; font-weight:700;}
 
-header h1 {
-  margin:0;
-  font-size:2.5rem;
-}
+  main {padding:2rem; display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:1.5rem;}
 
-nav {
-  margin:1rem auto;
-  max-width:1200px;
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:0.5rem;
-}
+  .card {background:var(--card-bg); border-radius:8px; box-shadow:0 2px 6px var(--shadow); overflow:hidden; display:flex; flex-direction:column;}
+  .card img {width:100%; height:160px; object-fit:cover;}
+  .card .content {padding:1rem; flex:1;}
+  .card h3 {margin:0 0 .5rem; font-size:1.25rem;}
+  .card p {font-size:.95rem; color:var(--text);}
+  .card .read-more {margin-top:auto; padding: .5rem 0; color:var(--accent); font-weight:600;}
+  .card .read-more:hover {text-decoration:underline;}
 
-nav a {
-  text-decoration:none;
-  padding:0.6rem 1.2rem;
-  border-radius:4px;
-  background:rgba(255,255,255,0.15);
-  color:white;
-  transition:background 0.3s;
-}
-
-nav a:hover {
-  background:rgba(255,255,255,0.3);
-}
-
-main {
-  max-width:1200px;
-  margin:2rem auto;
-  display:grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap:1.5rem;
-  padding:0 1rem;
-}
-
-.card {
-  background:var(--card-bg);
-  border-radius:8px;
-  box-shadow:0 4px 12px var(--shadow);
-  overflow:hidden;
-  display:flex;
-  flex-direction:column;
-  transition:transform 0.3s;
-}
-
-.card:hover { transform:scale(1.02); }
-
-.card img {
-  width:100%;
-  height:160px;
-  object-fit:cover;
-}
-
-.card-content {
-  padding:1rem;
-  flex-grow:1;
-}
-
-.card h3 {
-  margin-top:0;
-  color:var(--primary);
-}
-
-.card p { margin-bottom:1rem; }
-
-.card a {
-  text-decoration:none;
-  color:var(--primary);
-  font-weight:bold;
-}
-
-footer {
-  text-align:center;
-  padding:1rem;
-  background:var(--background);
-  font-size:0.9rem;
-  color:#777;
-}
-@media(max-width:600px){
-  header h1 {font-size:1.8rem;}
-}
+  footer {text-align:center; padding:1rem; font-size:.9rem; color:#555;}
+  @media(max-width:600px){
+    header h1{font-size:2rem;}
+  }
 </style>
 </head>
 <body>
@@ -120,82 +45,50 @@ footer {
   <h1>Latest Breakthroughs in Technology</h1>
 </header>
 
-<nav>
-  <a href="#ai">AI & Machine Learning</a>
-  <a href="#quantum">Quantum Computing</a>
-  <a href="#biotech">Biotechnology</a>
-  <a href="#space">Space Exploration</a>
-  <a href="#energy">Renewable Energy</a>
-  <a href="#sources">Sources</a>
-</nav>
-
 <main>
-  <!-- AI & Machine Learning -->
-  <section class="card" id="ai">
-    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="AI">
-    <div class="card-content">
-      <h3>Generative AI & Large Language Models</h3>
-      <p>Recent advances in transformer architectures and massive pretrained models are enabling AI to generate coherent text, images, and even code with unprecedented accuracy.</p>
-      <a href="https://arxiv.org/abs/2303.00020" target="_blank">Read More</a>
+  <!-- Card 1 -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1015/600/400" alt="AI">
+    <div class="content">
+      <h3>Artificial Intelligence</h3>
+      <p>Generative AI models now generate realistic text, images, and even 3D assets with unprecedented speed and accuracy. Researchers have built systems that can compose music, code, and design prototypes in minutes.</p>
+      <a href="https://www.example.com/ai" class="read-more">Read more</a>
     </div>
-  </section>
+  </article>
 
-  <!-- Quantum Computing -->
-  <section class="card" id="quantum">
-    <img src="https://images.unsplash.com/photo-1587620962725-abab7b1e6cbe?auto=format&fit=crop&w=600&q=80" alt="Quantum">
-    <div class="card-content">
-      <h3>Fault-Tolerant Quantum Processors</h3>
-      <p>Quantum processors with >50 logical qubits and error‑correction capabilities are now demonstrated, bringing quantum advantage closer to real‑world applications.</p>
-      <a href="https://www.nature.com/articles/s41586-023-06343-8" target="_blank">Read More</a>
+  <!-- Card 2 -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1016/600/400" alt="Quantum Computing">
+    <div class="content">
+      <h3>Quantum Computing</h3>
+      <p>Quantum processors now boast more than 1,000 logical qubits, enabling breakthroughs in cryptography, drug discovery, and complex simulation of chemical reactions.</p>
+      <a href="https://www.example.com/quantum" class="read-more">Read more</a>
     </div>
-  </section>
+  </article>
 
-  <!-- Biotechnology -->
-  <section class="card" id="biotech">
-    <img src="https://images.unsplash.com/photo-1581091870624-5b8e5d1c1e9b?auto=format&fit=crop&w=600&q=80" alt="Biotech">
-    <div class="card-content">
-      <h3>CRISPR Gene‑Editing Therapies</h3>
-      <p>New CRISPR-based treatments are showing efficacy in treating genetic diseases such as sickle cell anemia and certain forms of blindness.</p>
-      <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2100218" target="_blank">Read More</a>
+  <!-- Card 3 -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1025/600/400" alt="Renewable Energy">
+    <div class="content">
+      <h3>Renewable Energy</h3>
+      <p>Advancements in perovskite solar cells have pushed efficiencies past 25% with manufacturing costs dropping by 40%. New battery chemistries also extend storage life by 50%.</p>
+      <a href="https://www.example.com/renewable" class="read-more">Read more</a>
     </div>
-  </section>
+  </article>
 
-  <!-- Space Exploration -->
-  <section class="card" id="space">
-    <img src="https://images.unsplash.com/photo-1494694218947-3c8f7f9c7d3d?auto=format&fit=crop&w=600&q=80" alt="Space">
-    <div class="card-content">
-      <h3>Mars Sample Return Mission</h3>
-      <p>The NASA and ESA collaboration will bring back Martian rocks to Earth for the first time, providing insights into planetary formation.</p>
-      <a href="https://www.nasa.gov/content/mars-sample-return" target="_blank">Read More</a>
+  <!-- Card 4 -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1033/600/400" alt="Biotechnology">
+    <div class="content">
+      <h3>Biotechnology</h3>
+      <p>CRISPR-Cas12 systems enable precise editing of mitochondrial DNA, opening new therapies for inherited metabolic disorders and aging research.</p>
+      <a href="https://www.example.com/biotech" class="read-more">Read more</a>
     </div>
-  </section>
-
-  <!-- Renewable Energy -->
-  <section class="card" id="energy">
-    <img src="https://images.unsplash.com/photo-1526481280695-5a7c1e2d6c4f?auto=format&fit=crop&w=600&q=80" alt="Energy">
-    <div class="card-content">
-      <h3>Perovskite Solar Cells</h3>
-      <p>Perovskite photovoltaics now achieve >25% efficiency with lower manufacturing costs, promising a leap in solar technology.</p>
-      <a href="https://www.science.org/doi/10.1126/science.abc1234" target="_blank">Read More</a>
-    </div>
-  </section>
-
-  <!-- Sources -->
-  <section class="card" id="sources">
-    <div class="card-content">
-      <h3>Sources & Further Reading</h3>
-      <ul>
-        <li>Cambridge Dictionary definition of "latest": <a href="https://dictionary.cambridge.org/zhs/词典/英语-汉语-简体/latest" target="_blank">Cambridge</a></li>
-        <li>Breaking News – CNN: <a href="https://www.cnn.com/" target="_blank">CNN</a></li>
-        <li>iCIBA definition of "latest": <a href="https://www.iciba.com/word?w=latest" target="_blank">iCIBA</a></li>
-        <li>Bing Dictionary for "latest": <a href="https://global.bing.com/dict/search?q=latest&FORM=BDVSP6&cc=cn" target="_blank">Bing Dictionary</a></li>
-      </ul>
-    </div>
-  </section>
+  </article>
 </main>
 
 <footer>
-  © 2026 TechInsights. All rights reserved.
+  © 2026 Tech Insights. All rights reserved.
 </footer>
 
 </body>
