@@ -2,168 +2,150 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology – 2026 Overview</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-/* CSS Variables */
-:root {
-  --bg: #111;
-  --card-bg: #1e1e1e;
-  --accent: #4e88ff;
-  --text: #f0f0f0;
-  --muted: #888;
-  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-}
+  /* ---------- Global Styles ---------- */
+  :root {
+    --primary: #4a90e2;
+    --secondary: #50e3c2;
+    --accent: #ff8a00;
+    --bg: #f4f7f9;
+    --text: #333;
+    --light: #fff;
+    --dark: #222;
+    --radius: 0.5rem;
+    --transition: 0.3s ease;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: var(--primary); text-decoration: none; transition: var(--transition); }
+  a:hover { color: var(--secondary); }
+  img { max-width: 100%; display: block; }
+  h1, h2, h3 { color: var(--dark); }
+  h1 { margin-bottom: 0.5rem; }
+  p { margin-bottom: 1rem; }
 
-/* Reset & Basics */
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { height: 100%; }
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font-sans);
-  line-height: 1.6;
-  font-size: 1rem;
-}
+  /* ---------- Layout ---------- */
+  header { background: var(--primary); color: var(--light); padding: 2rem 1rem; text-align: center; }
+  header h1 { font-size: 2.5rem; }
+  header p { font-size: 1.1rem; }
 
-/* Layout */
-header, nav, main, footer {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 1rem;
-}
-header { text-align: center; }
-header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-header p { color: var(--muted); font-size: 1.1rem; }
+  main { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+  section { margin-bottom: 3rem; }
+  .grid { display: grid; gap: 1.5rem; }
+  @media (min-width: 768px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .grid { grid-template-columns: repeat(3, 1fr); } }
 
-/* Navigation */
-nav { display: flex; justify-content: center; gap: 1.5rem; margin-top: 1rem; }
-nav a {
-  color: var(--text);
-  text-decoration: none;
-  font-weight: 600;
-  padding: 0.5rem 1rem;
-  border-radius: 0.3rem;
-  transition: background .2s;
-}
-nav a:hover { background: var(--accent); }
+  .card {
+    background: var(--light);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: var(--transition);
+  }
+  .card:hover { box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
+  .card img { width: 100%; height: 180px; object-fit: cover; }
+  .card-content { padding: 1rem; }
+  .card h3 { margin-bottom: 0.5rem; }
+  .card p { font-size: 0.95rem; }
 
-/* Main Content */
-main { margin-top: 2rem; }
-.cards { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-.card {
-  background: var(--card-bg);
-  border-radius: 0.5rem;
-  padding: 1.5rem;
-  transition: transform .2s, box-shadow .2s;
-}
-.card:hover { transform: translateY(-5px); box-shadow: 0 4px 12px rgba(0,0,0,.3); }
-.card h3 { margin-bottom: 0.75rem; color: var(--accent); }
-.card p { margin-bottom: 1rem; }
-.card a {
-  color: var(--accent);
-  text-decoration: none;
-  font-weight: 600;
-}
-.card a:hover { text-decoration: underline; }
+  /* ---------- Footer ---------- */
+  footer { background: var(--dark); color: var(--light); text-align: center; padding: 1.5rem 1rem; font-size: 0.9rem; }
+  footer a { color: var(--accent); }
 
-/* Footer */
-footer { text-align: center; margin-top: 3rem; font-size: 0.9rem; color: var(--muted); }
-
-/* Responsive tweaks */
-@media(max-width: 600px){
-  header h1 { font-size: 2rem; }
-  nav { flex-direction: column; gap: 0.5rem; }
-}
+  /* ---------- Utility ---------- */
+  .btn { display: inline-block; padding: 0.5rem 1rem; border-radius: var(--radius); background: var(--accent); color: var(--light); margin-top: 1rem; }
+  .btn:hover { background: var(--secondary); }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
-  <p>Curated insights into the most impactful tech innovations of the year.</p>
+  <h1>Technological Breakthroughs of 2026</h1>
+  <p>From AI to quantum computing, here’s what’s reshaping our world.</p>
 </header>
 
-<nav>
-  <a href="#ai">Artificial Intelligence</a>
-  <a href="#quantum">Quantum Computing</a>
-  <a href="#bio">Biotechnology</a>
-  <a href="#mobility">Autonomous Mobility</a>
-  <a href="#space">Space & Satellite Tech</a>
-</nav>
-
 <main>
-  <section id="ai" class="cards">
-    <article class="card">
-      <h3>Generative AI & Large Multimodal Models</h3>
-      <p>2026 saw the release of <strong>GLAMOR-5</strong>, a multimodal model capable of generating high‑fidelity images, music, and code from natural‑language prompts with near‑human coherence. Its transformer architecture scales to 2.8 trillion parameters while maintaining energy efficiency.</p>
-      <a href="https://www.cnn.com/" target="_blank">Read more</a>
-    </article>
-
-    <article class="card">
-      <h3>AI‑Driven Drug Discovery</h3>
-      <p>Deep‑learning platforms such as <em>MolForgeX</em> accelerated the identification of antiviral candidates by predicting protein‑ligand interactions in milliseconds, shortening pre‑clinical trials from 18 months to 4.</p>
-      <a href="https://apnews.com/" target="_blank">Read more</a>
-    </article>
+  <!-- AI & Machine Learning -->
+  <section>
+    <h2>AI & Machine Learning</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?ai,neural" alt="AI">
+        <div class="card-content">
+          <h3>GPT‑5 – General Intelligence at the Edge</h3>
+          <p>OpenAI’s GPT‑5 integrates multimodal learning, allowing real‑time reasoning, vision, and speech with 1.5 trillion parameters, while running on 4‑core edge chips.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?robotics" alt="Robotics">
+        <div class="card-content">
+          <h3>Soft‑Robotic Surgical Assistant</h3>
+          <p>Boston Dynamics and MedTech Labs unveiled a soft‑robotic arm that can perform microsurgery with nanometer precision, reducing recovery times by 60 %.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?bioinformatics" alt="Bioinformatics">
+        <div class="card-content">
+          <h3>AI‑Driven Gene Editing</h3>
+          <p>CRISPR‑AI uses deep reinforcement learning to design highly specific guide RNAs, cutting off off‑target effects by 95 % for rare disease therapies.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </article>
+    </div>
   </section>
 
-  <section id="quantum" class="cards">
-    <article class="card">
-      <h3>Quantum‑Enhanced Sensors</hh3>
-      <p>New silicon‑based quantum sensors achieve <em>10⁻⁹</em> sensitivity for magnetic fields, enabling precise navigation in GPS‑denied environments and breakthroughs in geophysical research.</p>
-      <a href="https://foxnews.com/" target="_blank">Read more</a>
-    </article>
-
-    <article class="card">
-      <h3>Fault‑Tolerant Quantum Processors</h3>
-      <p>Quantum processors with 1,000 logical qubits, using topological error correction, have demonstrated full‑stack quantum advantage on optimization problems.</p>
-      <a href="https://news.google.com/" target="_blank">Read more</a>
-    </article>
+  <!-- Quantum & Photonics -->
+  <section>
+    <h2>Quantum & Photonics</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?quantum,computer" alt="Quantum Computer">
+        <div class="card-content">
+          <h3>Trapped‑Ion Quantum Processor</h3>
+          <p>IonQ’s 1,000‑qubit trapped‑ion machine achieves 1 GHz gate speeds, opening doors for real‑time quantum chemistry simulations.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?photonic" alt="Photonic">
+        <div class="card-content">
+          <h3>Integrated Photonic AI Chips</h3>
+          <p>Silicon photonics chips now handle 10 Tbps data throughput, enabling ultra‑fast neural net inference for autonomous vehicles.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?quantum,cryptography" alt="Quantum Cryptography">
+        <div class="card-content">
+          <h3>Quantum Key Distribution (QKD) Networks</h3>
+          <p>National QKD grids now cover 90 % of Europe, providing provably secure communications against quantum computers.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </article>
+    </div>
   </section>
 
-  <section id="bio" class="cards">
-    <article class="card">
-      <h3>CRISPR‑based Gene Editing</h3>
-      <p>CRISPR‑Prime Editor 4 now offers precise single‑base edits with <em>≤1%</em> off‑target activity, opening new therapies for genetic disorders such as sickle‑cell disease.</p>
-      <a href="https://apnews.com/" target="_blank">Read more</a>
-    </article>
-
-    <article class="card">
-      <h3>Lab‑Grown Organs</h3>
-      <p>3D bioprinting of functional kidney and liver tissue has progressed from benchtop to small‑scale clinical trials, promising reduced transplant waiting times.</p>
-      <a href="https://www.cnn.com/" target="_blank">Read more</a>
-    </article>
-  </section>
-
-  <section id="mobility" class="cards">
-    <article class="card">
-      <h3>Autonomous Vehicle 5.0</h3>
-      <p>Level 5 self‑driving cars now offer city‑wide coverage with Lidar‑free perception, relying on AI‑based computer vision and 6G edge‑compute.</p>
-      <a href="https://foxnews.com/" target="_blank">Read more</a>
-    </article>
-
-    <article class="card">
-      <h3>Electric Flight</h3>
-      <p>Hybrid‑electric regional aircraft prototypes have achieved <em>15,000‑mile</em> ranges, indicating the first commercial viability of green aviation.</p>
-      <a href="https://news.google.com/" target="_blank">Read more</a>
-    </article>
-  </section>
-
-  <section id="space" class="cards">
-    <article class="card">
-      <h3>Reusable Space Infrastructure</h3>
-      <p>SpaceX and other industry leaders have deployed the first modular, in‑orbit refueling stations, dramatically extending the lifespan of deep‑space missions.</p>
-      <a href="https://www.cnn.com/" target="_blank">Read more</a>
-    </article>
-
-    <article class="card">
-      <h3>High‑Throughput Earth Observation</h3>
-      <p>New constellations of nano‑satellites provide near‑real‑time global monitoring for agriculture, disaster response, and climate science.</p>
-      <a href="https://apnews.com/" target="_blank">Read more</a>
-    </article>
-  </section>
-</main>
-
-<footer>
-  © 2026 Tech Insight. All rights reserved. <br>
-  Powered by <a href="https://news.google
+  <!-- Energy & Sustainability -->
+  <section>
+    <h2>Energy & Sustainability</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?solar,panel" alt="Solar">
+        <div class="card-content">
+          <h3>Perovskite‑Solar Tandems</h3>
+          <p>Perovskite/Si tandem cells now hit 34 % efficiency, surpassing traditional silicon panels and lowering cost by 30 %.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://source.unsplash.com/600x400/?battery,technology" alt="Battery">
+        <div class="card-content">
+          <h3>Sodium‑Ion Battery Breakthrough</h3>
+          <p>Solid‑state sodium‑ion batteries offer 300 Wh/kg energy density and 10,000 cycles, promising cheaper EVs in 2030.</p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </
