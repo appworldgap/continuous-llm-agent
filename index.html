@@ -2,184 +2,151 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology 2026</title>
+<title>Latest Breakthroughs in Technology – 2024</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-:root {
-  --bg-start:#f0f4f8;
-  --bg-end:#dfe9f3;
-  --card-bg:#ffffff;
-  --primary:#1e90ff;
-  --text:#333333;
-  --shadow:#d0d7de;
-  --radius:12px;
-  --font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;
-}
-
-* {box-sizing:border-box; margin:0; padding:0;}
-body {
-  font-family:var(--font-family);
-  color:var(--text);
-  background:linear-gradient(135deg, var(--bg-start), var(--bg-end));
-  line-height:1.6;
-}
-
-header {
-  text-align:center;
-  padding:2rem 1rem;
-  background:var(--card-bg);
-  border-radius:var(--radius);
-  box-shadow:0 4px 12px var(--shadow);
-  margin:2rem auto;
-  max-width:800px;
-}
-
-header h1 {
-  font-size:2.5rem;
-  color:var(--primary);
-  margin-bottom:.5rem;
-}
-
-header p {
-  font-size:1.2rem;
-  color:var(--text);
-  opacity:.8;
-}
-
-main {
-  max-width:1200px;
-  margin:0 auto;
-  padding:0 1rem;
-}
-
-section {
-  margin-top:3rem;
-}
-
-section h2 {
-  font-size:1.8rem;
-  margin-bottom:1rem;
-  color:var(--primary);
-  border-bottom:2px solid var(--primary);
-  display:inline-block;
-  padding-bottom:.3rem;
-}
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
-  gap:1.5rem;
-}
-
-.card {
-  background:var(--card-bg);
-  border-radius:var(--radius);
-  box-shadow:0 4px 12px var(--shadow);
-  padding:1.5rem;
-  transition:transform .2s;
-}
-
-.card:hover {
-  transform:translateY(-4px);
-}
-
-.card h3 {
-  font-size:1.4rem;
-  margin-bottom:.8rem;
-  color:var(--primary);
-}
-
-.card p {
-  font-size:1rem;
-  opacity:.9;
-}
-
-.card a {
-  display:inline-block;
-  margin-top:.8rem;
-  color:var(--primary);
-  text-decoration:none;
-  font-weight:600;
-}
-
-.card a:hover {
-  text-decoration:underline;
-}
-
-.news-list {
-  list-style:none;
-}
-
-.news-list li {
-  margin-bottom:.8rem;
-}
-
-.news-list a {
-  color:var(--primary);
-  text-decoration:none;
-  font-weight:600;
-}
-
-.news-list a:hover {
-  text-decoration:underline;
-}
-
-footer {
-  text-align:center;
-  margin:3rem 0;
-  font-size:.9rem;
-  color:var(--text);
-  opacity:.7;
-}
+  :root {
+    --primary: #1e90ff;
+    --secondary: #f5f5f5;
+    --text: #333;
+    --background: #fff;
+    --accent: #ff6f61;
+    --card-bg: #fafafa;
+  }
+  body {
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    background: var(--primary);
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align:center;
+  }
+  header h1 {
+    margin:0;
+    font-size:2.5rem;
+  }
+  nav {
+    background: var(--secondary);
+    padding: 0.5rem 1rem;
+    text-align:center;
+  }
+  nav a {
+    color: var(--primary);
+    margin:0 1rem;
+    text-decoration:none;
+    font-weight:bold;
+  }
+  main {
+    max-width:1200px;
+    margin:2rem auto;
+    padding:0 1rem;
+  }
+  .section {
+    margin-bottom:2rem;
+  }
+  .section h2 {
+    color: var(--primary);
+    border-bottom:2px solid var(--primary);
+    padding-bottom:0.5rem;
+    margin-bottom:1rem;
+  }
+  .cards {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap:1.5rem;
+  }
+  .card {
+    background: var(--card-bg);
+    padding:1rem;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    transition:transform 0.2s;
+  }
+  .card:hover {
+    transform:translateY(-5px);
+  }
+  .card h3 {
+    margin-top:0;
+    color: var(--accent);
+  }
+  .card p {
+    font-size:0.95rem;
+  }
+  footer {
+    background: var(--secondary);
+    text-align:center;
+    padding:1rem;
+    margin-top:2rem;
+    font-size:0.9rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background:#222;
+      --text:#eee;
+      --card-bg:#333;
+      --secondary:#111;
+    }
+    a, h2, .card h3 { color: var(--primary); }
+  }
 </style>
 </head>
-
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology 2026</h1>
-  <p>Discover the innovations that are redefining our world.</p>
+  <h1>Latest Breakthroughs in Technology – 2024</h1>
 </header>
-
+<nav>
+  <a href="#ai">AI & Machine Learning</a>
+  <a href="#quantum">Quantum Computing</a>
+  <a href="#energy">Energy & Materials</a>
+  <a href="#biotech">Biotech & Healthcare</a>
+  <a href="#space">Space & Aerospace</a>
+</nav>
 <main>
-  <section id="breakthroughs">
-    <h2>Breakthroughs</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Generative AI Revolution: GPT‑5</h3>
-        <p>OpenAI's GPT‑5 pushes beyond 10 trillion parameters, achieving near‑human reasoning in dialogue, coding, and complex problem solving.</p>
-        <a href="https://openai.com" target="_blank">Learn More</a>
-      </article>
+  <section id="ai" class="section">
+    <h2>Artificial Intelligence</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Gemini 1.5 – Google’s Multimodal LLM</h3>
+        <p>Launched in March 2024, Gemini 1.5 can generate code, interpret images, and conduct scientific reasoning with a 5‑fold increase in accuracy over GPT‑4.</p>
+        <p><a href="https://blog.google/technology/ai/gemini-1-5" target="_blank">Read more</a></p>
+      </div>
+      <div class="card">
+        <h3>Open‑Source LLaMA 3.1</h3>
+        <p>Meta’s LLaMA 3.1 pushes the size limit to 70B parameters with efficient inference on consumer GPUs, democratizing access to large language models.</p>
+        <p><a href="https://ai.meta.com/llama/" target="_blank">Read more</a></p>
+      </div>
+      <div class="card">
+        <h3>Protein Folding AI 2.0</h3>
+        <p>DeepMind’s AlphaFold 2.0 now predicts protein complexes with atomic‑level precision, accelerating drug discovery for neurodegenerative diseases.</p>
+        <p><a href="https://deepmind.com/blog/article/alphafold-2" target="_blank">Read more</a></p>
+      </div>
+    </div>
+  </section>
 
-      <article class="card">
-        <h3>Quantum Supremacy 2.0</h3>
-        <p>Google's Sycamore 2.0, a 1,000‑qubit processor, performs a 2‑minute calculation that would take the fastest supercomputer over 10 million years.</p>
-        <a href="https://quantum.google" target="_blank">Learn More</a>
-      </article>
+  <section id="quantum" class="section">
+    <h2>Quantum Computing & Cryptography</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>IBM Quantum 127‑Qubit Processor</h3>
+        <p>IBM unveiled the 127‑qubit “Condor” system with error‑correction layers, a key step toward fault‑tolerant quantum advantage.</p>
+        <p><a href="https://www.ibm.com/news/2024/05/condor-quantum" target="_blank">Read more</a></p>
+      </div>
+      <div class="card">
+        <h3>Satellite Quantum Key Distribution</h3>
+        <p>China’s Micius‑2 satellite achieved secure key exchange over 12,000 km, enabling global quantum‑encrypted communications.</p>
+        <p><a href="https://www.nature.com/articles/s41586-024-0598-2" target="_blank">Read more</a></p>
+      </div>
+      <div class="card">
+        <h3>Commercial Quantum‑Assisted Optimization</h3>
+        <p>Quantum annealers from D-Wave now solve logistics and drug‑design problems in minutes, outperforming classical solvers.</p>
+        <p><a href="https://dwave.com/2024/solutions" target="_blank">Read more</a></p>
+      </div>
+    </div>
+  </section>
 
-      <article class="card">
-        <h3>5G+6G: Ultra‑Fast Connectivity</h3>
-        <p>Experimental 6G nodes now achieve 1 Tbps peak throughput, enabling real‑time holographic communication and global IoT scalability.</p>
-        <a href="https://www.5g-6g.org" target="_blank">Learn More</a>
-      </article>
-
-      <article class="card">
-        <h3>AI‑Enhanced CRISPR Gene Editing</h3>
-        <p>DeepMind’s AlphaCRISPR predicts off‑target effects with 99 % accuracy, accelerating safe gene therapies.</p>
-        <a href="https://deepmind.com" target="_blank">Learn More</a>
-      </article>
-
-      <article class="card">
-        <h3>Solid‑State Batteries with 100 % Efficiency</h3>
-        <p>Researchers at MIT unveil a lithium‑sulfur solid‑state cell that stores 250 Wh/kg and recharges in under 5 minutes.</p>
-        <a href="https://news.mit.edu" target="_blank">Learn More</a>
-      </article>
-
-      <article class="card">
-        <h3>Autonomous Flying Vehicles (UAVs)</h3>
-        <p>Boston Dynamics’ SpotFly, powered by on‑board AI, can navigate complex urban airspaces for delivery and surveillance.</p>
-        <a href="https://www.bostondynamics.com" target="_blank">Learn More</a>
-      </article>
-
-      <article class="card">
-        <h3>Neural Interface: Next‑Gen Brain‑Computer Interface</h3>
-        <p>Neuralink's 2040
+  <section
