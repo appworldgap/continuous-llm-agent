@@ -3,171 +3,152 @@
 <head>
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-:root {
-  --primary: #1a73e8;
-  --secondary: #f7fafc;
-  --text: #222;
-  --light: #f8f9fa;
-  --card-bg: #fff;
-  --card-shadow: rgba(0,0,0,0.1);
-}
-* {
-  box-sizing: border-box;
-}
-body {
-  margin:0;
-  font-family: 'Inter', sans-serif;
-  color: var(--text);
-  background-color: var(--secondary);
-}
-a {
-  text-decoration: none;
-  color: inherit;
-}
-header {
-  background: var(--primary);
-  color: #fff;
-  padding: 1.5rem 2rem;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-}
-header h1 {
-  font-weight:700;
-  font-size:1.75rem;
-}
-nav a {
-  margin-left:1.5rem;
-  color:#fff;
-  font-weight:600;
-}
-.hero {
-  text-align:center;
-  padding:4rem 2rem;
-  background: linear-gradient(135deg,#1a73e8 0,#6d8bf5 100%);
-  color:#fff;
-}
-.hero h2 {
-  font-size:2.5rem;
-  margin-bottom:0.5rem;
-}
-.hero p {
-  font-size:1.125rem;
-  margin-top:0;
-}
-main {
-  max-width:1200px;
-  margin:0 auto;
-  padding:2rem;
-}
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:1.5rem;
-}
-.card {
-  background:var(--card-bg);
-  border-radius:8px;
-  overflow:hidden;
-  box-shadow:0 4px 12px var(--card-shadow);
-  transition:transform 0.2s ease,box-shadow 0.2s ease;
-  display:flex;
-  flex-direction:column;
-  height:100%;
-}
-.card:hover {
-  transform:translateY(-4px);
-  box-shadow:0 8px 20px var(--card-shadow);
-}
-.card img {
-  width:100%;
-  height:160px;
-  object-fit:cover;
-}
-.card-body {
-  padding:1rem;
-  flex:1;
-  display:flex;
-  flex-direction:column;
-}
-.card-title {
-  font-size:1.25rem;
-  font-weight:600;
-  margin-bottom:0.5rem;
-}
-.card-text {
-  flex:1;
-  font-size:0.95rem;
-  margin-bottom:1rem;
-}
-.card-link {
-  align-self:flex-start;
-  font-weight:600;
-  color:var(--primary);
-  transition:color 0.2s;
-}
-.card-link:hover {
-  color:#1558b0;
-}
-footer {
-  text-align:center;
-  padding:1.5rem 0;
-  background:var(--light);
-  color:#555;
-  font-size:0.9rem;
-}
-footer a {
-  color:var(--primary);
-}
-@media (max-width: 600px) {
-  header h1 {font-size:1.5rem;}
-  .hero h2 {font-size:2rem;}
-}
+  /* Global styles */
+  html { font-size: 16px; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f7f9fc;
+  }
+  a { color: #0066cc; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3 { margin-top: 0; }
+
+  /* Layout */
+  header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  header h1 { margin: 0; font-size: 2.5rem; }
+  nav { background: #34495e; }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem 0;
+  }
+  nav li { margin: 0 1rem; }
+  nav a { color: #ecf0f1; font-weight: 600; }
+
+  main { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+  .breakthroughs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .card img { width: 100%; height: 150px; object-fit: cover; }
+  .card-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
+  .card-body h3 { margin: 0 0 0.5rem 0; font-size: 1.25rem; }
+  .card-body p { flex: 1; margin: 0 0 1rem 0; }
+  .card-body a { align-self: flex-start; color: #2980b9; font-weight: 600; }
+
+  footer {
+    background: #2c3e50;
+    color: #bbb;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 768px) {
+    .breakthroughs { grid-template-columns: 1fr; }
+    header h1 { font-size: 2rem; }
+  }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>TechPulse</h1>
-  <nav>
-    <a href="#">Home</a>
-    <a href="#">Research</a>
-    <a href="#">Contact</a>
-  </nav>
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
-<section class="hero">
-  <h2>Cutting‑Edge Breakthroughs Shaping Tomorrow</h2>
-  <p>From quantum supremacy to AI‑assisted medicine, explore the most transformative tech advances of 2024.</p>
-</section>
+
+<nav>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">AI &amp; ML</a></li>
+    <li><a href="#">Quantum</a></li>
+    <li><a href="#">Networking</a></li>
+    <li><a href="#">Biotech</a></li>
+  </ul>
+</nav>
+
 <main>
-  <h3>Featured Breakthroughs</h3>
-  <div class="grid">
+  <section>
+    <h2>Top Innovations of 2026</h2>
+    <div class="breakthroughs">
 
-    <!-- Quantum Computing -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1597922455314-6c9e6b9f6c57?auto=format&fit=crop&w=400&q=80" alt="Quantum computer">
-      <div class="card-body">
-        <h4 class="card-title">IBM Osprey Quantum Processor</h4>
-        <p class="card-text">
-          IBM unveiled the Osprey 5‑qubit processor, achieving the longest coherent qubit chain to date.
-          The breakthrough paves the way for practical quantum algorithms and hybrid quantum‑classical
-          workflows.
-        </p>
-        <a class="card-link" href="https://www.ibm.com/news/2024-09-12" target="_blank">Read More →</a>
-      </div>
-    </article>
+      <article class="card">
+        <img src="https://source.unsplash.com/400x250/?ai" alt="Artificial Intelligence">
+        <div class="card-body">
+          <h3>Generative AI 2.0</h3>
+          <p>
+            New transformer models now generate code, music, and design with minimal prompts, dramatically cutting development time.
+          </p>
+          <a href="https://www.technews.com/generative-ai-2-0" target="_blank">Read more</a>
+        </div>
+      </article>
 
-    <!-- Generative AI -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80" alt="AI model">
-      <div class="card-body">
-        <h4 class="card-title">OpenAI GPT‑4.5: Lighter & Faster</h4>
-        <p class="card-text">
-          OpenAI’s new model offers a 30% reduction in inference latency while maintaining GPT‑4 accuracy.
-          It’s optimized for edge devices and embedded systems, enabling real‑time language processing
-          in wearables and automotive systems.
-        </p>
-        <a class="card-link" href="https://openai.com/blog/gpt
+      <article class="card">
+        <img src="https://source.unsplash.com/400x250/?quantum" alt="Quantum Computing">
+        <div class="card-body">
+          <h3>Fault‑Tolerant Quantum Processors</h3>
+          <p>
+            The first commercial 50‑qubit processor with error rates below 0.1% promises real‑world quantum advantage for cryptography and chemistry.
+          </p>
+          <a href="https://www.technews.com/quantum-processors" target="_blank">Read more</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://source.unsplash.com/400x250/?6g" alt="6G Networking">
+        <div class="card-body">
+          <h3>Global 6G Rollout</h3>
+          <p>
+            6G networks now support 10 Tbps speeds, ultra‑low latency, and integrated AI at the edge for real‑time AR/VR experiences.
+          </p>
+          <a href="https://www.technews.com/6g-global" target="_blank">Read more</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://source.unsplash.com/400x250/?biotech" alt="Biotech">
+        <div class="card-body">
+          <h3>CRISPR‑based Gene Therapy</h3>
+          <p>
+            First approved CRISPR therapy for inherited retinal disease demonstrates precise editing with no off‑target effects.
+          </p>
+          <a href="https://www.technews.com/crispr-therapy" target="_blank">Read more</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section style="margin-top:3rem;">
+    <h2>Further Reading</h2>
+    <ul>
+      <li><a href="https://www.cnn.com/" target="_blank">CNN – Latest Technology News</a></li>
+      <li><a href="https://www.foxnews.com/" target="_blank">Fox News – Tech Headlines</a></li>
+      <li><a href="https://apnews.com/" target="_blank">AP News – Innovation Coverage</a></li>
+      <li><a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Google News – Tech Topics</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  © 2026 TechInsights | All rights reserved
+</footer>
+
+</body>
+</html>
