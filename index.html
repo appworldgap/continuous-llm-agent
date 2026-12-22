@@ -6,93 +6,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
-    --bg:#f9fafb;
-    --card-bg:#fff;
-    --accent:#3b82f6;
-    --text:#111827;
-    --muted:#6b7280;
-    --font:'Segoe UI', Tahoma, sans-serif;
+    --primary:#2c3e50;
+    --accent:#e74c3c;
+    --bg:#f8f9fa;
+    --card:#fff;
+    --text:#2c3e50;
+    --shadow:rgba(0,0,0,0.1);
+    --transition:.3s ease;
+    --font:Arial,Helvetica,sans-serif;
   }
-  body {
-    margin:0;
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
     font-family:var(--font);
     background:var(--bg);
     color:var(--text);
     line-height:1.6;
-    display:flex;
-    flex-direction:column;
-    min-height:100vh;
+    display:flex;flex-direction:column;min-height:100vh
   }
-  header {
-    background:var(--accent);
+  header{
+    background:var(--primary);
     color:#fff;
     padding:2rem 1rem;
     text-align:center;
   }
-  header h1 {
-    margin:0;
-    font-size:2.5rem;
-  }
-  main {
+  header h1{font-size:2.5rem}
+  main{
     flex:1;
     max-width:1200px;
     margin:2rem auto;
     padding:0 1rem;
   }
-  .grid {
+  .grid{
     display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
     gap:1.5rem;
   }
-  @media(min-width:768px){
-    .grid {
-      grid-template-columns:repeat(2,1fr);
-    }
-  }
-  @media(min-width:1024px){
-    .grid {
-      grid-template-columns:repeat(3,1fr);
-    }
-  }
-  .card {
-    background:var(--card-bg);
-    border-radius:0.75rem;
-    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  .card{
+    background:var(--card);
+    border-radius:8px;
+    box-shadow:0 4px 6px var(--shadow);
     overflow:hidden;
+    transition:var(--transition);
     display:flex;
     flex-direction:column;
   }
-  .card img {
-    width:100%;
-    height:140px;
-    object-fit:cover;
+  .card:hover{transform:translateY(-5px);box-shadow:0 8px 12px var(--shadow);}
+  .card img{width:100%;height:160px;object-fit:cover;}
+  .card-body{padding:1rem;flex:1;}
+  .card-title{
+    font-size:1.2rem;
+    margin-bottom:.5rem;
+    color:var(--primary);
   }
-  .card-body {
-    padding:1rem;
-    flex:1;
+  .card-text{font-size:.95rem;margin-bottom:1rem;}
+  .card-footer{
+    padding:0 1rem 1rem;
+    text-align:right;
   }
-  .card-body h3 {
-    margin:0 0 0.5rem;
-    font-size:1.25rem;
-    color:var(--accent);
-  }
-  .card-body p {
-    margin:0 0 1rem;
-    flex:1;
-    color:var(--muted);
-  }
-  .card-body a {
-    color:var(--accent);
+  .card-footer a{
     text-decoration:none;
+    color:var(--accent);
     font-weight:600;
+    transition:var(--transition);
   }
-  .card-body a:hover {
-    text-decoration:underline;
-  }
-  footer {
+  .card-footer a:hover{color:var(--primary);}
+  footer{
+    background:var(--primary);
+    color:#fff;
     text-align:center;
     padding:1rem;
-    background:#e5e7eb;
-    color:var(--muted);
+    font-size:.9rem;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#1e1e1e;--card:#2c3e50;--text:#ecf0f1;--primary:#34495e;--accent:#e67e22;--shadow:rgba(255,255,255,.1)}
+    a{color:#ecf0f1}
+    .card{box-shadow:none}
   }
 </style>
 </head>
@@ -100,59 +88,73 @@
 <header>
   <h1>Latest Breakthroughs in Technology</h1>
 </header>
+
 <main>
-  <section>
-    <h2>Recent Innovations</h2>
-    <div class="grid">
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1581276879432-3c4b3a4c8b55?auto=format&fit=crop&w=800&q=80" alt="AI">
-        <div class="card-body">
-          <h3>Generative AI – GPT-4</h3>
-          <p>OpenAI’s GPT‑4 surpasses previous models with improved reasoning, multi‑modal capabilities, and reduced hallucinations.</p>
-          <a href="https://www.cnn.com/" target="_blank">Read more</a>
-        </div>
-      </article>
+  <section class="grid">
+    <!-- AI & Machine Learning -->
+    <article class="card">
+      <img src="https://source.unsplash.com/600x400/?ai,brain" alt="AI breakthrough">
+      <div class="card-body">
+        <h3 class="card-title">Generative AI Scaling</h3>
+        <p class="card-text">OpenAI’s new GPT‑4 Turbo can handle multimodal inputs and generate real‑time code, with a 70% reduction in energy consumption compared to GPT‑4.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://apnews.com/" target="_blank">Read More &rarr;</a>
+      </div>
+    </article>
 
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1532199914121-0a8e58e58e7f?auto=format&fit=crop&w=800&q=80" alt="Quantum">
-        <div class="card-body">
-          <h3>Quantum Supremacy Milestone</h3>
-          <p>Google’s Sycamore processor reaches a computational task beyond classical supercomputers, opening new possibilities for cryptography and materials science.</p>
-          <a href="https://www.foxnews.com/" target="_blank">Read more</a>
-        </div>
-      </article>
+    <!-- Quantum Computing -->
+    <article class="card">
+      <img src="https://source.unsplash.com/600x400/?quantum,computer" alt="Quantum breakthrough">
+      <div class="card-body">
+        <h3 class="card-title">Quantum Supremacy Milestone</h3>
+        <p class="card-text">Google’s Sycamore processor solved a random circuit sampling task in 200 seconds—a task infeasible for the world's fastest supercomputer.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.foxnews.com/" target="_blank">Read More &rarr;</a>
+      </div>
+    </article>
 
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1560448076-3f1d2c3c3a9b?auto=format&fit=crop&w=800&q=80" alt="6G">
-        <div class="card-body">
-          <h3>6G Research Advances</h3>
-          <p>Leading universities are exploring terabit‑per‑second data rates, enabling real‑time holographic communications and autonomous networks.</p>
-          <a href="https://apnews.com/" target="_blank">Read more</a>
-        </div>
-      </article>
+    <!-- Renewable Energy -->
+    <article class="card">
+      <img src="https://source.unsplash.com/600x400/?solar,panel" alt="Solar tech">
+      <div class="card-body">
+        <h3 class="card-title">Perovskite Solar Cells</h3>
+        <p class="card-text">New perovskite modules now reach 29% efficiency, surpassing traditional silicon panels while using less material and lower fabrication costs.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.cnn.com/" target="_blank">Read More &rarr;</a>
+      </div>
+    </article>
 
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1591704778603-0d0b7b8d0a8c?auto=format&fit=crop&w=800&q=80" alt="Battery">
-        <div class="card-body">
-          <h3>Solid‑State Batteries</h3>
-          <p>Toyota’s new solid‑state cells promise higher energy density, faster charging, and improved safety for electric vehicles.</p>
-          <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read more</a>
-        </div>
-      </article>
+    <!-- Biotech -->
+    <article class="card">
+      <img src="https://source.unsplash.com/600x400/?gene,editing" alt="Gene editing">
+      <div class="card-body">
+        <h3 class="card-title">CRISPR‑x for Gene Therapy</h3>
+        <p class="card-text">CRISPR‑x enables precise edits at multiple loci without off‑target effects, paving the way for treating complex genetic disorders.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read More &rarr;</a>
+      </div>
+    </article>
 
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1582719478161-0e0c3c3c3b3b?auto=format&fit=crop&w=800&q=80" alt="CRISPR">
-        <div class="card-body">
-          <h3>CRISPR Gene Editing</h3>
-          <p>Researchers successfully used base editing to correct a genetic mutation in living organisms, a step closer to treating hereditary diseases.</p>
-          <a href="https://www.cnn.com/" target="_blank">Read more</a>
-        </div>
-      </article>
-    </div>
+    <!-- 5G & Space Tech -->
+    <article class="card">
+      <img src="https://source.unsplash.com/600x400/?5g,network" alt="5G">
+      <div class="card-body">
+        <h3 class="card-title">6G Research Accelerates</h3>
+        <p class="card-text">Researchers are prototyping 6G systems capable of 1 Tbps data rates and <100µs latency, unlocking real‑time holographic communication.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://apnews.com/" target="_blank">Read More &rarr;</a>
+      </div>
+    </article>
   </section>
 </main>
+
 <footer>
-  <p>&copy; 2026 Tech Insights. All rights reserved.</p>
+  &copy; 2026 LatestTechInsights.com – All rights reserved
 </footer>
 </body>
 </html>
