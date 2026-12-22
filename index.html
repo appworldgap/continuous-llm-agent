@@ -3,152 +3,156 @@
 <head>
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  /* Global styles */
-  html { font-size: 16px; }
+  :root {
+    --bg:#f9fafb;
+    --card-bg:#fff;
+    --accent:#3b82f6;
+    --text:#111827;
+    --muted:#6b7280;
+    --font:'Segoe UI', Tahoma, sans-serif;
+  }
   body {
-    margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
-    color: #333;
-    background: #f7f9fc;
+    margin:0;
+    font-family:var(--font);
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
   }
-  a { color: #0066cc; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  h1, h2, h3 { margin-top: 0; }
-
-  /* Layout */
   header {
-    background: #2c3e50;
-    color: #fff;
-    padding: 2rem 1rem;
-    text-align: center;
+    background:var(--accent);
+    color:#fff;
+    padding:2rem 1rem;
+    text-align:center;
   }
-  header h1 { margin: 0; font-size: 2.5rem; }
-  nav { background: #34495e; }
-  nav ul {
-    display: flex;
-    justify-content: center;
-    list-style: none;
-    margin: 0;
-    padding: 0.5rem 0;
+  header h1 {
+    margin:0;
+    font-size:2.5rem;
   }
-  nav li { margin: 0 1rem; }
-  nav a { color: #ecf0f1; font-weight: 600; }
-
-  main { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
-  .breakthroughs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  main {
+    flex:1;
+    max-width:1200px;
+    margin:2rem auto;
+    padding:0 1rem;
+  }
+  .grid {
+    display:grid;
+    gap:1.5rem;
+  }
+  @media(min-width:768px){
+    .grid {
+      grid-template-columns:repeat(2,1fr);
+    }
+  }
+  @media(min-width:1024px){
+    .grid {
+      grid-template-columns:repeat(3,1fr);
+    }
+  }
   .card {
-    background: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
+    background:var(--card-bg);
+    border-radius:0.75rem;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
   }
-  .card img { width: 100%; height: 150px; object-fit: cover; }
-  .card-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; }
-  .card-body h3 { margin: 0 0 0.5rem 0; font-size: 1.25rem; }
-  .card-body p { flex: 1; margin: 0 0 1rem 0; }
-  .card-body a { align-self: flex-start; color: #2980b9; font-weight: 600; }
-
+  .card img {
+    width:100%;
+    height:140px;
+    object-fit:cover;
+  }
+  .card-body {
+    padding:1rem;
+    flex:1;
+  }
+  .card-body h3 {
+    margin:0 0 0.5rem;
+    font-size:1.25rem;
+    color:var(--accent);
+  }
+  .card-body p {
+    margin:0 0 1rem;
+    flex:1;
+    color:var(--muted);
+  }
+  .card-body a {
+    color:var(--accent);
+    text-decoration:none;
+    font-weight:600;
+  }
+  .card-body a:hover {
+    text-decoration:underline;
+  }
   footer {
-    background: #2c3e50;
-    color: #bbb;
-    text-align: center;
-    padding: 1rem;
-    font-size: 0.9rem;
-  }
-
-  @media (max-width: 768px) {
-    .breakthroughs { grid-template-columns: 1fr; }
-    header h1 { font-size: 2rem; }
+    text-align:center;
+    padding:1rem;
+    background:#e5e7eb;
+    color:var(--muted);
   }
 </style>
 </head>
 <body>
-
 <header>
   <h1>Latest Breakthroughs in Technology</h1>
 </header>
-
-<nav>
-  <ul>
-    <li><a href="#">Home</a></li>
-    <li><a href="#">AI &amp; ML</a></li>
-    <li><a href="#">Quantum</a></li>
-    <li><a href="#">Networking</a></li>
-    <li><a href="#">Biotech</a></li>
-  </ul>
-</nav>
-
 <main>
   <section>
-    <h2>Top Innovations of 2026</h2>
-    <div class="breakthroughs">
-
+    <h2>Recent Innovations</h2>
+    <div class="grid">
       <article class="card">
-        <img src="https://source.unsplash.com/400x250/?ai" alt="Artificial Intelligence">
+        <img src="https://images.unsplash.com/photo-1581276879432-3c4b3a4c8b55?auto=format&fit=crop&w=800&q=80" alt="AI">
         <div class="card-body">
-          <h3>Generative AI 2.0</h3>
-          <p>
-            New transformer models now generate code, music, and design with minimal prompts, dramatically cutting development time.
-          </p>
-          <a href="https://www.technews.com/generative-ai-2-0" target="_blank">Read more</a>
+          <h3>Generative AI – GPT-4</h3>
+          <p>OpenAI’s GPT‑4 surpasses previous models with improved reasoning, multi‑modal capabilities, and reduced hallucinations.</p>
+          <a href="https://www.cnn.com/" target="_blank">Read more</a>
         </div>
       </article>
 
       <article class="card">
-        <img src="https://source.unsplash.com/400x250/?quantum" alt="Quantum Computing">
+        <img src="https://images.unsplash.com/photo-1532199914121-0a8e58e58e7f?auto=format&fit=crop&w=800&q=80" alt="Quantum">
         <div class="card-body">
-          <h3>Fault‑Tolerant Quantum Processors</h3>
-          <p>
-            The first commercial 50‑qubit processor with error rates below 0.1% promises real‑world quantum advantage for cryptography and chemistry.
-          </p>
-          <a href="https://www.technews.com/quantum-processors" target="_blank">Read more</a>
+          <h3>Quantum Supremacy Milestone</h3>
+          <p>Google’s Sycamore processor reaches a computational task beyond classical supercomputers, opening new possibilities for cryptography and materials science.</p>
+          <a href="https://www.foxnews.com/" target="_blank">Read more</a>
         </div>
       </article>
 
       <article class="card">
-        <img src="https://source.unsplash.com/400x250/?6g" alt="6G Networking">
+        <img src="https://images.unsplash.com/photo-1560448076-3f1d2c3c3a9b?auto=format&fit=crop&w=800&q=80" alt="6G">
         <div class="card-body">
-          <h3>Global 6G Rollout</h3>
-          <p>
-            6G networks now support 10 Tbps speeds, ultra‑low latency, and integrated AI at the edge for real‑time AR/VR experiences.
-          </p>
-          <a href="https://www.technews.com/6g-global" target="_blank">Read more</a>
+          <h3>6G Research Advances</h3>
+          <p>Leading universities are exploring terabit‑per‑second data rates, enabling real‑time holographic communications and autonomous networks.</p>
+          <a href="https://apnews.com/" target="_blank">Read more</a>
         </div>
       </article>
 
       <article class="card">
-        <img src="https://source.unsplash.com/400x250/?biotech" alt="Biotech">
+        <img src="https://images.unsplash.com/photo-1591704778603-0d0b7b8d0a8c?auto=format&fit=crop&w=800&q=80" alt="Battery">
         <div class="card-body">
-          <h3>CRISPR‑based Gene Therapy</h3>
-          <p>
-            First approved CRISPR therapy for inherited retinal disease demonstrates precise editing with no off‑target effects.
-          </p>
-          <a href="https://www.technews.com/crispr-therapy" target="_blank">Read more</a>
+          <h3>Solid‑State Batteries</h3>
+          <p>Toyota’s new solid‑state cells promise higher energy density, faster charging, and improved safety for electric vehicles.</p>
+          <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read more</a>
         </div>
       </article>
 
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1582719478161-0e0c3c3c3b3b?auto=format&fit=crop&w=800&q=80" alt="CRISPR">
+        <div class="card-body">
+          <h3>CRISPR Gene Editing</h3>
+          <p>Researchers successfully used base editing to correct a genetic mutation in living organisms, a step closer to treating hereditary diseases.</p>
+          <a href="https://www.cnn.com/" target="_blank">Read more</a>
+        </div>
+      </article>
     </div>
   </section>
-
-  <section style="margin-top:3rem;">
-    <h2>Further Reading</h2>
-    <ul>
-      <li><a href="https://www.cnn.com/" target="_blank">CNN – Latest Technology News</a></li>
-      <li><a href="https://www.foxnews.com/" target="_blank">Fox News – Tech Headlines</a></li>
-      <li><a href="https://apnews.com/" target="_blank">AP News – Innovation Coverage</a></li>
-      <li><a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Google News – Tech Topics</a></li>
-    </ul>
-  </section>
 </main>
-
 <footer>
-  © 2026 TechInsights | All rights reserved
+  <p>&copy; 2026 Tech Insights. All rights reserved.</p>
 </footer>
-
 </body>
 </html>
