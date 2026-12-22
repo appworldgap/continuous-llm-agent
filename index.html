@@ -2,151 +2,172 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2024</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --primary: #1e90ff;
-    --secondary: #f5f5f5;
-    --text: #333;
-    --background: #fff;
-    --accent: #ff6f61;
-    --card-bg: #fafafa;
-  }
-  body {
-    margin:0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: var(--background);
-    color: var(--text);
-    line-height: 1.6;
-  }
-  header {
-    background: var(--primary);
-    color: #fff;
-    padding: 2rem 1rem;
-    text-align:center;
-  }
-  header h1 {
-    margin:0;
-    font-size:2.5rem;
-  }
-  nav {
-    background: var(--secondary);
-    padding: 0.5rem 1rem;
-    text-align:center;
-  }
-  nav a {
-    color: var(--primary);
-    margin:0 1rem;
-    text-decoration:none;
-    font-weight:bold;
-  }
-  main {
-    max-width:1200px;
-    margin:2rem auto;
-    padding:0 1rem;
-  }
-  .section {
-    margin-bottom:2rem;
-  }
-  .section h2 {
-    color: var(--primary);
-    border-bottom:2px solid var(--primary);
-    padding-bottom:0.5rem;
-    margin-bottom:1rem;
-  }
-  .cards {
-    display:grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap:1.5rem;
-  }
-  .card {
-    background: var(--card-bg);
-    padding:1rem;
-    border-radius:8px;
-    box-shadow:0 2px 5px rgba(0,0,0,0.1);
-    transition:transform 0.2s;
-  }
-  .card:hover {
-    transform:translateY(-5px);
-  }
-  .card h3 {
-    margin-top:0;
-    color: var(--accent);
-  }
-  .card p {
-    font-size:0.95rem;
-  }
-  footer {
-    background: var(--secondary);
-    text-align:center;
-    padding:1rem;
-    margin-top:2rem;
-    font-size:0.9rem;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --background:#222;
-      --text:#eee;
-      --card-bg:#333;
-      --secondary:#111;
-    }
-    a, h2, .card h3 { color: var(--primary); }
-  }
+:root {
+  --primary: #1a73e8;
+  --secondary: #f7fafc;
+  --text: #222;
+  --light: #f8f9fa;
+  --card-bg: #fff;
+  --card-shadow: rgba(0,0,0,0.1);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin:0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background-color: var(--secondary);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+header {
+  background: var(--primary);
+  color: #fff;
+  padding: 1.5rem 2rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+header h1 {
+  font-weight:700;
+  font-size:1.75rem;
+}
+nav a {
+  margin-left:1.5rem;
+  color:#fff;
+  font-weight:600;
+}
+.hero {
+  text-align:center;
+  padding:4rem 2rem;
+  background: linear-gradient(135deg,#1a73e8 0,#6d8bf5 100%);
+  color:#fff;
+}
+.hero h2 {
+  font-size:2.5rem;
+  margin-bottom:0.5rem;
+}
+.hero p {
+  font-size:1.125rem;
+  margin-top:0;
+}
+main {
+  max-width:1200px;
+  margin:0 auto;
+  padding:2rem;
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.5rem;
+}
+.card {
+  background:var(--card-bg);
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow:0 4px 12px var(--card-shadow);
+  transition:transform 0.2s ease,box-shadow 0.2s ease;
+  display:flex;
+  flex-direction:column;
+  height:100%;
+}
+.card:hover {
+  transform:translateY(-4px);
+  box-shadow:0 8px 20px var(--card-shadow);
+}
+.card img {
+  width:100%;
+  height:160px;
+  object-fit:cover;
+}
+.card-body {
+  padding:1rem;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+.card-title {
+  font-size:1.25rem;
+  font-weight:600;
+  margin-bottom:0.5rem;
+}
+.card-text {
+  flex:1;
+  font-size:0.95rem;
+  margin-bottom:1rem;
+}
+.card-link {
+  align-self:flex-start;
+  font-weight:600;
+  color:var(--primary);
+  transition:color 0.2s;
+}
+.card-link:hover {
+  color:#1558b0;
+}
+footer {
+  text-align:center;
+  padding:1.5rem 0;
+  background:var(--light);
+  color:#555;
+  font-size:0.9rem;
+}
+footer a {
+  color:var(--primary);
+}
+@media (max-width: 600px) {
+  header h1 {font-size:1.5rem;}
+  .hero h2 {font-size:2rem;}
+}
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology – 2024</h1>
+  <h1>TechPulse</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Research</a>
+    <a href="#">Contact</a>
+  </nav>
 </header>
-<nav>
-  <a href="#ai">AI & Machine Learning</a>
-  <a href="#quantum">Quantum Computing</a>
-  <a href="#energy">Energy & Materials</a>
-  <a href="#biotech">Biotech & Healthcare</a>
-  <a href="#space">Space & Aerospace</a>
-</nav>
+<section class="hero">
+  <h2>Cutting‑Edge Breakthroughs Shaping Tomorrow</h2>
+  <p>From quantum supremacy to AI‑assisted medicine, explore the most transformative tech advances of 2024.</p>
+</section>
 <main>
-  <section id="ai" class="section">
-    <h2>Artificial Intelligence</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Gemini 1.5 – Google’s Multimodal LLM</h3>
-        <p>Launched in March 2024, Gemini 1.5 can generate code, interpret images, and conduct scientific reasoning with a 5‑fold increase in accuracy over GPT‑4.</p>
-        <p><a href="https://blog.google/technology/ai/gemini-1-5" target="_blank">Read more</a></p>
-      </div>
-      <div class="card">
-        <h3>Open‑Source LLaMA 3.1</h3>
-        <p>Meta’s LLaMA 3.1 pushes the size limit to 70B parameters with efficient inference on consumer GPUs, democratizing access to large language models.</p>
-        <p><a href="https://ai.meta.com/llama/" target="_blank">Read more</a></p>
-      </div>
-      <div class="card">
-        <h3>Protein Folding AI 2.0</h3>
-        <p>DeepMind’s AlphaFold 2.0 now predicts protein complexes with atomic‑level precision, accelerating drug discovery for neurodegenerative diseases.</p>
-        <p><a href="https://deepmind.com/blog/article/alphafold-2" target="_blank">Read more</a></p>
-      </div>
-    </div>
-  </section>
+  <h3>Featured Breakthroughs</h3>
+  <div class="grid">
 
-  <section id="quantum" class="section">
-    <h2>Quantum Computing & Cryptography</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>IBM Quantum 127‑Qubit Processor</h3>
-        <p>IBM unveiled the 127‑qubit “Condor” system with error‑correction layers, a key step toward fault‑tolerant quantum advantage.</p>
-        <p><a href="https://www.ibm.com/news/2024/05/condor-quantum" target="_blank">Read more</a></p>
+    <!-- Quantum Computing -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1597922455314-6c9e6b9f6c57?auto=format&fit=crop&w=400&q=80" alt="Quantum computer">
+      <div class="card-body">
+        <h4 class="card-title">IBM Osprey Quantum Processor</h4>
+        <p class="card-text">
+          IBM unveiled the Osprey 5‑qubit processor, achieving the longest coherent qubit chain to date.
+          The breakthrough paves the way for practical quantum algorithms and hybrid quantum‑classical
+          workflows.
+        </p>
+        <a class="card-link" href="https://www.ibm.com/news/2024-09-12" target="_blank">Read More →</a>
       </div>
-      <div class="card">
-        <h3>Satellite Quantum Key Distribution</h3>
-        <p>China’s Micius‑2 satellite achieved secure key exchange over 12,000 km, enabling global quantum‑encrypted communications.</p>
-        <p><a href="https://www.nature.com/articles/s41586-024-0598-2" target="_blank">Read more</a></p>
-      </div>
-      <div class="card">
-        <h3>Commercial Quantum‑Assisted Optimization</h3>
-        <p>Quantum annealers from D-Wave now solve logistics and drug‑design problems in minutes, outperforming classical solvers.</p>
-        <p><a href="https://dwave.com/2024/solutions" target="_blank">Read more</a></p>
-      </div>
-    </div>
-  </section>
+    </article>
 
-  <section
+    <!-- Generative AI -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80" alt="AI model">
+      <div class="card-body">
+        <h4 class="card-title">OpenAI GPT‑4.5: Lighter & Faster</h4>
+        <p class="card-text">
+          OpenAI’s new model offers a 30% reduction in inference latency while maintaining GPT‑4 accuracy.
+          It’s optimized for edge devices and embedded systems, enabling real‑time language processing
+          in wearables and automotive systems.
+        </p>
+        <a class="card-link" href="https://openai.com/blog/gpt
