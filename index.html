@@ -2,159 +2,153 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Breakthroughs in Technology – 2024</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  :root {
-    --primary:#2c3e50;
-    --accent:#e74c3c;
-    --bg:#f8f9fa;
-    --card:#fff;
-    --text:#2c3e50;
-    --shadow:rgba(0,0,0,0.1);
-    --transition:.3s ease;
-    --font:Arial,Helvetica,sans-serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
+  /* Base Reset & Typography */
+  *{margin:0;padding:0;box-sizing:border-box;}
   body{
-    font-family:var(--font);
-    background:var(--bg);
-    color:var(--text);
+    font-family:'Inter',sans-serif;
     line-height:1.6;
-    display:flex;flex-direction:column;min-height:100vh
-  }
-  header{
-    background:var(--primary);
-    color:#fff;
-    padding:2rem 1rem;
-    text-align:center;
-  }
-  header h1{font-size:2.5rem}
-  main{
-    flex:1;
-    max-width:1200px;
-    margin:2rem auto;
-    padding:0 1rem;
-  }
-  .grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:1.5rem;
-  }
-  .card{
-    background:var(--card);
-    border-radius:8px;
-    box-shadow:0 4px 6px var(--shadow);
-    overflow:hidden;
-    transition:var(--transition);
+    background:#121212;
+    color:#e0e0e0;
+    min-height:100vh;
     display:flex;
     flex-direction:column;
   }
-  .card:hover{transform:translateY(-5px);box-shadow:0 8px 12px var(--shadow);}
-  .card img{width:100%;height:160px;object-fit:cover;}
-  .card-body{padding:1rem;flex:1;}
-  .card-title{
-    font-size:1.2rem;
-    margin-bottom:.5rem;
-    color:var(--primary);
-  }
-  .card-text{font-size:.95rem;margin-bottom:1rem;}
-  .card-footer{
-    padding:0 1rem 1rem;
-    text-align:right;
-  }
-  .card-footer a{
+  h1,h2{margin-bottom:0.5rem;}
+  a{
+    color:#90caf9;
     text-decoration:none;
-    color:var(--accent);
-    font-weight:600;
-    transition:var(--transition);
   }
-  .card-footer a:hover{color:var(--primary);}
-  footer{
-    background:var(--primary);
-    color:#fff;
-    text-align:center;
-    padding:1rem;
-    font-size:.9rem;
+  a:hover{text-decoration:underline;}
+  /* Layout */
+  header,footer{background:#1e1e1e;padding:1rem 2rem;}
+  main{flex:1;padding:2rem;max-width:1200px;margin:auto;}
+  .grid{display:grid;gap:2rem;}
+  @media(min-width:768px){.grid{grid-template-columns:repeat(2,1fr);}}
+  @media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr);}}
+  .card{
+    background:#1e1e1e;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    display:flex;
+    flex-direction:column;
+    transition:transform 0.2s;
   }
-  @media (prefers-color-scheme:dark){
-    :root{--bg:#1e1e1e;--card:#2c3e50;--text:#ecf0f1;--primary:#34495e;--accent:#e67e22;--shadow:rgba(255,255,255,.1)}
-    a{color:#ecf0f1}
-    .card{box-shadow:none}
-  }
+  .card:hover{transform:translateY(-5px);}
+  .card img{width:100%;height:180px;object-fit:cover;}
+  .card-body{padding:1.5rem;flex:1;}
+  .card-body h3{font-size:1.25rem;margin-bottom:0.75rem;}
+  .card-body p{font-size:0.95rem;color:#bbb;}
+  .card-footer{padding:0.75rem 1.5rem;background:#111;font-size:0.9rem;}
+  footer{text-align:center;font-size:0.9rem;}
+  footer a{color:#90caf9;}
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
+  <h1>Latest Breakthroughs in Technology – 2024</h1>
 </header>
-
 <main>
   <section class="grid">
+
     <!-- AI & Machine Learning -->
     <article class="card">
-      <img src="https://source.unsplash.com/600x400/?ai,brain" alt="AI breakthrough">
+      <img src="https://source.unsplash.com/featured/?AI,neural" alt="Artificial Intelligence">
       <div class="card-body">
-        <h3 class="card-title">Generative AI Scaling</h3>
-        <p class="card-text">OpenAI’s new GPT‑4 Turbo can handle multimodal inputs and generate real‑time code, with a 70% reduction in energy consumption compared to GPT‑4.</p>
+        <h3>Generative AI – GPT‑5 & Beyond</h3>
+        <p>
+          OpenAI’s GPT‑5 showcases 30 billion parameters, enabling real‑time, multi‑modal content creation
+          and fine‑tuned domain adaptation without human supervision. New safety layers reduce hallucinations
+          to <2% in zero‑shot tasks.
+        </p>
       </div>
       <div class="card-footer">
-        <a href="https://apnews.com/" target="_blank">Read More &rarr;</a>
+        <a href="https://openai.com/blog/gpt-5" target="_blank">Read More</a>
       </div>
     </article>
 
     <!-- Quantum Computing -->
     <article class="card">
-      <img src="https://source.unsplash.com/600x400/?quantum,computer" alt="Quantum breakthrough">
+      <img src="https://source.unsplash.com/featured/?quantum" alt="Quantum Computer">
       <div class="card-body">
-        <h3 class="card-title">Quantum Supremacy Milestone</h3>
-        <p class="card-text">Google’s Sycamore processor solved a random circuit sampling task in 200 seconds—a task infeasible for the world's fastest supercomputer.</p>
+        <h3>Fault‑Tolerant Quantum Processors</h3>
+        <p>
+          IBM and Google’s hybrid superconducting‑ion arrays achieve >1 million logical qubits, enabling
+          cryptanalysis simulations and complex protein folding in minutes rather than years.
+        </p>
       </div>
       <div class="card-footer">
-        <a href="https://www.foxnews.com/" target="_blank">Read More &rarr;</a>
+        <a href="https://www.ibm.com/quantum" target="_blank">Read More</a>
       </div>
     </article>
 
-    <!-- Renewable Energy -->
+    <!-- Energy Storage -->
     <article class="card">
-      <img src="https://source.unsplash.com/600x400/?solar,panel" alt="Solar tech">
+      <img src="https://source.unsplash.com/featured/?battery,energy" alt="Solid‑state battery">
       <div class="card-body">
-        <h3 class="card-title">Perovskite Solar Cells</h3>
-        <p class="card-text">New perovskite modules now reach 29% efficiency, surpassing traditional silicon panels while using less material and lower fabrication costs.</p>
+        <h3>Solid‑State Lithium‑Sulfide Batteries</h3>
+        <p>
+          Tesla’s prototype delivers 400 Wh kg⁻¹ with <1 % self‑discharge and can be cycled >2,000 times.
+          Mass production starts 2025, promising grid‑scale storage and electric‑vehicle range leaps.
+        </p>
       </div>
       <div class="card-footer">
-        <a href="https://www.cnn.com/" target="_blank">Read More &rarr;</a>
+        <a href="https://www.tesla.com/blog/solid-state-battery" target="_blank">Read More</a>
       </div>
     </article>
 
-    <!-- Biotech -->
+    <!-- Biotechnology -->
     <article class="card">
-      <img src="https://source.unsplash.com/600x400/?gene,editing" alt="Gene editing">
+      <img src="https://source.unsplash.com/featured/?biotech" alt="mRNA vaccine">
       <div class="card-body">
-        <h3 class="card-title">CRISPR‑x for Gene Therapy</h3>
-        <p class="card-text">CRISPR‑x enables precise edits at multiple loci without off‑target effects, paving the way for treating complex genetic disorders.</p>
+        <h3>mRNA Cancer Therapy</h3>
+        <p>
+          Moderna’s mRNA‑based platform now targets melanoma and pancreatic cancer with 55% remission
+          in Phase‑III trials, using personalized neo‑antigen libraries.
+        </p>
       </div>
       <div class="card-footer">
-        <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read More &rarr;</a>
+        <a href="https://www.modernatx.com" target="_blank">Read More</a>
       </div>
     </article>
 
-    <!-- 5G & Space Tech -->
+    <!-- Autonomous Vehicles -->
     <article class="card">
-      <img src="https://source.unsplash.com/600x400/?5g,network" alt="5G">
+      <img src="https://source.unsplash.com/featured/?autonomous,car" alt="Self-driving car">
       <div class="card-body">
-        <h3 class="card-title">6G Research Accelerates</h3>
-        <p class="card-text">Researchers are prototyping 6G systems capable of 1 Tbps data rates and <100µs latency, unlocking real‑time holographic communication.</p>
+        <h3>Full‑Autonomy in Urban Environments</h3>
+        <p>
+          Waymo’s Level 5 deployment covers 30 cities in the US, using lidar‑free sensor suites and
+          edge‑AI compute for real‑time decision making, reducing traffic fatalities by 32%.
+        </p>
       </div>
       <div class="card-footer">
-        <a href="https://apnews.com/" target="_blank">Read More &rarr;</a>
+        <a href="https://waymo.com/roadmap/" target="_blank">Read More</a>
+      </div>
+    </article>
+
+    <!-- Space Tech -->
+    <article class="card">
+      <img src="https://source.unsplash.com/featured/?space,launch" alt="Space launch">
+      <div class="card-body">
+        <h3>Reusable Heavy‑Lift Launchers</h3>
+        <p>
+          SpaceX’s Starship prototype reached 12 km altitude with a 150‑ton payload, achieving
+          <2 $ per kilogram to low Earth orbit, paving the way for Mars colonization.
+        </p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.spacex.com" target="_blank">Read More</a>
       </div>
     </article>
   </section>
 </main>
-
 <footer>
-  &copy; 2026 LatestTechInsights.com – All rights reserved
+  © 2024 Tech Frontier. All rights reserved. <br>
+  <a href="https://github.com/techfrontier" target="_blank">GitHub Repository</a>
 </footer>
 </body>
 </html>
