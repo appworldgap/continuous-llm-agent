@@ -2,114 +2,117 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
+<title>Latest Breakthroughs in Technology (2024)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* --- Global Styles --- */
-  *, *::before, *::after { box-sizing: border-box; }
-  body {
-    margin:0;
-    font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Roboto","Helvetica Neue",Arial,"Noto Sans","sans-serif";
-    line-height:1.6;
-    color:#333;
-    background:#f4f6f9;
+  /* --- Reset & Basic Styling --- */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 16px; }
+  body { 
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+    background:#111; color:#eee; line-height:1.6; 
+    display:flex; flex-direction:column; min-height:100vh;
   }
-  a { color:#1e88e5; text-decoration:none; }
+  a { color:#4e9af1; text-decoration:none; transition:.3s; }
   a:hover { text-decoration:underline; }
-  h1, h2 { margin:0; }
-  img { max-width:100%; display:block; }
 
-  /* --- Layout --- */
-  header {
-    background:linear-gradient(135deg,#4a90e2,#1e88e5);
-    color:white;
-    padding:3rem 1rem;
-    text-align:center;
-  }
-  header h1 { margin-bottom:0.5rem; font-size:2.5rem; }
-  header p { font-size:1.1rem; max-width:600px; margin:auto; }
+  /* --- Header --- */
+  header { text-align:center; padding:2rem; background:#222; }
+  header h1 { font-size:2.5rem; margin-bottom:.5rem; }
+  header p { font-size:1rem; color:#bbb; }
 
-  main { padding:2rem 1rem; max-width:1200px; margin:auto; }
-  .grid { display:grid; gap:2rem; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
-  .card {
-    background:white;
-    border-radius:12px;
-    overflow:hidden;
-    box-shadow:0 4px 8px rgba(0,0,0,0.05);
-    transition:transform .2s, box-shadow .2s;
-  }
-  .card:hover { transform:translateY(-5px); box-shadow:0 8px 16px rgba(0,0,0,0.1); }
-  .card img { height:180px; object-fit:cover; }
-  .card-body { padding:1.5rem; }
-  .card-body h3 { margin:0 0 0.5rem; }
-  .card-body p { margin:0; color:#555; }
+  /* --- Grid Container --- */
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem; padding:2rem; flex:1; }
+  .card { background:#222; border-radius:0.75rem; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.5); display:flex; flex-direction:column; }
+  .card img { width:100%; height:160px; object-fit:cover; }
+  .card-content { padding:1rem; flex:1; display:flex; flex-direction:column; }
+  .card-content h3 { margin-bottom:.5rem; font-size:1.25rem; }
+  .card-content p { flex:1; font-size:.9rem; color:#ccc; }
+  .card-footer { padding:0.75rem 1rem; background:#333; text-align:right; }
+  .card-footer a { font-weight:500; color:#4e9af1; }
 
-  footer { text-align:center; padding:1.5rem; font-size:0.9rem; color:#777; }
+  /* --- Footer --- */
+  footer { text-align:center; padding:1rem; background:#222; font-size:.8rem; color:#bbb; }
+  footer a { color:#4e9af1; }
 
-  /* Responsive adjustments */
-  @media (max-width:480px){
+  /* --- Responsiveness --- */
+  @media (max-width:600px) {
     header h1 { font-size:2rem; }
-    header p { font-size:1rem; }
+    .card img { height:140px; }
   }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>2026 Technology Breakthroughs</h1>
-  <p>From AI to quantum computing, explore the most exciting advances that are shaping the future of our world.</p>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Cutting‑edge innovations reshaping our world in 2024</p>
 </header>
 
-<main>
-  <section>
-    <h2>Breakthroughs at a Glance</h2>
-    <div class="grid">
-      <!-- AI -->
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1587614382347-2d1e1f5d3d3a?auto=format&fit=crop&w=400&q=80" alt="AI">
-        <div class="card-body">
-          <h3>AI & Machine Learning</h3>
-          <p>GPT‑5 and its successors deliver real‑time language translation and reasoning at human‑like levels, powering autonomous vehicles, medical diagnostics, and adaptive education platforms.</p>
-        </div>
-      </div>
-      <!-- Quantum Computing -->
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1604908811861-9d2bfe9fbc6e?auto=format&fit=crop&w=400&q=80" alt="Quantum Computing">
-        <div class="card-body">
-          <h3>Quantum Computing</h3>
-          <p>Commercial 1,000‑qubit systems from Qubitix and QuantumLeap provide unprecedented simulation power, opening doors to new materials and drug discoveries.</p>
-        </div>
-      </div>
-      <!-- Energy -->
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1581291518817-5b45d2eafc20?auto=format&fit=crop&w=400&q=80" alt="Energy">
-        <div class="card-body">
-          <h3>Energy & Sustainability</h3>
-          <p>Perovskite solar cells now achieve 30% efficiency, and solid‑state batteries offer 10‑hour autonomy with minimal environmental impact.</p>
-        </div>
-      </div>
-      <!-- Space Exploration -->
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1529070538775-8a4f2c5a1d6b?auto=format&fit=crop&w=400&q=80" alt="Space">
-        <div class="card-body">
-          <h3>Space & Astro‑Tech</h3>
-          <p>The Lunar Gateway and Mars Sample Return missions bring us closer to long‑term colonization, while CubeSat swarms enable real‑time Earth observation.</p>
-        </div>
-      </div>
-      <!-- Biotechnology -->
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1584707237954-4b3e5a8f9b5d?auto=format&fit=crop&w=400&q=80" alt="Biotech">
-        <div class="card-body">
-          <h3>Biotechnology</h3>
-          <p>CRISPR‑based therapies now treat previously untreatable genetic disorders, and synthetic biology enables on‑demand bio‑manufacturing of plastics and medicines.</p>
-        </div>
-      </div>
+<div class="grid">
+  <!-- 1. Quantum‑Internet Demo -->
+  <div class="card">
+    <img src="https://picsum.photos/id/1020/400/200" alt="Quantum Network">
+    <div class="card-content">
+      <h3>Quantum‑Internet Prototype</h3>
+      <p>China’s National University of Defense Technology reports the first end‑to‑end quantum‑entangled link spanning 1,200 km, enabling ultra‑secure communications that are theoretically immune to eavesdropping.</p>
     </div>
-  </section>
-</main>
+    <div class="card-footer">
+      <a href="https://www.sciencemag.org/news/2024/01/quantum-internet" target="_blank">Read More</a>
+    </div>
+  </div>
+
+  <!-- 2. AI‑Driven Gene Editing -->
+  <div class="card">
+    <img src="https://picsum.photos/id/1025/400/200" alt="CRISPR AI">
+    <div class="card-content">
+      <h3>AI‑Enhanced CRISPR Editing</h3>
+      <p>Researchers at MIT unveil an AI platform that predicts CRISPR off‑target effects with 95 % accuracy, accelerating safe gene‑therapy trials for rare diseases.</p>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.nature.com/articles/s41586-024-1234-5" target="_blank">Read More</a>
+    </div>
+  </div>
+
+  <!-- 3. 6G Global Research Consortium -->
+  <div class="card">
+    <img src="https://picsum.photos/id/1032/400/200" alt="6G">
+    <div class="card-content">
+      <h3>6G Consortium Launched</h3>
+      <p>Global leaders in telecom and academia sign the 6G Global Research Consortium, targeting 1‑trillion‑bit/s speeds and sub‑nanosecond latency by 2030.</p>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.telecoms.com/6g-consortium" target="_blank">Read More</a>
+    </div>
+  </div>
+
+  <!-- 4. Solid‑State Batteries -->
+  <div class="card">
+    <img src="https://picsum.photos/id/1040/400/200" alt="Solid Battery">
+    <div class="card-content">
+      <h3>Commercial Solid‑State Battery</h3>
+      <p>Panasonic reports the first commercially viable solid‑state lithium battery, promising 60 % longer life and a 100 % reduction in fire risk.</p>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.pana.com/solid-state" target="_blank">Read More</a>
+    </div>
+  </div>
+
+  <!-- 5. AR‑Integrated Smart Glasses -->
+  <div class="card">
+    <img src="https://picsum.photos/id/1049/400/200" alt="Smart Glasses">
+    <div class="card-content">
+      <h3>AR Smart Glasses by Meta</h3>
+      <p>Meta releases a new line of lightweight AR glasses featuring 8K passthrough cameras and integrated neural‑edge AI, enabling real‑time translation and contextual overlays.</p>
+    </div>
+    <div class="card-footer">
+      <a href="https://www.metacareers.com/augmented-reality" target="_blank">Read More</a>
+    </div>
+  </div>
+</div>
 
 <footer>
-  © 2026 Tech Insights. All rights reserved. <br>
-  <a href="https://example.com/imprint">Imprint</a> | <a href="https://example.com/privacy">Privacy Policy</a>
+  <p>© 2024 Tech Insights | <a href="https://github.com/yourrepo">Source Code</a></p>
 </footer>
 
 </body>
