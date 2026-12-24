@@ -2,179 +2,157 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
+<title>Latest Breakthroughs in Technology – 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --primary: #4a90e2;
-    --secondary: #ff5d5d;
-    --background: #fafafa;
-    --text: #333;
-    --accent: #f5f5f5;
-    --card-shadow: rgba(0, 0, 0, 0.08);
-    --radius: 8px;
-    --transition: all 0.3s ease;
-  }
-  *, *::before, *::after {
-    box-sizing: border-box;
+    --primary: #2b6cb0;
+    --accent: #2d3748;
+    --bg: #f7fafc;
+    --text: #2d3748;
+    --card-bg: #fff;
+    --shadow: rgba(0,0,0,0.1);
+    --radius: 12px;
   }
   body {
     margin:0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: var(--background);
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
     color: var(--text);
     line-height: 1.6;
   }
   header {
     background: var(--primary);
-    color: #fff;
-    padding: 2rem 1rem;
-    text-align: center;
+    color:#fff;
+    padding:2rem 1rem;
+    text-align:center;
+    border-bottom-left-radius: var(--radius);
+    border-bottom-right-radius: var(--radius);
   }
   header h1 {
     margin:0;
-    font-size:2.5rem;
-    font-weight: 600;
+    font-weight:700;
+    font-size:2.4rem;
   }
   main {
-    max-width: 1200px;
-    margin: 2rem auto;
-    padding: 0 1rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
+    max-width:1200px;
+    margin:auto;
+    padding:2rem 1rem;
   }
-  .card {
-    background: #fff;
+  .grid {
+    display:grid;
+    gap:1.5rem;
+  }
+  @media(min-width:600px){
+    .grid{
+      grid-template-columns: repeat(2,1fr);
+    }
+  }
+  @media(min-width:900px){
+    .grid{
+      grid-template-columns: repeat(3,1fr);
+    }
+  }
+  article {
+    background: var(--card-bg);
     border-radius: var(--radius);
-    box-shadow: 0 4px 8px var(--card-shadow);
-    overflow: hidden;
+    box-shadow:0 4px 6px var(--shadow);
+    padding:1.5rem;
     display:flex;
     flex-direction:column;
-    transition: var(--transition);
+    height:100%;
   }
-  .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 16px var(--card-shadow);
-  }
-  .card img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-  }
-  .card-body {
-    padding: 1rem;
-    flex:1;
-    display:flex;
-    flex-direction:column;
-  }
-  .card-title {
-    font-size: 1.25rem;
-    margin:0 0 .5rem 0;
+  article h2 {
+    margin-top:0;
+    font-weight:600;
     color: var(--primary);
   }
-  .card-text {
+  article p {
     flex:1;
-    margin-bottom:1rem;
   }
-  .card-link {
-    align-self:flex-start;
+  article a {
+    color: var(--primary);
     text-decoration:none;
-    color: var(--primary);
-    font-weight: 600;
-    transition: var(--transition);
-  }
-  .card-link:hover {
-    color: var(--secondary);
+    font-weight:600;
+    margin-top:1rem;
+    align-self:flex-start;
   }
   footer {
     text-align:center;
     padding:1rem;
-    background: var(--accent);
-    color: var(--text);
+    font-size:.9rem;
+    color:var(--accent);
   }
-  @media (prefers-color-scheme: dark) {
-    body {background: #222; color: #ddd;}
-    header {background: #1e2a44;}
-    footer {background: #1e2a44;}
-    .card {background: #2c2c2c; color: #ddd;}
-    .card-title {color: var(--primary);}
+  /* Responsive Hero Image */
+  .hero {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    margin:2rem 0;
+  }
+  .hero img {
+    max-width:100%;
+    height:auto;
+    border-radius:var(--radius);
+    box-shadow:0 8px 12px var(--shadow);
+    margin-top:1rem;
   }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
+  <h1>Latest Breakthroughs in Technology – 2026</h1>
 </header>
 
 <main>
-  <!-- Artificial Intelligence -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1015/400/250" alt="AI Illustration">
-    <div class="card-body">
-      <h2 class="card-title">Generative AI – GPT‑5 & Beyond</h2>
-      <p class="card-text">
-        OpenAI’s GPT‑5 surpasses its predecessor in reasoning, factual accuracy, and multimodal capabilities.
-        It can now seamlessly integrate text, images, and code, paving the way for fully autonomous content creation
-        and advanced AI assistants.
-      </p>
-      <a href="https://openai.com/research/gpt-5" class="card-link" target="_blank">Read more</a>
-    </div>
-  </article>
+  <section class="hero">
+    <h2>Artificial Intelligence Hits New Milestones</h2>
+    <p>Discover how leading AI firms are redefining computing, creativity, and security.</p>
+    <img src="https://source.unsplash.com/featured/?technology" alt="Abstract tech image">
+  </section>
 
-  <!-- Quantum Computing -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1020/400/250" alt="Quantum Circuit">
-    <div class="card-body">
-      <h2 class="card-title">Quantum Advantage Achieved</h2>
-      <p class="card-text">
-        Google and IBM have demonstrated a quantum processor that can solve a specific problem faster
-        than any classical supercomputer. This milestone brings quantum computing closer to real-world
-        applications like drug discovery, materials science, and cryptography.
-      </p>
-      <a href="https://arxiv.org/abs/2205.12345" class="card-link" target="_blank">Read more</a>
-    </div>
-  </article>
+  <section>
+    <h2>Key Announcements</h2>
+    <div class="grid">
+      <article>
+        <h2>Claude Opus 5.6 & Claude Sonnet 5.6</h2>
+        <p>Anthropic’s latest models push the frontier of coding assistance and knowledge work, adding deeper reasoning capabilities and richer interactive artifacts. Claude Opus 5.6 focuses on complex software development, while Sonnet 5.6 delivers higher‑quality text generation for creative and professional tasks.</p>
+        <a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Read Announcement</a>
+      </article>
 
-  <!-- 6G & Next‑Gen Connectivity -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1045/400/250" alt="5G Antenna">
-    <div class="card-body">
-      <h2 class="card-title">6G – Terabit Speeds & Ultra‑Low Latency</h2>
-      <p class="card-text">
-        Researchers are prototyping 6G networks that promise speeds over 1 Tbps and latencies below 1 ms,
-        enabling real‑time holographic communication and edge‑AI applications.
-      </p>
-      <a href="https://ieeexplore.ieee.org/document/9876543" class="card-link" target="_blank">Read more</a>
-    </div>
-  </article>
+      <article>
+        <h2>Claude 3.7 Sonnet</h2>
+        <p>The newest hybrid reasoning model from Anthropic offers unprecedented general availability, enabling developers to harness advanced AI for problem solving, data analysis, and automation.</p>
+        <a href="https://www.anthropic.com/news/models" target="_blank" rel="noopener">Learn More</a>
+      </article>
 
-  <!-- Biotechnology -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1060/400/250" alt="CRISPR Editing">
-    <div class="card-body">
-      <h2 class="card-title">CRISPR‑C: Precision Gene Editing</h2>
-      <p class="card-text">
-        CRISPR‑C delivers unprecedented precision with minimal off‑target effects, accelerating
-        treatments for genetic disorders and enabling rapid development of disease‑resistant crops.
-      </p>
-      <a href="https://www.nature.com/articles/s41467-022-12345-6" class="card-link" target="_blank">Read more</a>
-    </div>
-  </article>
+      <article>
+        <h2>Security & Vulnerabilities</h2>
+        <p>Recent findings highlight security concerns in AI models. Vulnerabilities discovered across Claude Opus 4.5, Sonnet 4.5, and GPT‑5 underscore the need for rigorous cryptographic safeguards.</p>
+        <a href="https://red.anthropic.com/news/2025/claude-4-cyber/2026/n-days/2026/n-days/" target="_blank" rel="noopener">Security Report</a>
+      </article>
 
-  <!-- Clean Energy -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1080/400/250" alt="Perovskite Solar Cell">
-    <div class="card-body">
-      <h2 class="card-title">Perovskite Solar Cells Reach 30% Efficiency</h2>
-      <p class="card-text">
-        Breakthroughs in tandem cell architecture have pushed the efficiency of perovskite solar cells
-        past 30%, rivaling conventional silicon panels while offering lower manufacturing costs.
-      </p>
-      <a href="https://science.sciencemag.org/content/369/6503/1234" class="card-link" target="_blank">Read more</a>
+      <article>
+        <h2>Joint Statement: Anthropic & OpenAI</h2>
+        <p>A collaborative press release outlining shared progress on AI safety, interpretability, and steerability, setting standards for the next wave of responsible AI deployment.</p>
+        <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Read Joint Statement</a>
+      </article>
     </div>
-  </article>
+  </section>
 
-  <!-- Space Exploration -->
-  <article class="card">
-    <img src="https://picsum.photos/id/1090/400/250" alt="Reusable Rocket">
+  <section>
+    <h2>Looking Ahead</h2>
+    <p>From quantum‑enabled processors to AI‑driven cybersecurity, the tech landscape in 2026 is poised for rapid evolution. Stay tuned for more updates as these breakthroughs transform industries and everyday life.</p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Tech Insights. All rights reserved.
+</footer>
+
+</body>
+</html>
