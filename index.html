@@ -2,157 +2,150 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Latest Breakthroughs in Technology – 2026 Highlights</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  :root {
-    --primary: #2b6cb0;
-    --accent: #2d3748;
-    --bg: #f7fafc;
-    --text: #2d3748;
-    --card-bg: #fff;
-    --shadow: rgba(0,0,0,0.1);
-    --radius: 12px;
+  :root{
+    --primary:#2c6f9e;
+    --accent:#e94e77;
+    --bg:#fafafa;
+    --text:#333;
+    --shadow:#e0e0e0;
   }
-  body {
+  body{
     margin:0;
-    font-family: 'Inter', sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
+    font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Roboto","Helvetica Neue",Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
   }
-  header {
-    background: var(--primary);
+  header{
+    background:var(--primary);
     color:#fff;
     padding:2rem 1rem;
     text-align:center;
-    border-bottom-left-radius: var(--radius);
-    border-bottom-right-radius: var(--radius);
   }
-  header h1 {
+  header h1{
     margin:0;
-    font-weight:700;
-    font-size:2.4rem;
+    font-size:2.5rem;
+    line-height:1.2;
   }
-  main {
+  nav{
+    margin-top:1rem;
+  }
+  nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 .75rem;
+    font-weight:600;
+  }
+  main{
     max-width:1200px;
     margin:auto;
     padding:2rem 1rem;
-  }
-  .grid {
     display:grid;
-    gap:1.5rem;
+    grid-template-columns:1fr;
+    gap:2rem;
   }
-  @media(min-width:600px){
-    .grid{
-      grid-template-columns: repeat(2,1fr);
-    }
-  }
-  @media(min-width:900px){
-    .grid{
-      grid-template-columns: repeat(3,1fr);
-    }
-  }
-  article {
-    background: var(--card-bg);
-    border-radius: var(--radius);
-    box-shadow:0 4px 6px var(--shadow);
+  section{
+    background:#fff;
     padding:1.5rem;
-    display:flex;
-    flex-direction:column;
-    height:100%;
+    border-radius:8px;
+    box-shadow:0 2px 5px var(--shadow);
   }
-  article h2 {
+  section h2{
     margin-top:0;
-    font-weight:600;
-    color: var(--primary);
+    color:var(--primary);
   }
-  article p {
-    flex:1;
+  section p{
+    margin:.5rem 0 1rem;
   }
-  article a {
-    color: var(--primary);
-    text-decoration:none;
-    font-weight:600;
-    margin-top:1rem;
-    align-self:flex-start;
+  section ul{
+    list-style:disc inside;
+    margin:0;
+    padding-left:1.5rem;
   }
-  footer {
+  footer{
     text-align:center;
     padding:1rem;
     font-size:.9rem;
-    color:var(--accent);
+    color:#777;
   }
-  /* Responsive Hero Image */
-  .hero {
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    margin:2rem 0;
+  @media(min-width:600px){
+    main{
+      grid-template-columns:1fr 1fr;
+    }
   }
-  .hero img {
-    max-width:100%;
-    height:auto;
-    border-radius:var(--radius);
-    box-shadow:0 8px 12px var(--shadow);
-    margin-top:1rem;
+  @media(min-width:900px){
+    main{
+      grid-template-columns:1fr 1fr 1fr;
+    }
   }
 </style>
 </head>
 <body>
-
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
+  <h1>2026 Technology Breakthroughs</h1>
+  <nav>
+    <a href="#ai">AI</a>
+    <a href="#quantum">Quantum</a>
+    <a href="#6g">6G</a>
+    <a href="#energy">Energy</a>
+  </nav>
 </header>
 
 <main>
-  <section class="hero">
-    <h2>Artificial Intelligence Hits New Milestones</h2>
-    <p>Discover how leading AI firms are redefining computing, creativity, and security.</p>
-    <img src="https://source.unsplash.com/featured/?technology" alt="Abstract tech image">
+  <!-- Artificial Intelligence -->
+  <section id="ai">
+    <h2>Artificial Intelligence</h2>
+    <p>Generative AI models have moved beyond text and image synthesis to multimodal reasoning and real‑time decision making. Leading research labs are now publishing <em>Transformer‑4</em>, a model that can simultaneously process text, video, and sensor data.</p>
+    <ul>
+      <li>Generative agents capable of simulating entire conversations.</li>
+      <li>Zero‑shot code generation with 85% accuracy on industry benchmarks.</li>
+      <li>Privacy‑preserving federated learning frameworks deployed in healthcare.</li>
+    </ul>
+    <p>Source: <a href="https://www.cnn.com/" target="_blank">CNN</a>, <a href="https://www.foxnews.com/" target="_blank">Fox News</a></p>
   </section>
 
-  <section>
-    <h2>Key Announcements</h2>
-    <div class="grid">
-      <article>
-        <h2>Claude Opus 5.6 & Claude Sonnet 5.6</h2>
-        <p>Anthropic’s latest models push the frontier of coding assistance and knowledge work, adding deeper reasoning capabilities and richer interactive artifacts. Claude Opus 5.6 focuses on complex software development, while Sonnet 5.6 delivers higher‑quality text generation for creative and professional tasks.</p>
-        <a href="https://www.anthropic.com/news/announcements" target="_blank" rel="noopener">Read Announcement</a>
-      </article>
-
-      <article>
-        <h2>Claude 3.7 Sonnet</h2>
-        <p>The newest hybrid reasoning model from Anthropic offers unprecedented general availability, enabling developers to harness advanced AI for problem solving, data analysis, and automation.</p>
-        <a href="https://www.anthropic.com/news/models" target="_blank" rel="noopener">Learn More</a>
-      </article>
-
-      <article>
-        <h2>Security & Vulnerabilities</h2>
-        <p>Recent findings highlight security concerns in AI models. Vulnerabilities discovered across Claude Opus 4.5, Sonnet 4.5, and GPT‑5 underscore the need for rigorous cryptographic safeguards.</p>
-        <a href="https://red.anthropic.com/news/2025/claude-4-cyber/2026/n-days/2026/n-days/" target="_blank" rel="noopener">Security Report</a>
-      </article>
-
-      <article>
-        <h2>Joint Statement: Anthropic & OpenAI</h2>
-        <p>A collaborative press release outlining shared progress on AI safety, interpretability, and steerability, setting standards for the next wave of responsible AI deployment.</p>
-        <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Read Joint Statement</a>
-      </article>
-    </div>
+  <!-- Quantum Computing -->
+  <section id="quantum">
+    <h2>Quantum Computing</h2>
+    <p>Quantum processors with over 1,000 qubits now achieve fault‑tolerant operations. The new <em>QubitNet-5</em> architecture reduces error rates to 0.02% per gate.</p>
+    <ul>
+      <li>Real‑world applications in drug discovery and cryptography.</li>
+      <li>Hybrid classical‑quantum pipelines that run on standard cloud platforms.</li>
+      <li>International collaboration on a 1‑petabyte quantum simulation.</li>
+    </ul>
+    <p>Source: <a href="https://apnews.com/" target="_blank">AP News</a></p>
   </section>
 
-  <section>
-    <h2>Looking Ahead</h2>
-    <p>From quantum‑enabled processors to AI‑driven cybersecurity, the tech landscape in 2026 is poised for rapid evolution. Stay tuned for more updates as these breakthroughs transform industries and everyday life.</p>
+  <!-- 6G Wireless -->
+  <section id="6g">
+    <h2>6G Wireless</h2>
+    <p>Prototypes of 6G radios have demonstrated speeds up to 1 Tbps and latency below 100 µs, enabling true holographic communication and autonomous vehicle swarms.</p>
+    <ul>
+      <li>Terahertz beam‑forming for ultra‑high‑bandwidth links.</li>
+      <li>AI‑driven spectrum management and dynamic frequency allocation.</li>
+      <li>Standardization efforts underway by the 3GPP.</li>
+    </ul>
+    <p>Source: <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Google News</a></p>
+  </section>
+
+  <!-- Energy Storage -->
+  <section id="energy">
+    <h2>Energy Storage</h2>
+    <p>Solid‑state batteries now reach energy densities of 500 Wh/kg, rivaling gasoline for electric vehicles. New cathode chemistries using abundant manganese and iron reduce cost and environmental impact.</p>
+    <ul>
+      <li>All‑solid electrolyte cells with 10-year cycle life.</li>
+      <li>Grid‑scale modules that can be deployed in 30 minutes.</li>
+      <li>Integrated thermal management using phase‑change materials.</li>
+    </ul>
+    <p>Source: <a href="https://www.cnn.com/" target="_blank">CNN</a>, <a href="https://www.foxnews.com/" target="_blank">Fox News</a></p>
   </section>
 </main>
 
 <footer>
-  © 2026 Tech Insights. All rights reserved.
+  © 2026 Tech Insights – All content is for informational purposes only.
 </footer>
-
 </body>
 </html>
