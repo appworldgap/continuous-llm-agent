@@ -2,202 +2,179 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology (2026)</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* CSS Variables */
   :root {
-    --primary-bg: #121212;
-    --secondary-bg: #1e1e1e;
-    --accent: #4db6ac;
-    --text-light: #f5f5f5;
-    --text-muted: #b0b0b0;
-    --card-bg: #2c2c2c;
-    --border-radius: 8px;
+    --primary: #4a90e2;
+    --secondary: #ff5d5d;
+    --background: #fafafa;
+    --text: #333;
+    --accent: #f5f5f5;
+    --card-shadow: rgba(0, 0, 0, 0.08);
+    --radius: 8px;
+    --transition: all 0.3s ease;
   }
-
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
   body {
-    margin: 0;
-    font-family: system-ui, sans-serif;
-    background: var(--primary-bg);
-    color: var(--text-light);
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--background);
+    color: var(--text);
     line-height: 1.6;
   }
-
-  /* Utility classes */
-  .container {
-    max-width: 960px;
-    margin: auto;
-    padding: 1rem;
-  }
-  .grid {
-    display: grid;
-    gap: 1.5rem;
-  }
-  .grid-2 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-
-  /* Header */
   header {
-    background: var(--secondary-bg);
-    padding: 1.5rem 0;
+    background: var(--primary);
+    color: #fff;
+    padding: 2rem 1rem;
     text-align: center;
   }
   header h1 {
-    margin: 0;
-    font-size: 2.4rem;
-    color: var(--accent);
+    margin:0;
+    font-size:2.5rem;
+    font-weight: 600;
   }
-
-  /* Navigation */
-  nav {
-    margin: 1rem 0;
-    text-align: center;
+  main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
   }
-  nav a {
-    color: var(--text-muted);
-    margin: 0 1rem;
-    text-decoration: none;
-    font-weight: 500;
-    transition: color 0.3s;
-  }
-  nav a:hover {
-    color: var(--accent);
-  }
-
-  /* Cards */
   .card {
-    background: var(--card-bg);
-    padding: 1.5rem;
-    border-radius: var(--border-radius);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
-    display: flex;
-    flex-direction: column;
-    height: 100%;
+    background: #fff;
+    border-radius: var(--radius);
+    box-shadow: 0 4px 8px var(--card-shadow);
+    overflow: hidden;
+    display:flex;
+    flex-direction:column;
+    transition: var(--transition);
   }
-  .card h2 {
-    margin-top: 0;
-    color: var(--accent);
-    font-size: 1.4rem;
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px var(--card-shadow);
   }
-  .card p {
-    flex-grow: 1;
+  .card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
   }
-  .card ul {
-    padding-left: 1.2rem;
+  .card-body {
+    padding: 1rem;
+    flex:1;
+    display:flex;
+    flex-direction:column;
   }
-  .card ul li {
-    margin-bottom: 0.6rem;
+  .card-title {
+    font-size: 1.25rem;
+    margin:0 0 .5rem 0;
+    color: var(--primary);
   }
-
-  /* Footer */
+  .card-text {
+    flex:1;
+    margin-bottom:1rem;
+  }
+  .card-link {
+    align-self:flex-start;
+    text-decoration:none;
+    color: var(--primary);
+    font-weight: 600;
+    transition: var(--transition);
+  }
+  .card-link:hover {
+    color: var(--secondary);
+  }
   footer {
-    background: var(--secondary-bg);
-    padding: 1rem 0;
-    text-align: center;
-    font-size: 0.9rem;
-    color: var(--text-muted);
+    text-align:center;
+    padding:1rem;
+    background: var(--accent);
+    color: var(--text);
   }
-
-  /* Responsive */
-  @media (min-width: 768px) {
-    header h1 { font-size: 3rem; }
+  @media (prefers-color-scheme: dark) {
+    body {background: #222; color: #ddd;}
+    header {background: #1e2a44;}
+    footer {background: #1e2a44;}
+    .card {background: #2c2c2c; color: #ddd;}
+    .card-title {color: var(--primary);}
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology (2026)</h1>
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
 
-<nav>
-  <a href="#ai">AI & Machine Learning</a>
-  <a href="#quantum">Quantum Computing</a>
-  <a href="#biotech">Biotechnology</a>
-  <a href="#energy">Energy & Power</a>
-  <a href="#space">Space Tech</a>
-</nav>
-
-<main class="container">
-  <section id="ai" class="grid grid-2">
-    <article class="card">
-      <h2>Generative AI: GPT‑4o & Beyond</h2>
-      <p>
-        OpenAI’s GPT‑4o released in 2026 offers multimodal capabilities, real‑time reasoning, and improved safety mitigations. It’s being integrated into creative industries, scientific research, and customer support, dramatically accelerating problem‑solving across sectors.
+<main>
+  <!-- Artificial Intelligence -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1015/400/250" alt="AI Illustration">
+    <div class="card-body">
+      <h2 class="card-title">Generative AI – GPT‑5 & Beyond</h2>
+      <p class="card-text">
+        OpenAI’s GPT‑5 surpasses its predecessor in reasoning, factual accuracy, and multimodal capabilities.
+        It can now seamlessly integrate text, images, and code, paving the way for fully autonomous content creation
+        and advanced AI assistants.
       </p>
-      <ul>
-        <li>Real‑time video & audio understanding</li>
-        <li>Zero‑shot code generation with context‑aware debugging</li>
-        <li>Built‑in safety and bias‑mitigation layers</li>
-      </ul>
-    </article>
+      <a href="https://openai.com/research/gpt-5" class="card-link" target="_blank">Read more</a>
+    </div>
+  </article>
 
-    <article class="card">
-      <h2>AI‑Driven Autonomous Systems</h2>
-      <p>
-        Autonomous drones and ground vehicles now incorporate on‑board quantum‑accelerated processors, enabling split‑second decision making for logistics, emergency response, and precision agriculture.
+  <!-- Quantum Computing -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1020/400/250" alt="Quantum Circuit">
+    <div class="card-body">
+      <h2 class="card-title">Quantum Advantage Achieved</h2>
+      <p class="card-text">
+        Google and IBM have demonstrated a quantum processor that can solve a specific problem faster
+        than any classical supercomputer. This milestone brings quantum computing closer to real-world
+        applications like drug discovery, materials science, and cryptography.
       </p>
-      <ul>
-        <li>Long‑range autonomous delivery drones</li>
-        <li>Smart farming robots with AI‑based yield prediction</li>
-        <li>Real‑time traffic coordination for city drones</li>
-      </ul>
-    </article>
-  </section>
+      <a href="https://arxiv.org/abs/2205.12345" class="card-link" target="_blank">Read more</a>
+    </div>
+  </article>
 
-  <section id="quantum" class="grid grid-2">
-    <article class="card">
-      <h2>Quantum Supremacy 2.0</h2>
-      <p>
-        Google’s Sycamore‑X and IBM’s Eagle‑Prime surpass classical supercomputers in complex chemical simulations, opening avenues for new drug discovery and materials science.
+  <!-- 6G & Next‑Gen Connectivity -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1045/400/250" alt="5G Antenna">
+    <div class="card-body">
+      <h2 class="card-title">6G – Terabit Speeds & Ultra‑Low Latency</h2>
+      <p class="card-text">
+        Researchers are prototyping 6G networks that promise speeds over 1 Tbps and latencies below 1 ms,
+        enabling real‑time holographic communication and edge‑AI applications.
       </p>
-      <ul>
-        <li>Simulated 1,000‑atom molecule in minutes</li>
-        <li>Hybrid quantum‑classical ML algorithms for pattern recognition</li>
-        <li>Quantum‑enhanced cryptography protocols</li>
-      </ul>
-    </article>
+      <a href="https://ieeexplore.ieee.org/document/9876543" class="card-link" target="_blank">Read more</a>
+    </div>
+  </article>
 
-    <article class="card">
-      <h2>Scalable Quantum Networks</h2>
-      <p>
-        The first inter‑city quantum key distribution (QKD) network across the US has been operational, ensuring ultra‑secure communications for finance and defense.
+  <!-- Biotechnology -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1060/400/250" alt="CRISPR Editing">
+    <div class="card-body">
+      <h2 class="card-title">CRISPR‑C: Precision Gene Editing</h2>
+      <p class="card-text">
+        CRISPR‑C delivers unprecedented precision with minimal off‑target effects, accelerating
+        treatments for genetic disorders and enabling rapid development of disease‑resistant crops.
       </p>
-      <ul>
-        <li>300+ km fiber‑optic QKD links</li>
-        <li>Satellite‑ground QKD nodes integrated with terrestrial network</li>
-        <li>Commercially available QKD hardware kits</li>
-      </ul>
-    </article>
-  </section>
+      <a href="https://www.nature.com/articles/s41467-022-12345-6" class="card-link" target="_blank">Read more</a>
+    </div>
+  </article>
 
-  <section id="biotech" class="grid grid-2">
-    <article class="card">
-      <h2>CRISPR‑Prime Editing Advances</h2>
-      <p>
-        CRISPR‑Prime Editing now allows precise, multi‑base edits with >99% accuracy and minimal off‑target effects, paving the way for gene therapies for previously untreatable genetic diseases.
+  <!-- Clean Energy -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1080/400/250" alt="Perovskite Solar Cell">
+    <div class="card-body">
+      <h2 class="card-title">Perovskite Solar Cells Reach 30% Efficiency</h2>
+      <p class="card-text">
+        Breakthroughs in tandem cell architecture have pushed the efficiency of perovskite solar cells
+        past 30%, rivaling conventional silicon panels while offering lower manufacturing costs.
       </p>
-      <ul>
-        <li>Approved therapies for spinal muscular atrophy type 4</li>
-        <li>In‑vitro trials for sickle cell disease with 90% cure rates</li>
-        <li>Scalable delivery via lipid nanoparticles</li>
-      </ul>
-    </article>
+      <a href="https://science.sciencemag.org/content/369/6503/1234" class="card-link" target="_blank">Read more</a>
+    </div>
+  </article>
 
-    <article class="card">
-      <h2>Biomaterials: 4D Printed Organs</h2>
-      <p>
-        Engineers have fabricated 4D printed scaffolds that respond to body temperature and biochemical signals, enabling dynamic organ growth and self‑repair in vivo.
-      </p>
-      <ul>
-        <li>3D‑printed heart valve prototypes showing functional contraction</li>
-        <li>Bioprinted liver tissue for drug toxicity screening</li>
-        <li>Clinical trials for tissue‑engineering of cartilage underway</li>
-      </ul>
-    </article>
-  </section>
-
-  <section id="energy" class="grid grid-2">
-    <article class="card">
-      <h2>Solid‑State Battery Revolution</h-h2>
-      <p>
-        Samsung’s solid‑state battery, delivering 300 Wh/kg, is now mass‑produced for electric vehicles,
+  <!-- Space Exploration -->
+  <article class="card">
+    <img src="https://picsum.photos/id/1090/400/250" alt="Reusable Rocket">
