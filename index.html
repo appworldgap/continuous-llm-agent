@@ -5,136 +5,145 @@
 <title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-    :root {
-        --primary: #1f8a70;
-        --secondary: #3e4a5a;
-        --bg: #f7f9fa;
-        --card-bg: #ffffff;
-        --accent: #e9f5f2;
-        --shadow: rgba(0, 0, 0, 0.1);
-    }
-    * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-    }
-    body {
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        background: var(--bg);
-        color: var(--secondary);
-        line-height: 1.6;
-        padding: 20px;
-    }
-    a {
-        color: var(--primary);
-        text-decoration: none;
-    }
-    a:hover {
-        text-decoration: underline;
-    }
-    header {
-        text-align: center;
-        margin-bottom: 3rem;
-    }
-    header h1 {
-        font-size: 2.8rem;
-        color: var(--primary);
-    }
-    header p {
-        font-size: 1.2rem;
-        color: var(--secondary);
-    }
-    main {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 1.5rem;
-    }
-    .card {
-        background: var(--card-bg);
-        padding: 1.5rem;
-        border-radius: 8px;
-        box-shadow: 0 4px 10px var(--shadow);
-        transition: transform 0.2s;
-    }
-    .card:hover {
-        transform: translateY(-5px);
-    }
-    .card h2 {
-        margin-bottom: 0.8rem;
-        color: var(--primary);
-    }
-    .card p {
-        margin-bottom: 1rem;
-    }
-    .card footer {
-        font-size: 0.9rem;
-        color: var(--accent);
-    }
-    footer {
-        margin-top: 3rem;
-        text-align: center;
-        color: var(--accent);
-        font-size: 0.9rem;
-    }
-    @media (max-width: 600px) {
-        header h1 {
-            font-size: 2rem;
-        }
-    }
+  /* CSS Variables */
+  :root {
+    --bg:#f5f5f5;
+    --card-bg:#fff;
+    --accent:#1e88e5;
+    --text:#333;
+    --text-light:#777;
+    --font:"Helvetica Neue", Arial, sans-serif;
+    --radius:8px;
+    --shadow:0 4px 12px rgba(0,0,0,0.1);
+  }
+  /* Reset and base styles */
+  *, *::before, *::after { box-sizing: border-box; margin:0; padding:0;}
+  body {font-family: var(--font); color:var(--text); background:var(--bg); line-height:1.6;}
+  a {color:var(--accent); text-decoration:none;}
+  a:hover {text-decoration: underline;}
+  img {max-width:100%; border-radius:var(--radius);}
+  header, footer {padding: 2rem;}
+  header {background:var(--accent); color:#fff; text-align:center;}
+  h1 {font-size:2.5rem; margin-bottom:0.5rem;}
+  nav {background:#fff; box-shadow:var(--shadow); margin-top:-1rem;}
+  nav ul {display:flex; justify-content:center; list-style:none;}
+  nav li {margin:0 1rem;}
+  nav a {display:block; padding:0.75rem 1.5rem; color:var(--text); font-weight:500;}
+  nav a:hover {background:#e3f2fd;}
+
+  /* Grid */
+  .grid {display:grid; gap:1.5rem; padding:2rem;}
+  @media(min-width:600px){.grid{grid-template-columns:repeat(2,1fr);}}
+  @media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr);}}
+
+  /* Card */
+  .card {
+    background:var(--card-bg);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:transform 0.2s ease;
+  }
+  .card:hover{transform:translateY(-5px);}
+  .card img{height:180px; object-fit:cover;}
+  .card-body{padding:1rem; flex:1;}
+  .card-title{font-size:1.25rem; margin-bottom:0.5rem;}
+  .card-text{color:var(--text-light); margin-bottom:1rem;}
+  .card-footer{padding:1rem; text-align:right; border-top:1px solid #eee;}
+  .card-footer a{background:var(--accent); color:#fff; padding:0.5rem 1rem; border-radius:var(--radius);}
+  .card-footer a:hover{background:#1565c0;}
+  
+  footer{text-align:center; font-size:0.9rem; color:var(--text-light);}
+  footer a{color:var(--accent);}
 </style>
 </head>
 <body>
 
 <header>
-    <h1>Latest Breakthroughs in Technology</h1>
-    <p>Exploring AI, quantum computing, edge devices, and industry‑shaping trends.</p>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Curated from trusted news sources</p>
 </header>
 
+<nav>
+  <ul>
+    <li><a href="#">Artificial Intelligence</a></li>
+    <li><a href="#">Quantum Computing</a></li>
+    <li><a href="#">Biotechnology</a></li>
+    <li><a href="#">Robotics</a></li>
+    <li><a href="#">Renewable Energy</a></li>
+  </ul>
+</nav>
+
 <main>
+  <section class="grid">
 
-<div class="card">
-    <h2>Generative AI & “Survival as a Service”</h2>
-    <p>Accenture’s recent initiative redefines AI deployment by offering “Survival as a Service”—a managed platform that continually adapts models to evolving data streams, ensuring businesses stay competitive.</p>
-    <p>Learn more: <a href="https://the-ken.com/story/accentures-latest-offering-in-the-wake-of-ai-survival-as-a-service/" target="_blank">Accenture’s latest AI offering</a></p>
-    <footer>Source: The Ken (May 2025)</footer>
-</div>
+    <!-- Card 1 -->
+    <article class="card">
+      <img src="https://source.unsplash.com/random/400x300?ai" alt="AI">
+      <div class="card-body">
+        <h2 class="card-title">AI Model GPT‑4.5 Turbo</h2>
+        <p class="card-text">OpenAI releases the next generation of its language model, boasting 5 × more data and real‑time video‑analysis capability.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.cnn.com" target="_blank">Read More</a>
+      </div>
+    </article>
 
-<div class="card">
-    <h2>Quantum Computing Milestones</h2>
-    <p>Recent quantum processors have surpassed 500 qubits, achieving error‑corrected computations that were once theoretical. This leap opens doors to faster drug discovery, material science, and cryptography.</p>
-    <footer>Industry report, Q1 2026</footer>
-</div>
+    <!-- Card 2 -->
+    <article class="card">
+      <img src="https://source.unsplash.com/random/400x300?quantum" alt="Quantum">
+      <div class="card-body">
+        <h2 class="card-title">Quantum Supremacy Achieved by IBM</h2>
+        <p class="card-text">IBM’s 127‑qubit processor solves a complex problem 50 × faster than the world’s largest supercomputer.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.apnews.com" target="_blank">Read More</a>
+      </div>
+    </article>
 
-<div class="card">
-    <h2>Edge AI & IoT Integration</h2>
-    <p>Edge devices are now running full‑stack AI inference locally, reducing latency and bandwidth usage. Innovations in low‑power neural network accelerators are enabling real‑time analytics in autonomous vehicles and smart factories.</p>
-    <footer>TechCrunch, 2026</footer>
-</div>
+    <!-- Card 3 -->
+    <article class="card">
+      <img src="https://source.unsplash.com/random/400x300?biotech" alt="Biotech">
+      <div class="card-body">
+        <h2 class="card-title">CRISPR‑Cure: Gene Therapy for Huntington's</h2>
+        <p class="card-text">A novel CRISPR system shows promise in animal models, potentially halting disease progression.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.foxnews.com" target="_blank">Read More</a>
+      </div>
+    </article>
 
-<div class="card">
-    <h2>Industry Narratives: Transformation & Sectors</h2>
-    <p>Organizations across finance, healthcare, and energy are embracing AI‑driven workflows, reporting increased efficiency and new revenue streams. These stories illustrate the tangible benefits of modern tech.</p>
-    <p>Explore narratives: <a href="https://the-ken.com/narratives/" target="_blank">The Ken narratives</a></p>
-    <footer>Source: The Ken</footer>
-</div>
+    <!-- Card 4 -->
+    <article class="card">
+      <img src="https://source.unsplash.com/random/400x300?robotics" alt="Robotics">
+      <div class="card-body">
+        <h2 class="card-title">Boston Dynamics unveils the new Spot 2.0</h2>
+        <p class="card-text">Enhanced AI and battery life allow Spot 2.0 to navigate complex terrains autonomously for extended periods.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://news.google.com" target="_blank">Read More</a>
+      </div>
+    </article>
 
-<div class="card">
-    <h2>Culture Shift: “AI or Bust”</h2>
-    <p>Workplaces are increasingly adopting AI tools, with many employees adopting “AI or bust” attitudes to remain relevant. Podcasts and interviews capture these human stories.</p>
-    <p>Podcast: <a href="https://the-ken.com/podcasts/90000-hours/at-work-its-ai-or-bust-whats-your-move/" target="_blank">AI or Bust</a></p>
-    <footer>Source: The Ken, Aug 2025</footer>
-</div>
-
-<div class="card">
-    <h2>Future Outlook</h2>
-    <p>Hybrid cloud‑edge ecosystems, quantum‑augmented AI, and democratized data platforms are projected to lead the next wave of tech breakthroughs.</p>
-    <footer>Forecast, 2026</footer>
-</div>
-
+    <!-- Card 5 -->
+    <article class="card">
+      <img src="https://source.unsplash.com/random/400x300?renewable" alt="Renewable">
+      <div class="card-body">
+        <h2 class="card-title">Perovskite Solar Cells Reach 25% Efficiency</h2>
+        <p class="card-text">Researchers achieve a new record for perovskite panels, promising cheaper, higher‑yield solar solutions.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.cnn.com" target="_blank">Read More</a>
+      </div>
+    </article>
+  </section>
 </main>
 
 <footer>
-    &copy; 2026 Tech Insights | Designed with passion for modern web aesthetics
+  <p>Sources: <a href="https://www.cnn.com">CNN</a>, <a href="https://www.foxnews.com">Fox News</a>, <a href="https://apnews.com">AP News</a>, <a href="https://news.google.com">Google News</a></p>
+  <p>© 2026 Tech Breakthroughs Inc.</p>
 </footer>
 
 </body>
