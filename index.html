@@ -2,149 +2,114 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
+<title>Latest Technology Breakthroughs – 2025‑2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* CSS Variables */
-  :root {
-    --bg:#f5f5f5;
-    --card-bg:#fff;
-    --accent:#1e88e5;
-    --text:#333;
-    --text-light:#777;
-    --font:"Helvetica Neue", Arial, sans-serif;
-    --radius:8px;
-    --shadow:0 4px 12px rgba(0,0,0,0.1);
+  /* Basic reset & typography */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 16px; }
+  body {
+    font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","Roboto","Helvetica Neue",Arial,sans-serif;
+    line-height: 1.6;
+    background: #f4f6f9;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
   }
-  /* Reset and base styles */
-  *, *::before, *::after { box-sizing: border-box; margin:0; padding:0;}
-  body {font-family: var(--font); color:var(--text); background:var(--bg); line-height:1.6;}
-  a {color:var(--accent); text-decoration:none;}
-  a:hover {text-decoration: underline;}
-  img {max-width:100%; border-radius:var(--radius);}
-  header, footer {padding: 2rem;}
-  header {background:var(--accent); color:#fff; text-align:center;}
-  h1 {font-size:2.5rem; margin-bottom:0.5rem;}
-  nav {background:#fff; box-shadow:var(--shadow); margin-top:-1rem;}
-  nav ul {display:flex; justify-content:center; list-style:none;}
-  nav li {margin:0 1rem;}
-  nav a {display:block; padding:0.75rem 1.5rem; color:var(--text); font-weight:500;}
-  nav a:hover {background:#e3f2fd;}
+  a { color: #0069d9; text-decoration: none; }
+  a:hover { text-decoration: underline; }
 
-  /* Grid */
-  .grid {display:grid; gap:1.5rem; padding:2rem;}
-  @media(min-width:600px){.grid{grid-template-columns:repeat(2,1fr);}}
-  @media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr);}}
+  /* Layout */
+  .container { max-width: 960px; margin: auto; padding: 2rem 1rem; flex: 1; }
+  header { text-align: center; margin-bottom: 2rem; }
+  header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  header p { color: #555; }
 
-  /* Card */
+  /* Grid of cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
   .card {
-    background:var(--card-bg);
-    border-radius:var(--radius);
-    box-shadow:var(--shadow);
-    overflow:hidden;
-    display:flex;
-    flex-direction:column;
-    transition:transform 0.2s ease;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
-  .card:hover{transform:translateY(-5px);}
-  .card img{height:180px; object-fit:cover;}
-  .card-body{padding:1rem; flex:1;}
-  .card-title{font-size:1.25rem; margin-bottom:0.5rem;}
-  .card-text{color:var(--text-light); margin-bottom:1rem;}
-  .card-footer{padding:1rem; text-align:right; border-top:1px solid #eee;}
-  .card-footer a{background:var(--accent); color:#fff; padding:0.5rem 1rem; border-radius:var(--radius);}
-  .card-footer a:hover{background:#1565c0;}
-  
-  footer{text-align:center; font-size:0.9rem; color:var(--text-light);}
-  footer a{color:var(--accent);}
+  .card:hover { transform: translateY(-4px); box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
+  .card-header { background: #0069d9; color: #fff; padding: 1rem; font-size: 1.1rem; }
+  .card-content { flex: 1; padding: 1rem; font-size: 0.95rem; color: #444; }
+  .card-footer { padding: 0.75rem 1rem; background: #f1f3f5; text-align: right; }
+  .card-footer a { color: #0069d9; font-weight: 500; }
+
+  /* Footer */
+  footer { text-align: center; padding: 1rem; background: #222; color: #ddd; font-size: 0.9rem; }
+  footer a { color: #4da6ff; }
+
+  /* Responsive tweak for very small screens */
+  @media (max-width: 480px) {
+    header h1 { font-size: 2rem; }
+    .card-header { font-size: 1rem; }
+  }
 </style>
 </head>
 <body>
+<div class="container">
+  <header>
+    <h1>Latest Technology Breakthroughs</h1>
+    <p>Cutting‑edge AI, cloud, and security innovations shaping 2025‑2026</p>
+  </header>
 
-<header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Curated from trusted news sources</p>
-</header>
-
-<nav>
-  <ul>
-    <li><a href="#">Artificial Intelligence</a></li>
-    <li><a href="#">Quantum Computing</a></li>
-    <li><a href="#">Biotechnology</a></li>
-    <li><a href="#">Robotics</a></li>
-    <li><a href="#">Renewable Energy</a></li>
-  </ul>
-</nav>
-
-<main>
   <section class="grid">
-
     <!-- Card 1 -->
     <article class="card">
-      <img src="https://source.unsplash.com/random/400x300?ai" alt="AI">
-      <div class="card-body">
-        <h2 class="card-title">AI Model GPT‑4.5 Turbo</h2>
-        <p class="card-text">OpenAI releases the next generation of its language model, boasting 5 × more data and real‑time video‑analysis capability.</p>
+      <header class="card-header">Microsoft Azure AI – New Open‑Source Tooling</header>
+      <div class="card-content">
+        <p>March 17 2025 – Microsoft released a suite of open‑source AI tools that democratise the latest research breakthroughs. The update enables developers worldwide to deploy advanced models on Azure with minimal friction, accelerating innovation across industries.</p>
       </div>
-      <div class="card-footer">
-        <a href="https://www.cnn.com" target="_blank">Read More</a>
-      </div>
+      <footer class="card-footer">
+        <a href="https://news.microsoft.com/recent-news/?msockid=0ad9886f2b0f68ee16b290552af569d1" target="_blank">Read more →</a>
+      </footer>
     </article>
 
     <!-- Card 2 -->
     <article class="card">
-      <img src="https://source.unsplash.com/random/400x300?quantum" alt="Quantum">
-      <div class="card-body">
-        <h2 class="card-title">Quantum Supremacy Achieved by IBM</h2>
-        <p class="card-text">IBM’s 127‑qubit processor solves a complex problem 50 × faster than the world’s largest supercomputer.</p>
+      <header class="card-header">Phi‑4 Multimodal & Phi‑4 Mini</header>
+      <div class="card-content">
+        <p>Latest releases in the Phi family of large language models (LLMs) bring multimodal capabilities and reduced parameter sizes. Phi‑4 can process text, images, and audio, while Phi‑4 Mini offers comparable performance with a 4‑times smaller footprint – ideal for edge devices.</p>
       </div>
-      <div class="card-footer">
-        <a href="https://www.apnews.com" target="_blank">Read More</a>
-      </div>
+      <footer class="card-footer">
+        <a href="https://news.microsoft.com/category/recent-news/?msockid=0ad9886f2b0f68ee16b290552af569d1" target="_blank">Read more →</a>
+      </footer>
     </article>
 
     <!-- Card 3 -->
     <article class="card">
-      <img src="https://source.unsplash.com/random/400x300?biotech" alt="Biotech">
-      <div class="card-body">
-        <h2 class="card-title">CRISPR‑Cure: Gene Therapy for Huntington's</h2>
-        <p class="card-text">A novel CRISPR system shows promise in animal models, potentially halting disease progression.</p>
+      <header class="card-header">Microsoft Ignite 2026 – Threat Intelligence Updates</header>
+      <div class="card-content">
+        <p>During Ignite 2026, Microsoft unveiled a new zero‑day widget and a real‑time latest‑threats view, enhancing security analytics. The updates help organisations detect and respond to evolving cyber threats faster than ever.</p>
       </div>
-      <div class="card-footer">
-        <a href="https://www.foxnews.com" target="_blank">Read More</a>
-      </div>
+      <footer class="card-footer">
+        <a href="https://news.microsoft.com/events/ignite/2026/book-of-news/?msockid=0ad9886f2b0f68ee16b290552af569d1" target="_blank">Read more →</a>
+      </footer>
     </article>
 
     <!-- Card 4 -->
     <article class="card">
-      <img src="https://source.unsplash.com/random/400x300?robotics" alt="Robotics">
-      <div class="card-body">
-        <h2 class="card-title">Boston Dynamics unveils the new Spot 2.0</h2>
-        <p class="card-text">Enhanced AI and battery life allow Spot 2.0 to navigate complex terrains autonomously for extended periods.</p>
+      <header class="card-header">Family‑Friendly Tech – Setting Up Xbox for Kids</header>
+      <div class="card-content">
+        <p>Dec 18 2014 – A practical guide for parents on configuring Xbox for safer gaming experiences. The article details parental controls, time limits, and privacy settings that empower families to manage digital play.</p>
       </div>
-      <div class="card-footer">
-        <a href="https://news.google.com" target="_blank">Read More</a>
-      </div>
-    </article>
-
-    <!-- Card 5 -->
-    <article class="card">
-      <img src="https://source.unsplash.com/random/400x300?renewable" alt="Renewable">
-      <div class="card-body">
-        <h2 class="card-title">Perovskite Solar Cells Reach 25% Efficiency</h2>
-        <p class="card-text">Researchers achieve a new record for perovskite panels, promising cheaper, higher‑yield solar solutions.</p>
-      </div>
-      <div class="card-footer">
-        <a href="https://www.cnn.com" target="_blank">Read More</a>
-      </div>
+      <footer class="card-footer">
+        <a href="https://news.microsoft.com/source/view-all/?msockid=0ad9886f2b0f68ee16b290552af569d1" target="_blank">Read more →</a>
+      </footer>
     </article>
   </section>
-</main>
+</div>
 
 <footer>
-  <p>Sources: <a href="https://www.cnn.com">CNN</a>, <a href="https://www.foxnews.com">Fox News</a>, <a href="https://apnews.com">AP News</a>, <a href="https://news.google.com">Google News</a></p>
-  <p>© 2026 Tech Breakthroughs Inc.</p>
+  <p>© 2026 Tech Insight. All rights reserved. | <a href="#">Privacy Policy</a></p>
 </footer>
-
 </body>
 </html>
