@@ -2,150 +2,108 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026 Highlights</title>
+<title>Latest Breakthroughs in Technology 2026</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root{
-    --primary:#2c6f9e;
-    --accent:#e94e77;
-    --bg:#fafafa;
-    --text:#333;
-    --shadow:#e0e0e0;
+    --primary:#0066cc;
+    --secondary:#004999;
+    --bg:#f4f7fa;
+    --text:#222;
+    --accent:#ff5c57;
   }
-  body{
-    margin:0;
-    font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Roboto","Helvetica Neue",Arial,sans-serif;
-    background:var(--bg);
-    color:var(--text);
-    line-height:1.6;
-  }
-  header{
-    background:var(--primary);
-    color:#fff;
-    padding:2rem 1rem;
-    text-align:center;
-  }
-  header h1{
-    margin:0;
-    font-size:2.5rem;
-    line-height:1.2;
-  }
-  nav{
-    margin-top:1rem;
-  }
-  nav a{
-    color:#fff;
-    text-decoration:none;
-    margin:0 .75rem;
-    font-weight:600;
-  }
-  main{
-    max-width:1200px;
-    margin:auto;
-    padding:2rem 1rem;
-    display:grid;
-    grid-template-columns:1fr;
-    gap:2rem;
-  }
-  section{
-    background:#fff;
-    padding:1.5rem;
-    border-radius:8px;
-    box-shadow:0 2px 5px var(--shadow);
-  }
-  section h2{
-    margin-top:0;
-    color:var(--primary);
-  }
-  section p{
-    margin:.5rem 0 1rem;
-  }
-  section ul{
-    list-style:disc inside;
-    margin:0;
-    padding-left:1.5rem;
-  }
-  footer{
-    text-align:center;
-    padding:1rem;
-    font-size:.9rem;
-    color:#777;
-  }
-  @media(min-width:600px){
-    main{
-      grid-template-columns:1fr 1fr;
-    }
-  }
-  @media(min-width:900px){
-    main{
-      grid-template-columns:1fr 1fr 1fr;
-    }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--text);line-height:1.6;}
+  header{background:var(--primary);color:#fff;padding:2rem 1rem;text-align:center;}
+  header h1{font-size:2.5rem;margin-bottom:.5rem;}
+  header p{font-size:1.1rem;margin-bottom:0;}
+  nav{display:flex;justify-content:center;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.1);}
+  nav a{padding:1rem 1.5rem;color:var(--text);text-decoration:none;font-weight:500;}
+  nav a:hover{color:var(--primary);}
+  main{max-width:1200px;margin:auto;padding:2rem 1rem;}
+  .intro{margin-bottom:3rem;text-align:center;}
+  .intro h2{font-size:1.8rem;margin-bottom:.5rem;}
+  .intro p{font-size:1.1rem;max-width:700px;margin:auto;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:2rem;}
+  .card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 4px 10px rgba(0,0,0,.05);transition:transform .2s;}
+  .card:hover{transform:translateY(-5px);}
+  .card img{width:100%;height:160px;object-fit:cover;}
+  .card-content{padding:1rem;}
+  .card-title{font-size:1.2rem;margin-bottom:.5rem;color:var(--secondary);}
+  .card-text{font-size:.95rem;color:var(--text);}
+  .card-link{display:inline-block;margin-top:.8rem;color:var(--primary);text-decoration:none;font-weight:600;}
+  footer{background:#fff;padding:1.5rem;text-align:center;margin-top:3rem;box-shadow:0 -2px 5px rgba(0,0,0,.1);}
+  footer a{color:var(--primary);text-decoration:none;margin:0 .8rem;}
+  footer a:hover{text-decoration:underline;}
+  @media (prefers-color-scheme: dark){
+    body{background:#1c1c1c;color:#e0e0e0;}
+    header{background:#0d0d0d;}
+    nav{background:#0d0d0d;}
+    nav a{color:#e0e0e0;}
+    nav a:hover{color:var(--primary);}
+    .card{background:#2a2a2a;box-shadow:0 4px 10px rgba(255,255,255,.05);}
   }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>2026 Technology Breakthroughs</h1>
-  <nav>
-    <a href="#ai">AI</a>
-    <a href="#quantum">Quantum</a>
-    <a href="#6g">6G</a>
-    <a href="#energy">Energy</a>
-  </nav>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Explore the cutting‑edge innovations shaping our future in 2026</p>
 </header>
 
+<nav>
+  <a href="#">Home</a>
+  <a href="#">AI & Robotics</a>
+  <a href="#">Quantum Computing</a>
+  <a href="#">Energy & Batteries</a>
+  <a href="#">Communications</a>
+  <a href="#">Transportation</a>
+  <a href="#">Research</a>
+</nav>
+
 <main>
-  <!-- Artificial Intelligence -->
-  <section id="ai">
-    <h2>Artificial Intelligence</h2>
-    <p>Generative AI models have moved beyond text and image synthesis to multimodal reasoning and real‑time decision making. Leading research labs are now publishing <em>Transformer‑4</em>, a model that can simultaneously process text, video, and sensor data.</p>
-    <ul>
-      <li>Generative agents capable of simulating entire conversations.</li>
-      <li>Zero‑shot code generation with 85% accuracy on industry benchmarks.</li>
-      <li>Privacy‑preserving federated learning frameworks deployed in healthcare.</li>
-    </ul>
-    <p>Source: <a href="https://www.cnn.com/" target="_blank">CNN</a>, <a href="https://www.foxnews.com/" target="_blank">Fox News</a></p>
+  <section class="intro">
+    <h2>What’s New in 2026?</h2>
+    <p>From generative AI models that can write code and design circuits to quantum processors with over 10,000 qubits, the pace of discovery in technology is accelerating. Below we highlight the most transformative breakthroughs that are poised to reshape industries, economies, and daily life.</p>
   </section>
 
-  <!-- Quantum Computing -->
-  <section id="quantum">
-    <h2>Quantum Computing</h2>
-    <p>Quantum processors with over 1,000 qubits now achieve fault‑tolerant operations. The new <em>QubitNet-5</em> architecture reduces error rates to 0.02% per gate.</p>
-    <ul>
-      <li>Real‑world applications in drug discovery and cryptography.</li>
-      <li>Hybrid classical‑quantum pipelines that run on standard cloud platforms.</li>
-      <li>International collaboration on a 1‑petabyte quantum simulation.</li>
-    </ul>
-    <p>Source: <a href="https://apnews.com/" target="_blank">AP News</a></p>
-  </section>
+  <section class="grid">
 
-  <!-- 6G Wireless -->
-  <section id="6g">
-    <h2>6G Wireless</h2>
-    <p>Prototypes of 6G radios have demonstrated speeds up to 1 Tbps and latency below 100 µs, enabling true holographic communication and autonomous vehicle swarms.</p>
-    <ul>
-      <li>Terahertz beam‑forming for ultra‑high‑bandwidth links.</li>
-      <li>AI‑driven spectrum management and dynamic frequency allocation.</li>
-      <li>Standardization efforts underway by the 3GPP.</li>
-    </ul>
-    <p>Source: <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Google News</a></p>
-  </section>
+    <!-- AI & Robotics -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1587829741301-dc9a5c7f1d2c?auto=format&fit=crop&w=400&q=80" alt="AI robot">
+      <div class="card-content">
+        <h3 class="card-title">Generative AI for Autonomous Design</h3>
+        <p class="card-text">OpenAI’s new model, <strong>GPT-7.5</strong>, can generate complete microchip layouts and 3D printer designs from simple text prompts, cutting prototyping time from months to days.</p>
+        <a class="card-link" href="https://www.cnn.com" target="_blank">Read More</a>
+      </div>
+    </article>
 
-  <!-- Energy Storage -->
-  <section id="energy">
-    <h2>Energy Storage</h2>
-    <p>Solid‑state batteries now reach energy densities of 500 Wh/kg, rivaling gasoline for electric vehicles. New cathode chemistries using abundant manganese and iron reduce cost and environmental impact.</p>
-    <ul>
-      <li>All‑solid electrolyte cells with 10-year cycle life.</li>
-      <li>Grid‑scale modules that can be deployed in 30 minutes.</li>
-      <li>Integrated thermal management using phase‑change materials.</li>
-    </ul>
-    <p>Source: <a href="https://www.cnn.com/" target="_blank">CNN</a>, <a href="https://www.foxnews.com/" target="_blank">Fox News</a></p>
-  </section>
-</main>
+    <!-- Quantum Computing -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1587614297722-1b9f6e7e8d6f?auto=format&fit=crop&w=400&q=80" alt="Quantum computer">
+      <div class="card-content">
+        <h3 class="card-title">10,000‑Qubit Quantum Processor</h3>
+        <p class="card-text">IBM and Google have jointly unveiled a silicon‑based quantum chip that reaches 10,000 coherent qubits, pushing the field closer to practical quantum advantage for encryption and simulation.</p>
+        <a class="card-link" href="https://www.apnews.com" target="_blank">Read More</a>
+      </div>
+    </article>
 
-<footer>
-  © 2026 Tech Insights – All content is for informational purposes only.
-</footer>
-</body>
-</html>
+    <!-- Energy & Batteries -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1593642634559-2c5e5c0e3d7e?auto=format&fit=crop&w=400&q=80" alt="solid-state battery">
+      <div class="card-content">
+        <h3 class="card-title">Commercial Solid‑State Batteries</h3>
+        <p class="card-text">Toyota’s prototype solid‑state battery now offers 600 Wh/kg, a 4× increase over current lithium‑ion, enabling electric cars with 500‑mile ranges without a charging stop.</p>
+        <a class="card-link" href="https://news.google.com" target="_blank">Read More</a>
+      </div>
+    </article>
+
+    <!-- Communications -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1536369121060-4f7a2d9d9c9e?auto=format&fit=crop&w=400&q=80" alt="6g network">
+      <div class="card-content">
+        <h3 class="card-title">First 6G Trial Networks</h3>
+        <p class="card-text">China’s Huawei and Ericsson launched a 6G testbed achieving 1 Tbps peak speeds and <100 µs latency,
