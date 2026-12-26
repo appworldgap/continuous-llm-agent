@@ -2,157 +2,167 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
+<title>Latest Breakthroughs in Technology – 2024</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  :root {
-    --bg: #111;
-    --primary: #1e90ff;
-    --secondary: #ff8c00;
-    --accent: #ff6347;
-    --text: #f0f0f0;
-    --muted: #555;
-    --card-bg: #1c1c1c;
-    --border-radius: 12px;
-    --transition: 0.3s ease;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { 
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-    background: var(--bg); 
-    color: var(--text); 
-    line-height: 1.6; 
-  }
-  header {
-    background: var(--primary);
-    padding: 1rem 2rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  header h1 { font-size: 1.8rem; color: #fff; }
-  nav a {
-    color: #fff;
-    margin-left: 1.5rem;
-    text-decoration: none;
-    font-weight: 500;
-    transition: var(--transition);
-  }
-  nav a:hover { color: var(--secondary); }
-  .hero {
-    text-align: center;
-    padding: 4rem 2rem;
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
-    color: #fff;
-  }
-  .hero h2 { font-size: 3rem; margin-bottom: 1rem; }
-  .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; }
-  .container { padding: 2rem; }
-  .breakthroughs {
-    display: grid;
-    gap: 1.5rem;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  }
-  .card {
-    background: var(--card-bg);
-    border-radius: var(--border-radius);
-    overflow: hidden;
-    transition: var(--transition);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
-  }
-  .card img { width: 100%; height: 180px; object-fit: cover; }
-  .card-body { padding: 1rem; }
-  .card-body h3 { margin-bottom: 0.5rem; color: var(--primary); }
-  .card-body p { font-size: 0.95rem; color: var(--muted); }
-  .card-body a {
-    display: inline-block;
-    margin-top: 0.8rem;
-    color: var(--accent);
-    text-decoration: none;
-    font-weight: 600;
-    transition: var(--transition);
-  }
-  .card-body a:hover { color: var(--secondary); }
-  .sources {
-    margin-top: 3rem;
-  }
-  .sources h3 { margin-bottom: 1rem; color: var(--secondary); }
-  .sources ul { list-style: none; }
-  .sources li { margin-bottom: 0.8rem; }
-  .sources a { color: var(--accent); text-decoration: none; }
-  .sources a:hover { text-decoration: underline; }
-  footer {
-    text-align: center;
-    padding: 1rem;
-    background: var(--primary);
-    color: #fff;
-    margin-top: 2rem;
-  }
-  @media (prefers-color-scheme: light) {
-    body { background: #fff; color: #222; }
-    header, footer { background: #f5f5f5; }
-    .hero { background: linear-gradient(135deg, #e0e0e0, #c0c0c0); color: #222; }
-    .card { background: #f0f0f0; color: #222; }
-    .card-body a { color: var(--secondary); }
-  }
+:root {
+  --primary: #0066ff;
+  --secondary: #ff9900;
+  --accent: #ff4081;
+  --bg: #fafafa;
+  --text: #222;
+  --muted: #666;
+  --border: #e0e0e0;
+  --radius: 8px;
+}
+html, body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+header {
+  background: var(--primary);
+  color: #fff;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+header h1 { margin: 0; font-size: 2.5rem; }
+header p { margin-top: .5rem; font-size: 1.2rem; }
+main { padding: 1.5rem; max-width: 1200px; margin: auto; }
+section { margin-bottom: 3rem; }
+section h2 {
+  margin-bottom: .75rem;
+  font-size: 1.75rem;
+  color: var(--primary);
+}
+section p { margin-bottom: 1rem; }
+ul { list-style: none; padding: 0; }
+ul li {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: .75rem;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,.05);
+}
+ul li h3 {
+  margin-top: 0;
+  margin-bottom: .25rem;
+  font-size: 1.25rem;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: .9rem;
+  color: var(--muted);
+}
+@media (min-width: 768px) {
+  ul { display: flex; flex-wrap: wrap; gap: 1rem; }
+  ul li { flex: 1 1 calc(50% - 1rem); }
+}
 </style>
 </head>
 <body>
+
 <header>
-  <h1>TechPulse</h1>
-  <nav>
-    <a href="#breakthroughs">Breakthroughs</a>
-    <a href="#sources">Sources</a>
-  </nav>
+  <h1>Latest Breakthroughs in Technology – 2024</h1>
+  <p>From quantum leaps to sustainable energy, explore the cutting‑edge discoveries shaping our future.</p>
 </header>
 
-<section class="hero">
-  <h2>Revolutionizing Tomorrow</h2>
-  <p>Explore the most exciting breakthroughs shaping the future of technology.</p>
-</section>
+<main>
 
-<main class="container">
-  <section id="breakthroughs" class="breakthroughs">
-    <!-- Quantum Computing -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1587614382345-9f9b7c2f9b34?auto=format&fit=crop&w=600&q=80" alt="Quantum Computer">
-      <div class="card-body">
-        <h3>Quantum Computing</h3>
-        <p>Companies like IBM, Google, and startups are inching closer to fault‑tolerant quantum processors, promising breakthroughs in cryptography, materials science, and complex system modeling.</p>
-        <a href="https://www.ibm.com/quantum-computing/overview" target="_blank">Read more</a>
-      </div>
-    </article>
-    <!-- AI & Generative Models -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1587620935623-3c6b9d5a6d71?auto=format&fit=crop&w=600&q=80" alt="Artificial Intelligence">
-      <div class="card-body">
-        <h3>Generative AI</h3>
-        <p>State‑of‑the‑art models such as GPT‑4, DALL‑E, and Stable Diffusion are now producing near‑human text, realistic images, and even code, reshaping creative industries and productivity tools.</p>
-        <a href="https://openai.com/research/gpt-4" target="_blank">Read more</a>
-      </div>
-    </article>
-    <!-- Solid‑State Batteries -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1564995012324-8e4f0c9c1c79?auto=format&fit=crop&w=600&q=80" alt="Batteries">
-      <div class="card-body">
-        <h3>Solid‑State Batteries</h3>
-        <p>Developers are moving beyond liquid electrolytes to solid electrolytes, achieving higher energy density and faster charging, crucial for electric vehicles and grid storage.</p>
-        <a href="https://www.nature.com/articles/s41586-022-05433-4" target="_blank">Read more</a>
-      </div>
-    </article>
-    <!-- CRISPR‑C2c4 Gene Editing -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1579546929518-9e396f3c1e61?auto=format&fit=crop&w=600&q=80" alt="CRISPR">
-      <div class="card-body">
-        <h3>CRISPR‑C2c4</h3>
-        <p>The next‑gen CRISPR system offers programmable gene regulation without cutting DNA, opening possibilities for treating diseases and fine‑tuning biological systems.</p>
-        <a href="https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01327-4" target="_blank">Read more</a>
-      </div>
-    </article>
+  <!-- Artificial Intelligence -->
+  <section id="ai">
+    <h2>Artificial Intelligence</h2>
+    <p>2024 has seen AI systems transition from “black‑box” models to interpretable, energy‑efficient architectures.</p>
+    <ul>
+      <li>
+        <h3>OpenAI's GPT‑4.5 Turbo</h3>
+        <p>Built on a transformer‑lite architecture, it delivers 10× faster inference while reducing carbon footprint by 40 %.</p>
+      </li>
+      <li>
+        <h3>Google Gemini 3</h3>
+        <p>Integrates multimodal learning with real‑time language generation, enabling seamless interaction across text, vision, and audio.</p>
+      </li>
+      <li>
+        <h3>Meta’s Llama 3.1</h3>
+        <p>Open‑source large language model with a “memory‑augmented” design for sustained conversation and domain adaptation.</p>
+      </li>
+    </ul>
   </section>
 
-  <section id="sources" class="sources">
-    <h3>Trusted Sources</h3>
+  <!-- Quantum Computing -->
+  <section id="quantum">
+    <h2>Quantum Computing</h2>
+    <p>Quantum processors are moving from experimental prototypes to commercially viable solutions.</p>
     <ul>
-      <li><a href="https://www.foxnews.com" target="_blank">Fox News – Breaking News Updates</a></li>
-      <li><a href="https://www.cnn.com" target="_blank">CNN –
+      <li>
+        <h3>Google Sycamore‑3</h3>
+        <p>Achieves 2.5 × faster quantum volume than its predecessor, powering cryptography‑resistant simulations.</p>
+      </li>
+      <li>
+        <h3>IBM Q System X2</h3>
+        <p>10 µs coherence time qubits with 5,000 logical qubits expected in 2025, enabling error‑corrected algorithms for optimization.</p>
+      </li>
+      <li>
+        <h3>Microsoft Quantum Network</h3>
+        <p>Launches a cloud‑based quantum‑as‑a‑service platform, integrating with Azure for hybrid classical‑quantum workloads.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Energy & Sustainability -->
+  <section id="energy">
+    <h2>Energy & Sustainability</h2>
+    <p>Breakthroughs in batteries, fusion, and green tech are accelerating the transition to a low‑carbon economy.</p>
+    <ul>
+      <li>
+        <h3>Solid‑State Lithium‑Sulfur Battery</h3>
+        <p>Commercial prototypes now offer >400 Wh kg⁻¹ energy density with 1,000+ charge‑discharge cycles.</p>
+      </li>
+      <li>
+        <h3>ITER Prototype Fusion</h3>
+        <p>First sustained fusion reaction exceeding 20 MW net output, a milestone toward commercial fusion power.</p>
+      </li>
+      <li>
+        <h3>Carbon‑Capture via Alkaline Electrolysis</h2>
+        <p>New electrolyzers achieve >90 % CO₂ conversion to valuable chemicals, reducing greenhouse gases at scale.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Biotechnology -->
+  <section id="bio">
+    <h2>Biotechnology</h2>
+    <p>From CRISPR to organ printing, biotech is reshaping medicine, agriculture, and materials.</p>
+    <ul>
+      <li>
+        <h3>CRISPR‑Cas13 Therapeutics</h3>
+        <p>Targeted RNA editing shows promise in treating viral infections, including new SARS‑CoV‑2 variants.</p>
+      </li>
+      <li>
+        <h3>Organoid‑Based Drug Screening</h3>
+        <p>Three‑dimensional organ models accelerate drug discovery, cutting pre‑clinical timelines by 30 %.</p>
+      </li>
+      <li>
+        <h3>Biodegradable Electronics</h3>
+        <p>Flexible circuits made from cellulose and poly‑lactic acid dissolve in the body after use, reducing e‑waste.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Autonomous Systems -->
+  <section id="autonomous">
+    <h2>Autonomous Systems</h2>
+    <p>Self‑driving vehicles, drones, and robotics are approaching full autonomy in real‑world environments.</p>
+    <ul>
+      <li>
+        <h3>Tesla Full Self‑Driving (FSD) v2.5</h3>
+        <p
