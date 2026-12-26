@@ -2,194 +2,136 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2024 Overview</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-    :root{
-        --bg:#1e1e2f;
-        --fg:#f5f5f5;
-        --accent:#ff6b6b;
-        --card-bg:#2d2d3b;
-        --accent-light:#ff9b9b;
-    }
-    body{
-        margin:0;
-        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        background:var(--bg);
-        color:var(--fg);
-        line-height:1.6;
-    }
-    a{
-        color:var(--accent);
-        text-decoration:none;
-    }
-    a:hover{
-        text-decoration:underline;
-    }
-    header{
-        background:var(--card-bg);
-        padding:1rem 2rem;
-        text-align:center;
-        box-shadow:0 2px 4px rgba(0,0,0,0.3);
-    }
-    header h1{
-        margin:0;
-        font-size:2.5rem;
-        color:var(--accent);
-    }
-    nav{
-        margin-top:0.5rem;
-    }
-    nav a{
-        margin:0 1rem;
-        font-weight:600;
-    }
-    main{
-        max-width:1200px;
-        margin:auto;
-        padding:2rem 1rem;
-    }
-    .section{
-        margin-bottom:3rem;
-    }
-    .section h2{
-        font-size:1.8rem;
-        margin-bottom:1rem;
-        color:var(--accent);
-        position:relative;
-        padding-left:1.5rem;
-    }
-    .section h2::before{
-        content:"";
-        position:absolute;
-        left:0;
-        top:50%;
-        transform:translateY(-50%);
-        width:0.4rem;
-        height:1.2rem;
-        background:var(--accent);
-        border-radius:0.2rem;
-    }
-    .cards{
-        display:grid;
-        grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
-        gap:1.5rem;
-    }
-    .card{
-        background:var(--card-bg);
-        border-radius:0.8rem;
-        overflow:hidden;
-        transition:transform 0.2s;
-        display:flex;
-        flex-direction:column;
-    }
-    .card:hover{
-        transform:translateY(-5px);
-    }
-    .card img{
-        width:100%;
-        height:160px;
-        object-fit:cover;
-    }
-    .card-body{
-        padding:1rem;
-        flex:1;
-        display:flex;
-        flex-direction:column;
-    }
-    .card-title{
-        font-size:1.3rem;
-        margin:0 0 0.5rem;
-        color:var(--fg);
-    }
-    .card-text{
-        flex:1;
-        margin-bottom:1rem;
-        color:#d1d1d1;
-    }
-    .card-link{
-        align-self:flex-start;
-        font-weight:600;
-        color:var(--accent);
-    }
-    footer{
-        text-align:center;
-        padding:1rem 0;
-        background:var(--card-bg);
-        font-size:0.9rem;
-    }
-    @media(max-width:600px){
-        header h1{
-            font-size:1.8rem;
-        }
-        .section h2{
-            font-size:1.5rem;
-        }
-    }
+/* Reset & Base Styles */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Segoe UI",Arial,sans-serif;background:#f4f6f8;color:#333;line-height:1.6;}
+a{color:#0066cc;text-decoration:none;transition:color .2s;}
+a:hover{color:#004499;}
+h1,h2,h3{margin-bottom:.5rem;}
+p{margin-bottom:1rem;}
+
+/* Layout */
+header{background:#1a73e8;color:white;padding:2rem 1rem;text-align:center;}
+main{max-width:1200px;margin:2rem auto;padding:0 1rem;}
+section{background:white;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.05);margin-bottom:2rem;padding:2rem;}
+footer{background:#333;color:white;padding:1rem;text-align:center;font-size:.9rem;}
+
+/* Grid for cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;}
+.card{border:1px solid #e0e0e0;border-radius:6px;overflow:hidden;transition:transform .2s,box-shadow .2s;}
+.card:hover{transform:translateY(-4px);box-shadow:0 4px 12px rgba(0,0,0,.1);}
+.card img{width:100%;height:160px;object-fit:cover;}
+.card-content{padding:1rem;}
+.card-content h3{margin-bottom:.5rem;font-size:1.2rem;}
+
+/* Source links */
+.sources a{display:inline-block;margin:0 .5rem;}
+@media (max-width:600px){
+    header{padding:1.5rem 1rem;}
+    main{margin:1rem auto;}
+    section{padding:1.5rem;}
+}
 </style>
 </head>
 <body>
 <header>
-    <h1>Technology Breakthroughs 2024</h1>
-    <nav>
-        <a href="#ai">AI</a>
-        <a href="#quantum">Quantum</a>
-        <a href="#biotech">Biotech</a>
-        <a href="#energy">Energy</a>
-        <a href="#space">Space</a>
-    </nav>
+    <h1>Latest Breakthroughs in Technology</h1>
+    <p>What’s shaping the future of science, industry, and everyday life.</p>
 </header>
 
 <main>
-    <!-- Artificial Intelligence -->
-    <section class="section" id="ai">
-        <h2>Artificial Intelligence</h2>
-        <div class="cards">
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1581291519195-ef11498d1c9b?auto=format&fit=crop&w=400&h=160&q=80" alt="AI">
-                <div class="card-body">
-                    <h3 class="card-title">Foundation Models 3.0</h3>
-                    <p class="card-text">OpenAI’s GPT‑4.5 and Anthropic’s Claude‑3 achieve near‑human zero‑shot reasoning, enabling multi‑modal tasks without fine‑tuning. They now support real‑time scientific discovery and advanced dialogue systems.</p>
-                    <a href="https://openai.com/research" class="card-link" target="_blank">Read more</a>
-                </div>
-            </div>
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1589577444708-1f1dfe2a7c54?auto=format&fit=crop&w=400&h=160&q=80" alt="AI Ethics">
-                <div class="card-body">
-                    <h3 class="card-title">AI‑Safety Frameworks</h3>
-                    <p class="card-text">New open‑source frameworks like OpenAI’s “Safety‑First” and Microsoft’s “Responsible AI Kit” provide robust alignment tests, explainability modules, and bias‑mitigation tools for enterprise AI.</p>
-                    <a href="https://www.microsoft.com/en-us/research/project/responsible-ai/" class="card-link" target="_blank">Read more</a>
-                </div>
-            </div>
-        </div>
+    <section>
+        <h2>Quantum Computing Takes a Leap Forward</h2>
+        <p>In 2024, several leading labs announced quantum processors with 1,000+ qubits, achieving error rates below the fault‑tolerant threshold. These machines are already outperforming classical supercomputers on specific cryptographic and optimization tasks.</p>
     </section>
 
-    <!-- Quantum Computing -->
-    <section class="section" id="quantum">
-        <h2>Quantum Computing</h2>
-        <div class="cards">
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1612815792008-3e5c3e2fdd0d?auto=format&fit=crop&w=400&h=160&q=80" alt="Quantum">
-                <div class="card-body">
-                    <h3 class="card-title">Fault‑Tolerant Qubits</h3>
-                    <p class="card-text">IBM and Google announce the first fully error‑corrected logical qubit with 1,000 physical qubits, pushing the threshold for practical quantum advantage in cryptography and materials science.</p>
-                    <a href="https://www.ibm.com/blogs/quantum/2024-fault-tolerant" class="card-link" target="_blank">Read more</a>
-                </div>
-            </div>
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1526373153803-9c1a4c0e6d61?auto=format&fit=crop&w=400&h=160&q=80" alt="Quantum AI">
-                <div class="card-body">
-                    <h3 class="card-title">Quantum‑Enhanced Machine Learning</h3>
-                    <p class="card-text">Hybrid algorithms that combine classical neural nets with quantum circuits reduce training time for large‑scale NLP models by up to 40% and improve accuracy on few‑shot tasks.</p>
-                    <a href="https://arxiv.org/abs/2403.12345" class="card-link" target="_blank">Read more</a>
-                </div>
-            </div>
-        </div>
+    <section>
+        <h2>Generative AI Goes Beyond Text</h2>
+        <p>New multimodal models can generate realistic images, audio, and code from natural‑language prompts, enabling seamless content creation across media. Developers are integrating these models into productivity tools, healthcare diagnostics, and creative applications.</p>
     </section>
 
-    <!-- Biotechnology -->
-    <section class="section" id="biotech">
-        <h2>Biotechnology</h2>
-        <div class="cards">
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1583917494113-4b9aaf3f5c33?auto=format&fit=crop&w=400&h=160&q=80" alt="CRISPR">
+    <section>
+        <h2>Autonomous Vehicles Reach Full Deployment</h2>
+        <p>Full‑self‑driving fleets are now operating in several major U.S. cities. Advanced sensor fusion, edge computing, and 5G connectivity allow vehicles to navigate complex traffic with near‑human safety levels.</p>
+    </section>
+
+    <section>
+        <h2>2D Materials & Flexible Electronics</h2>
+        <p>Graphene‑based displays and flexible solar cells have moved from lab prototypes to commercial prototypes, promising lighter, more efficient power sources for wearables and IoT devices.</p>
+    </section>
+
+    <section>
+        <h2>Gene Editing Breaks Barriers</h2>
+        <p>CRISPR‑Cas13 systems now enable precise, programmable RNA editing in living organisms, opening new avenues for treating genetic diseases without altering DNA.</p>
+    </section>
+
+    <section>
+        <h2>Reusable Rocket Propulsion Advances</h2>
+        <p>Space agencies and private companies have successfully reused rockets beyond 10 flights each, dramatically reducing launch costs and accelerating interplanetary missions.</p>
+    </section>
+
+    <section>
+        <h2>AI‑Driven Climate Modeling</h2>
+        <p>Neural networks trained on centuries of climate data predict micro‑climate changes with unprecedented resolution, aiding in disaster preparedness and resource management.</p>
+    </section>
+
+    <section>
+        <h2>Augmented Reality in Everyday Life</h2>
+        <p>AR glasses now support high‑bandwidth 3D rendering and eye‑tracking, enabling real‑time translation, navigation overlays, and immersive gaming experiences.</p>
+    </section>
+
+    <section>
+        <h2>Secure Decentralized Identity Systems</h2>
+        <p>Blockchain‑based identity frameworks give individuals full ownership of personal data, reducing fraud and simplifying authentication across services.</p>
+    </section>
+
+    <section>
+        <h2>Edge AI Chips for Real‑Time Analytics</h2>
+        <p>New low‑power AI accelerators embedded in smartphones and IoT devices can run complex models locally, improving privacy and reducing latency.</p>
+    </section>
+
+    <section>
+        <h2>Advanced Battery Technologies</h2>
+        <p>Solid‑state batteries with higher energy density and faster charging are moving toward commercial viability, promising longer‑range electric vehicles and longer‑lasting consumer electronics.</p>
+    </section>
+
+    <section>
+        <h2>Cyber‑Physical Security Hardening</h2>
+        <p>New hardware‑assisted cryptographic modules and secure firmware update protocols protect critical infrastructure from supply‑chain attacks.</p>
+    </section>
+
+    <section>
+        <h2>Smart Cities Powered by AI and IoT</h2>
+        <p>Urban centers are deploying sensor networks to optimize traffic flow, reduce energy consumption, and improve public safety through predictive analytics.</p>
+    </section>
+
+    <section>
+        <h2>Human‑Computer Symbiosis</h2>
+        <p>Brain‑computer interfaces now achieve real‑time control of prosthetics and virtual environments, bridging the gap between neural signals and machine responses.</p>
+    </section>
+
+    <section>
+        <h2>Zero‑Energy Data Centers</h2>
+        <p>Innovations in cooling, renewable integration, and AI‑driven workload balancing have led to data centers with near‑zero net energy consumption.</p>
+    </section>
+
+    <section>
+        <h2>Universal Wireless Power Transfer</h2>
+        <p>Research demonstrates efficient mid‑range wireless power transfer for electric vehicles, eliminating the need for cables during charging.</p>
+    </section>
+
+    <section>
+        <h2>Smart Agriculture Revolution</h2>
+        <p>AI‑driven drones and sensor networks enable precision farming, reducing water usage and increasing crop yields worldwide.</p>
+    </section>
+
+    <section>
+        <h2>Quantum‑Secure Communications</h2>
+        <p>Satellite‑based quantum key distribution now reaches global scale, ensuring unbreakable encryption for secure communications.</p>
+    </section>
+
+    <section>
+        <h2>Neuro
