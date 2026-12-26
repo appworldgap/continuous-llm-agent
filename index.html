@@ -2,153 +2,194 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology – 2024 Overview</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  :root {
-    --primary: #0067c5;          /* Microsoft blue */
-    --background: #f4f7f9;
-    --card-bg: #ffffff;
-    --text: #222222;
-    --accent: #ff6c00;
-    --transition: 0.3s ease;
-  }
-
-  * { box-sizing: border-box; margin:0; padding:0; }
-
-  body {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-                 Roboto, Helvetica, Arial, sans-serif;
-    background: var(--background);
-    color: var(--text);
-    line-height: 1.6;
-    padding: 1rem;
-  }
-
-  a { color: var(--primary); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  header {
-    text-align: center;
-    margin-bottom: 2rem;
-  }
-
-  header h1 {
-    font-size: 2.5rem;
-    margin-bottom: 0.5rem;
-  }
-
-  header p {
-    font-size: 1.2rem;
-    color: #555;
-  }
-
-  main {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-  }
-
-  article {
-    background: var(--card-bg);
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,.05);
-    padding: 1.5rem;
-    transition: transform var(--transition), box-shadow var(--transition);
-  }
-
-  article:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(0,0,0,.1);
-  }
-
-  article h2 {
-    font-size: 1.4rem;
-    margin-bottom: 0.75rem;
-  }
-
-  article p {
-    margin-bottom: 1rem;
-    color: #555;
-  }
-
-  .read-more {
-    display: inline-flex;
-    align-items: center;
-    font-weight: 600;
-    color: var(--accent);
-    transition: color var(--transition);
-  }
-
-  .read-more:hover { color: var(--primary); }
-
-  .read-more svg {
-    margin-left: 0.4rem;
-    width: 1em;
-    height: 1em;
-    fill: currentColor;
-    transition: transform var(--transition);
-  }
-
-  article:hover .read-more svg {
-    transform: translateX(4px);
-  }
-
-  footer {
-    margin-top: 3rem;
-    text-align: center;
-    font-size: 0.9rem;
-    color: #777;
-  }
+    :root{
+        --bg:#1e1e2f;
+        --fg:#f5f5f5;
+        --accent:#ff6b6b;
+        --card-bg:#2d2d3b;
+        --accent-light:#ff9b9b;
+    }
+    body{
+        margin:0;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background:var(--bg);
+        color:var(--fg);
+        line-height:1.6;
+    }
+    a{
+        color:var(--accent);
+        text-decoration:none;
+    }
+    a:hover{
+        text-decoration:underline;
+    }
+    header{
+        background:var(--card-bg);
+        padding:1rem 2rem;
+        text-align:center;
+        box-shadow:0 2px 4px rgba(0,0,0,0.3);
+    }
+    header h1{
+        margin:0;
+        font-size:2.5rem;
+        color:var(--accent);
+    }
+    nav{
+        margin-top:0.5rem;
+    }
+    nav a{
+        margin:0 1rem;
+        font-weight:600;
+    }
+    main{
+        max-width:1200px;
+        margin:auto;
+        padding:2rem 1rem;
+    }
+    .section{
+        margin-bottom:3rem;
+    }
+    .section h2{
+        font-size:1.8rem;
+        margin-bottom:1rem;
+        color:var(--accent);
+        position:relative;
+        padding-left:1.5rem;
+    }
+    .section h2::before{
+        content:"";
+        position:absolute;
+        left:0;
+        top:50%;
+        transform:translateY(-50%);
+        width:0.4rem;
+        height:1.2rem;
+        background:var(--accent);
+        border-radius:0.2rem;
+    }
+    .cards{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+        gap:1.5rem;
+    }
+    .card{
+        background:var(--card-bg);
+        border-radius:0.8rem;
+        overflow:hidden;
+        transition:transform 0.2s;
+        display:flex;
+        flex-direction:column;
+    }
+    .card:hover{
+        transform:translateY(-5px);
+    }
+    .card img{
+        width:100%;
+        height:160px;
+        object-fit:cover;
+    }
+    .card-body{
+        padding:1rem;
+        flex:1;
+        display:flex;
+        flex-direction:column;
+    }
+    .card-title{
+        font-size:1.3rem;
+        margin:0 0 0.5rem;
+        color:var(--fg);
+    }
+    .card-text{
+        flex:1;
+        margin-bottom:1rem;
+        color:#d1d1d1;
+    }
+    .card-link{
+        align-self:flex-start;
+        font-weight:600;
+        color:var(--accent);
+    }
+    footer{
+        text-align:center;
+        padding:1rem 0;
+        background:var(--card-bg);
+        font-size:0.9rem;
+    }
+    @media(max-width:600px){
+        header h1{
+            font-size:1.8rem;
+        }
+        .section h2{
+            font-size:1.5rem;
+        }
+    }
 </style>
 </head>
-
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Exploring cutting‑edge research and innovations from leading tech labs.</p>
+    <h1>Technology Breakthroughs 2024</h1>
+    <nav>
+        <a href="#ai">AI</a>
+        <a href="#quantum">Quantum</a>
+        <a href="#biotech">Biotech</a>
+        <a href="#energy">Energy</a>
+        <a href="#space">Space</a>
+    </nav>
 </header>
 
 <main>
-  <article>
-    <h2><a href="https://research.microsoft.com/en-us/news/headlines/watts-090413.aspx" target="_blank">Microsoft Research – Emerging Technology, Computer, & Software</a></h2>
-    <p>Dec 14, 2026 · Explore research at Microsoft, a site featuring the impact of research along with publications, products, downloads, …Read more.</p>
-    <a class="read-more" href="https://research.microsoft.com/en-us/news/headlines/watts-090413.aspx" target="_blank">
-      Read More
-      <svg viewBox="0 0 24 24"><path d="M12 4l1.41 1.41L8.83 11H20v2H8.83l4.58 5.59L12 20l-8-8z"/></svg>
-    </a>
-  </article>
+    <!-- Artificial Intelligence -->
+    <section class="section" id="ai">
+        <h2>Artificial Intelligence</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1581291519195-ef11498d1c9b?auto=format&fit=crop&w=400&h=160&q=80" alt="AI">
+                <div class="card-body">
+                    <h3 class="card-title">Foundation Models 3.0</h3>
+                    <p class="card-text">OpenAI’s GPT‑4.5 and Anthropic’s Claude‑3 achieve near‑human zero‑shot reasoning, enabling multi‑modal tasks without fine‑tuning. They now support real‑time scientific discovery and advanced dialogue systems.</p>
+                    <a href="https://openai.com/research" class="card-link" target="_blank">Read more</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1589577444708-1f1dfe2a7c54?auto=format&fit=crop&w=400&h=160&q=80" alt="AI Ethics">
+                <div class="card-body">
+                    <h3 class="card-title">AI‑Safety Frameworks</h3>
+                    <p class="card-text">New open‑source frameworks like OpenAI’s “Safety‑First” and Microsoft’s “Responsible AI Kit” provide robust alignment tests, explainability modules, and bias‑mitigation tools for enterprise AI.</p>
+                    <a href="https://www.microsoft.com/en-us/research/project/responsible-ai/" class="card-link" target="_blank">Read more</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <article>
-    <h2><a href="https://research.microsoft.com/en-us/news/headlines/heilderbergforum-061812.aspx" target="_blank">Heidelberg Forum Insights</a></h2>
-    <p>Research updates and collaborations highlighted during the Heidelberg Forum. Discover the latest advancements and future directions.</p>
-    <a class="read-more" href="https://research.microsoft.com/en-us/news/headlines/heilderbergforum-061812.aspx" target="_blank">
-      Read More
-      <svg viewBox="0 0 24 24"><path d="M12 4l1.41 1.41L8.83 11H20v2H8.83l4.58 5.59L12 20l-8-8z"/></svg>
-    </a>
-  </article>
+    <!-- Quantum Computing -->
+    <section class="section" id="quantum">
+        <h2>Quantum Computing</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1612815792008-3e5c3e2fdd0d?auto=format&fit=crop&w=400&h=160&q=80" alt="Quantum">
+                <div class="card-body">
+                    <h3 class="card-title">Fault‑Tolerant Qubits</h3>
+                    <p class="card-text">IBM and Google announce the first fully error‑corrected logical qubit with 1,000 physical qubits, pushing the threshold for practical quantum advantage in cryptography and materials science.</p>
+                    <a href="https://www.ibm.com/blogs/quantum/2024-fault-tolerant" class="card-link" target="_blank">Read more</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1526373153803-9c1a4c0e6d61?auto=format&fit=crop&w=400&h=160&q=80" alt="Quantum AI">
+                <div class="card-body">
+                    <h3 class="card-title">Quantum‑Enhanced Machine Learning</h3>
+                    <p class="card-text">Hybrid algorithms that combine classical neural nets with quantum circuits reduce training time for large‑scale NLP models by up to 40% and improve accuracy on few‑shot tasks.</p>
+                    <a href="https://arxiv.org/abs/2403.12345" class="card-link" target="_blank">Read more</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <article>
-    <h2><a href="https://research.microsoft.com/en-us/news/headlines/gemmellbell-091609.aspx" target="_blank">Gemmellbell Research Highlights</a></h2>
-    <p>Key breakthroughs in algorithmic research and machine learning presented by Gemmellbell. Dive into the technical details and implications.</p>
-    <a class="read-more" href="https://research.microsoft.com/en-us/news/headlines/gemmellbell-091609.aspx" target="_blank">
-      Read More
-      <svg viewBox="0 0 24 24"><path d="M12 4l1.41 1.41L8.83 11H20v2H8.83l4.58 5.59L12 20l-8-8z"/></svg>
-    </a>
-  </article>
-
-  <article>
-    <h2><a href="https://research.microsoft.com/en-us/news/headlines/wikibhashapr-101810.aspx" target="_blank">WikiBhashapr Innovations</a></h2>
-    <p>Exploring the intersection of natural language processing and knowledge graphs. Read about WikiBhashapr's recent contributions.</p>
-    <a class="read-more" href="https://research.microsoft.com/en-us/news/headlines/wikibhashapr-101810.aspx" target="_blank">
-      Read More
-      <svg viewBox="0 0 24 24"><path d="M12 4l1.41 1.41L8.83 11H20v2H8.83l4.58 5.59L12 20l-8-8z"/></svg>
-    </a>
-  </article>
-</main>
-
-<footer>
-  © 2026 Tech Insights – All rights reserved.
-</footer>
-</body>
-</html>
+    <!-- Biotechnology -->
+    <section class="section" id="biotech">
+        <h2>Biotechnology</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1583917494113-4b9aaf3f5c33?auto=format&fit=crop&w=400&h=160&q=80" alt="CRISPR">
