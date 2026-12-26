@@ -2,114 +2,153 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Technology Breakthroughs – 2025‑2026</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* Basic reset & typography */
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { font-size: 16px; }
-  body {
-    font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","Roboto","Helvetica Neue",Arial,sans-serif;
-    line-height: 1.6;
-    background: #f4f6f9;
-    color: #222;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+  :root {
+    --primary: #0067c5;          /* Microsoft blue */
+    --background: #f4f7f9;
+    --card-bg: #ffffff;
+    --text: #222222;
+    --accent: #ff6c00;
+    --transition: 0.3s ease;
   }
-  a { color: #0069d9; text-decoration: none; }
+
+  * { box-sizing: border-box; margin:0; padding:0; }
+
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Roboto, Helvetica, Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 1rem;
+  }
+
+  a { color: var(--primary); text-decoration: none; }
   a:hover { text-decoration: underline; }
 
-  /* Layout */
-  .container { max-width: 960px; margin: auto; padding: 2rem 1rem; flex: 1; }
-  header { text-align: center; margin-bottom: 2rem; }
-  header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
-  header p { color: #555; }
-
-  /* Grid of cards */
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-  .card {
-    background: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  header {
+    text-align: center;
+    margin-bottom: 2rem;
   }
-  .card:hover { transform: translateY(-4px); box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
-  .card-header { background: #0069d9; color: #fff; padding: 1rem; font-size: 1.1rem; }
-  .card-content { flex: 1; padding: 1rem; font-size: 0.95rem; color: #444; }
-  .card-footer { padding: 0.75rem 1rem; background: #f1f3f5; text-align: right; }
-  .card-footer a { color: #0069d9; font-weight: 500; }
 
-  /* Footer */
-  footer { text-align: center; padding: 1rem; background: #222; color: #ddd; font-size: 0.9rem; }
-  footer a { color: #4da6ff; }
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
 
-  /* Responsive tweak for very small screens */
-  @media (max-width: 480px) {
-    header h1 { font-size: 2rem; }
-    .card-header { font-size: 1rem; }
+  header p {
+    font-size: 1.2rem;
+    color: #555;
+  }
+
+  main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  article {
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+    padding: 1.5rem;
+    transition: transform var(--transition), box-shadow var(--transition);
+  }
+
+  article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.1);
+  }
+
+  article h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+  }
+
+  article p {
+    margin-bottom: 1rem;
+    color: #555;
+  }
+
+  .read-more {
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    color: var(--accent);
+    transition: color var(--transition);
+  }
+
+  .read-more:hover { color: var(--primary); }
+
+  .read-more svg {
+    margin-left: 0.4rem;
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    transition: transform var(--transition);
+  }
+
+  article:hover .read-more svg {
+    transform: translateX(4px);
+  }
+
+  footer {
+    margin-top: 3rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
   }
 </style>
 </head>
+
 <body>
-<div class="container">
-  <header>
-    <h1>Latest Technology Breakthroughs</h1>
-    <p>Cutting‑edge AI, cloud, and security innovations shaping 2025‑2026</p>
-  </header>
+<header>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Exploring cutting‑edge research and innovations from leading tech labs.</p>
+</header>
 
-  <section class="grid">
-    <!-- Card 1 -->
-    <article class="card">
-      <header class="card-header">Microsoft Azure AI – New Open‑Source Tooling</header>
-      <div class="card-content">
-        <p>March 17 2025 – Microsoft released a suite of open‑source AI tools that democratise the latest research breakthroughs. The update enables developers worldwide to deploy advanced models on Azure with minimal friction, accelerating innovation across industries.</p>
-      </div>
-      <footer class="card-footer">
-        <a href="https://news.microsoft.com/recent-news/?msockid=0ad9886f2b0f68ee16b290552af569d1" target="_blank">Read more →</a>
-      </footer>
-    </article>
+<main>
+  <article>
+    <h2><a href="https://research.microsoft.com/en-us/news/headlines/watts-090413.aspx" target="_blank">Microsoft Research – Emerging Technology, Computer, & Software</a></h2>
+    <p>Dec 14, 2026 · Explore research at Microsoft, a site featuring the impact of research along with publications, products, downloads, …Read more.</p>
+    <a class="read-more" href="https://research.microsoft.com/en-us/news/headlines/watts-090413.aspx" target="_blank">
+      Read More
+      <svg viewBox="0 0 24 24"><path d="M12 4l1.41 1.41L8.83 11H20v2H8.83l4.58 5.59L12 20l-8-8z"/></svg>
+    </a>
+  </article>
 
-    <!-- Card 2 -->
-    <article class="card">
-      <header class="card-header">Phi‑4 Multimodal & Phi‑4 Mini</header>
-      <div class="card-content">
-        <p>Latest releases in the Phi family of large language models (LLMs) bring multimodal capabilities and reduced parameter sizes. Phi‑4 can process text, images, and audio, while Phi‑4 Mini offers comparable performance with a 4‑times smaller footprint – ideal for edge devices.</p>
-      </div>
-      <footer class="card-footer">
-        <a href="https://news.microsoft.com/category/recent-news/?msockid=0ad9886f2b0f68ee16b290552af569d1" target="_blank">Read more →</a>
-      </footer>
-    </article>
+  <article>
+    <h2><a href="https://research.microsoft.com/en-us/news/headlines/heilderbergforum-061812.aspx" target="_blank">Heidelberg Forum Insights</a></h2>
+    <p>Research updates and collaborations highlighted during the Heidelberg Forum. Discover the latest advancements and future directions.</p>
+    <a class="read-more" href="https://research.microsoft.com/en-us/news/headlines/heilderbergforum-061812.aspx" target="_blank">
+      Read More
+      <svg viewBox="0 0 24 24"><path d="M12 4l1.41 1.41L8.83 11H20v2H8.83l4.58 5.59L12 20l-8-8z"/></svg>
+    </a>
+  </article>
 
-    <!-- Card 3 -->
-    <article class="card">
-      <header class="card-header">Microsoft Ignite 2026 – Threat Intelligence Updates</header>
-      <div class="card-content">
-        <p>During Ignite 2026, Microsoft unveiled a new zero‑day widget and a real‑time latest‑threats view, enhancing security analytics. The updates help organisations detect and respond to evolving cyber threats faster than ever.</p>
-      </div>
-      <footer class="card-footer">
-        <a href="https://news.microsoft.com/events/ignite/2026/book-of-news/?msockid=0ad9886f2b0f68ee16b290552af569d1" target="_blank">Read more →</a>
-      </footer>
-    </article>
+  <article>
+    <h2><a href="https://research.microsoft.com/en-us/news/headlines/gemmellbell-091609.aspx" target="_blank">Gemmellbell Research Highlights</a></h2>
+    <p>Key breakthroughs in algorithmic research and machine learning presented by Gemmellbell. Dive into the technical details and implications.</p>
+    <a class="read-more" href="https://research.microsoft.com/en-us/news/headlines/gemmellbell-091609.aspx" target="_blank">
+      Read More
+      <svg viewBox="0 0 24 24"><path d="M12 4l1.41 1.41L8.83 11H20v2H8.83l4.58 5.59L12 20l-8-8z"/></svg>
+    </a>
+  </article>
 
-    <!-- Card 4 -->
-    <article class="card">
-      <header class="card-header">Family‑Friendly Tech – Setting Up Xbox for Kids</header>
-      <div class="card-content">
-        <p>Dec 18 2014 – A practical guide for parents on configuring Xbox for safer gaming experiences. The article details parental controls, time limits, and privacy settings that empower families to manage digital play.</p>
-      </div>
-      <footer class="card-footer">
-        <a href="https://news.microsoft.com/source/view-all/?msockid=0ad9886f2b0f68ee16b290552af569d1" target="_blank">Read more →</a>
-      </footer>
-    </article>
-  </section>
-</div>
+  <article>
+    <h2><a href="https://research.microsoft.com/en-us/news/headlines/wikibhashapr-101810.aspx" target="_blank">WikiBhashapr Innovations</a></h2>
+    <p>Exploring the intersection of natural language processing and knowledge graphs. Read about WikiBhashapr's recent contributions.</p>
+    <a class="read-more" href="https://research.microsoft.com/en-us/news/headlines/wikibhashapr-101810.aspx" target="_blank">
+      Read More
+      <svg viewBox="0 0 24 24"><path d="M12 4l1.41 1.41L8.83 11H20v2H8.83l4.58 5.59L12 20l-8-8z"/></svg>
+    </a>
+  </article>
+</main>
 
 <footer>
-  <p>© 2026 Tech Insight. All rights reserved. | <a href="#">Privacy Policy</a></p>
+  © 2026 Tech Insights – All rights reserved.
 </footer>
 </body>
 </html>
