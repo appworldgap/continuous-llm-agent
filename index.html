@@ -3,190 +3,93 @@
 <head>
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-:root {
-  --primary: #4a90e2;
-  --secondary: #f5f7fa;
-  --accent: #e94e77;
-  --bg: #ffffff;
-  --text: #222222;
-  --shadow: rgba(0,0,0,0.1);
-  --radius: 8px;
-}
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  margin: 0;
-  background: var(--secondary);
-  color: var(--text);
-  line-height: 1.6;
-}
-
-header {
-  background: var(--primary);
-  color: #fff;
-  padding: 1rem 2rem;
-  text-align: center;
-}
-
-header h1 {
-  margin: 0;
-  font-size: 2.5rem;
-}
-
-main {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.5rem;
-  padding: 2rem;
-}
-
-.card {
-  background: var(--bg);
-  border-radius: var(--radius);
-  box-shadow: 0 2px 6px var(--shadow);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-}
-
-.card img {
-  width: 100%;
-  height: 140px;
-  object-fit: cover;
-}
-
-.card-content {
-  padding: 1rem;
-  flex-grow: 1;
-}
-
-.card-title {
-  margin: 0 0 .5rem 0;
-  font-size: 1.2rem;
-  color: var(--primary);
-}
-
-.card-text {
-  font-size: .95rem;
-  color: #555;
-}
-
-.card-footer {
-  padding: 0.5rem 1rem;
-  text-align: right;
-  font-size: .85rem;
-  color: #777;
-}
-
-footer {
-  text-align: center;
-  padding: 1rem 0;
-  background: var(--primary);
-  color: #fff;
-  font-size: .9rem;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1e1e1e;
-    --text: #e0e0e0;
-    --shadow: rgba(255,255,255,0.1);
-    --secondary: #121212;
-  }
-  footer {
-    background: var(--primary);
-  }
-}
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 0;
+        background:#f4f4f4;
+        color:#333;
+        line-height: 1.6;
+    }
+    header {
+        background:#222;
+        color:#fff;
+        padding: 20px;
+        text-align:center;
+    }
+    header h1 {
+        margin:0;
+        font-size:2rem;
+    }
+    main {
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        padding: 20px;
+        gap: 20px;
+    }
+    .card {
+        background:#fff;
+        border-radius:8px;
+        box-shadow:0 2px 8px rgba(0,0,0,0.1);
+        max-width:350px;
+        width:100%;
+        transition: transform .2s ease, box-shadow .2s ease;
+        display:flex;
+        flex-direction:column;
+    }
+    .card:hover {
+        transform:translateY(-5px);
+        box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+        margin:0;
+        font-size:1.3rem;
+        padding: 15px;
+        background:#f0f0f0;
+        color:#0066cc;
+    }
+    .card p {
+        margin:15px;
+        font-size:0.95rem;
+        color:#555;
+    }
+    .card a {
+        margin:15px;
+        margin-top:auto;
+        text-decoration:none;
+        color:#0066cc;
+        font-weight:bold;
+    }
+    .card a:hover {
+        text-decoration:underline;
+    }
+    @media(max-width:600px){
+        body{font-size:0.9rem;}
+    }
 </style>
 </head>
 <body>
-
-<header>
-  <h1>Latest Breakthroughs in Technology</h1>
-</header>
-
+<header><h1>Latest Breakthroughs in Technology</h1></header>
 <main>
-
-  <!-- AI & Machine Learning -->
-  <section class="card">
-    <img src="https://images.unsplash.com/photo-1581093588401-1f0e1f0a5f7a?auto=format&fit=crop&w=400&q=80" alt="AI">
-    <div class="card-content">
-      <h2 class="card-title">AI – Mistral 5 Nano & Beyond</h2>
-      <p class="card-text">
-        Open-source models like <strong>Mistral 5 Nano</strong> bring high‑performance inference to consumer GPUs. They enable on‑device LLMs for privacy‑first applications, and new tokenizers optimize mixed‑quantization for speed.
-      </p>
+    <div class="card">
+        <h3><a href="https://news.microsoft.com/source/view-all/?msockid=29b202b165726d4e1d111a8d644e6cc7">Latest news - Source</a></h3>
+        <p>Dec 18, 2014 · Giving an XBOX this holiday? Here's how to set up a safer experience for your kids.</p>
     </div>
-    <div class="card-footer">Source: <a href="https://github.com/KurrynDev13/Basalt-Ada">Basalt‑Ada Repo</a></div>
-  </section>
-
-  <!-- Quantum Computing -->
-  <section class="card">
-    <img src="https://images.unsplash.com/photo-1617222661769-5d7d6d9d0e37?auto=format&fit=crop&w=400&q=80" alt="Quantum">
-    <div class="card-content">
-      <h2 class="card-title">Quantum Supremacy Achieved in 2026</h2>
-      <p class="card-text">
-        A 70‑qubit processor solves cryptographic tasks in minutes that would take classical supercomputers centuries. New error‑correction codes reduce overhead, pushing us toward scalable quantum machines.
-      </p>
+    <div class="card">
+        <h3><a href="https://news.microsoft.com/recent-news/?msockid=29b202b165726d4e1d111a8d644e6cc7">Recent News - Stories</a></h3>
+        <p>Mar 17, 2025 · We’re taking our latest AI research breakthroughs and putting them in the hands of devs everywhere, with Azure AI …Read more</p>
     </div>
-    <div class="card-footer">Read more at <a href="#">Quantum Journal</a></div>
-  </section>
-
-  <!-- Biotechnology -->
-  <section class="card">
-    <img src="https://images.unsplash.com/photo-1581086588281-4eaf9cbd5c7d?auto=format&fit=crop&w=400&q=80" alt="Biotech">
-    <div class="card-content">
-      <h2 class="card-title">CRISPR‑Cas13 Therapeutics</h2>
-      <p class="card-text">
-        Gene‑editing tools now target RNA with high specificity, enabling treatments for viral infections and neurodegenerative diseases without permanent DNA changes.
-      </p>
+    <div class="card">
+        <h3><a href="https://news.microsoft.com/category/recent-news/?msockid=29b202b165726d4e1d111a8d644e6cc7">Recent News - Stories</a></h3>
+        <p>More big updates today for our Phi family of SLMs: Phi-4 multimodal and Phi-4 mini. Can’t wait to see what you build. A fantastic …Read more</p>
     </div>
-    <div class="card-footer">Source: <a href="#">Nature</a></div>
-  </section>
-
-  <!-- Energy & Sustainability -->
-  <section class="card">
-    <img src="https://images.unsplash.com/photo-1522075469751-3a3a1193b8b5?auto=format&fit=crop&w=400&q=80" alt="Energy">
-    <div class="card-content">
-      <h2 class="card-title">Solid‑State Batteries</h2>
-      <p class="card-text">
-        Replacing liquid electrolytes with solid materials yields safer, higher‑density energy storage—critical for electric vehicles and grid‑scale renewables.
-      </p>
+    <div class="card">
+        <h3><a href="https://news.microsoft.com/source/?msockid=29b202b165726d4e1d111a8d644e6cc7">Microsoft Source</a></h3>
+        <p>The latest news and stories about how technology is helping people around the world solve problems, innovate and do more each day.</p>
     </div>
-    <div class="card-footer">Read more at <a href="#">Energy Today</a></div>
-  </section>
-
-  <!-- Space Exploration -->
-  <section class="card">
-    <img src="https://images.unsplash.com/photo-1526481280694-3e2f8d9a0d1f?auto=format&fit=crop&w=400&q=80" alt="Space">
-    <div class="card-content">
-      <h2 class="card-title">Mars Sample Return Mission</h2>
-      <p class="card-text">
-        A joint ESA/USDA mission successfully returned Martian regolith. Preliminary analysis points to past habitable environments and offers clues about the planet’s climate history.
-      </p>
-    </div>
-    <div class="card-footer">Source: <a href="#">NASA</a></div>
-  </section>
-
-  <!-- 5G & Connectivity -->
-  <section class="card">
-    <img src="https://images.unsplash.com/photo-1587829741308-1b8c2a5f6d71?auto=format&fit=crop&w=400&q=80" alt="5G">
-    <div class="card-content">
-      <h2 class="card-title">6G Prototypes</h2>
-      <p class="card-text">
-        Early 6G concepts promise terabit-per‑second speeds, ultra‑low latency, and AI‑integrated network management—unlocking new AR/VR, IoT, and industrial use cases.
-      </p>
-    </div>
-    <div class="card-footer">Read more at <a href="#">TechCrunch</a></div>
-  </section>
-
 </main>
-
-<footer>
-  <p>© 2026 Tech Insights. All rights reserved.</p>
-</footer>
-
 </body>
 </html>
