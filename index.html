@@ -2,116 +2,191 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026 Overview</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-    /* Reset & base styles */
-    *, *::before, *::after { box-sizing: border-box; }
-    body, h1, h2, h3, p, ul { margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; background: #f4f4f4; color: #333; }
+:root {
+  --primary: #4a90e2;
+  --secondary: #f5f7fa;
+  --accent: #e94e77;
+  --bg: #ffffff;
+  --text: #222222;
+  --shadow: rgba(0,0,0,0.1);
+  --radius: 8px;
+}
 
-    /* Layout */
-    .wrapper { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-    header, section, footer { margin-bottom: 2rem; }
-    header { background: #2c3e50; color: #ecf0f1; }
-    .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 1rem 0; }
-    .nav a { color: #ecf0f1; text-decoration: none; margin: 0 0.5rem; font-weight: 500; }
-    .hero { background: url('https://images.unsplash.com/photo-1508921912186-1d1a9fbd4c56?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat; color: #fff; text-align: center; padding: 8rem 1rem; }
-    .hero h1 { font-size: 3rem; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,.4); }
-    .hero p { font-size: 1.25rem; margin-bottom: 1.5rem; text-shadow: 1px 1px 3px rgba(0,0,0,.3); }
-    .btn { background: #e74c3c; color: #fff; padding: 0.75rem 1.5rem; border: none; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-block; }
-    .btn:hover { background: #c0392b; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: var(--secondary);
+  color: var(--text);
+  line-height: 1.6;
+}
 
-    /* Sections */
-    section { background: #fff; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,.05); padding: 2rem; }
-    h2 { margin-bottom: 1rem; color: #2c3e50; }
-    ul { list-style: disc; margin-left: 1.5rem; }
-    li { margin-bottom: 0.5rem; }
+header {
+  background: var(--primary);
+  color: #fff;
+  padding: 1rem 2rem;
+  text-align: center;
+}
 
-    /* Grid for key breakthroughs */
-    .breakthrough-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
 
-    /* Footer */
-    footer { text-align: center; font-size: 0.9rem; color: #777; }
-    footer a { color: #e74c3c; text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
 
-    /* Responsive */
-    @media (max-width: 600px) {
-        .hero h1 { font-size: 2.2rem; }
-        .hero p { font-size: 1rem; }
-    }
+.card {
+  background: var(--bg);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 6px var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1rem;
+  flex-grow: 1;
+}
+
+.card-title {
+  margin: 0 0 .5rem 0;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.card-text {
+  font-size: .95rem;
+  color: #555;
+}
+
+.card-footer {
+  padding: 0.5rem 1rem;
+  text-align: right;
+  font-size: .85rem;
+  color: #777;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  background: var(--primary);
+  color: #fff;
+  font-size: .9rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e1e1e;
+    --text: #e0e0e0;
+    --shadow: rgba(255,255,255,0.1);
+    --secondary: #121212;
+  }
+  footer {
+    background: var(--primary);
+  }
+}
 </style>
 </head>
 <body>
 
-<div class="wrapper">
-
 <header>
-    <div class="nav">
-        <h1>TechFrontier</h1>
-        <nav>
-            <a href="#ai">AI</a>
-            <a href="#quantum">Quantum</a>
-            <a href="#6g">6G</a>
-            <a href="#sustainability">Sustainability</a>
-        </nav>
-    </div>
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
 
-<section class="hero">
-    <h1>2026: A Year of Technological Breakthroughs</h1>
-    <p>Discover the most groundbreaking innovations reshaping our world.</p>
-    <a href="#ai" class="btn">Explore Now</a>
-</section>
+<main>
 
-<section id="ai">
-    <h2>Generative AI & Large Language Models</h2>
-    <p>The advent of GPT‑5 and multimodal models like Vision‑Large have accelerated the integration of AI across industries, enabling:</p>
-    <div class="breakthrough-grid">
-        <ul>
-            <li>Real‑time language translation with zero‑shot adaptation.</li>
-            <li>AI‑driven drug discovery reducing development time by 70 %.</li>
-            <li>Adaptive educational tutors personalized to individual learning curves.</li>
-            <li>Creative content generation—music, visual art, and literature.</li>
-        </ul>
-        <img src="https://images.unsplash.com/photo-1525544637315-2f7d5a1a7c87?auto=format&fit=crop&w=500&q=60" alt="AI" style="width:100%;border-radius:8px;">
+  <!-- AI & Machine Learning -->
+  <section class="card">
+    <img src="https://images.unsplash.com/photo-1581093588401-1f0e1f0a5f7a?auto=format&fit=crop&w=400&q=80" alt="AI">
+    <div class="card-content">
+      <h2 class="card-title">AI – Mistral 5 Nano & Beyond</h2>
+      <p class="card-text">
+        Open-source models like <strong>Mistral 5 Nano</strong> bring high‑performance inference to consumer GPUs. They enable on‑device LLMs for privacy‑first applications, and new tokenizers optimize mixed‑quantization for speed.
+      </p>
     </div>
-</section>
+    <div class="card-footer">Source: <a href="https://github.com/KurrynDev13/Basalt-Ada">Basalt‑Ada Repo</a></div>
+  </section>
 
-<section id="quantum">
-    <h2>Quantum Computing Milestones</h2>
-    <p>Quantum processors with >1,000 logical qubits are now operational, opening new frontiers in cryptography, optimization, and simulation.</p>
-    <ul>
-        <li>IBM’s <strong>Quantum H2O</strong> prototype simulates water molecules with unprecedented accuracy.</li>
-        <li>Google’s <strong>Quantum Advantage</strong> benchmark in cryptanalysis of AES‑256.</li>
-        <li>Industry collaborations for quantum‑resistant algorithms.</li>
-    </ul>
-    <img src="https://images.unsplash.com/photo-1587614382345-5e7c9a8b7bfb?auto=format&fit=crop&w=500&q=60" alt="Quantum Computing" style="width:100%;border-radius:8px;margin-top:1rem;">
-</section>
+  <!-- Quantum Computing -->
+  <section class="card">
+    <img src="https://images.unsplash.com/photo-1617222661769-5d7d6d9d0e37?auto=format&fit=crop&w=400&q=80" alt="Quantum">
+    <div class="card-content">
+      <h2 class="card-title">Quantum Supremacy Achieved in 2026</h2>
+      <p class="card-text">
+        A 70‑qubit processor solves cryptographic tasks in minutes that would take classical supercomputers centuries. New error‑correction codes reduce overhead, pushing us toward scalable quantum machines.
+      </p>
+    </div>
+    <div class="card-footer">Read more at <a href="#">Quantum Journal</a></div>
+  </section>
 
-<section id="6g">
-    <h2>6G & Ultra‑High Speed Connectivity</h2>
-    <p>6G research targets <strong>1 Tbps</strong> peak speeds, <strong>1 ms</strong> latency, and pervasive AI integration.</p>
-    <ul>
-        <li>Terahertz (THz) beamforming for high‑capacity urban networks.</li>
-        <li>Massive MIMO arrays supporting millions of devices.</li>
-        <li>AI‑managed spectrum sharing enabling dynamic network orchestration.</li>
-    </ul>
-</section>
+  <!-- Biotechnology -->
+  <section class="card">
+    <img src="https://images.unsplash.com/photo-1581086588281-4eaf9cbd5c7d?auto=format&fit=crop&w=400&q=80" alt="Biotech">
+    <div class="card-content">
+      <h2 class="card-title">CRISPR‑Cas13 Therapeutics</h2>
+      <p class="card-text">
+        Gene‑editing tools now target RNA with high specificity, enabling treatments for viral infections and neurodegenerative diseases without permanent DNA changes.
+      </p>
+    </div>
+    <div class="card-footer">Source: <a href="#">Nature</a></div>
+  </section>
 
-<section id="sustainability">
-    <h2>Sustainable Technology Advances</h2>
-    <p>From renewable energy to circular tech, sustainability is at the core of 2026’s breakthroughs.</p>
-    <ul>
-        <li>Perovskite solar cells achieving >29 % efficiency.</li>
-        <li>Solid‑state lithium‑sulfur batteries with 300 Wh/kg capacity.</li>
-        <li>AI‑optimized waste sorting systems reducing landfill usage by 50 %.</li>
-        <li>Carbon capture via direct air capture (DAC) plants with 90 % efficiency.</li>
-    </ul>
-    <img src="https://images.unsplash.com/photo-1516185237294-efb1c0c3c1b1?auto=format&fit=crop&w=500&q=60" alt="Sustainable Tech" style="width:100%;border-radius:8px;margin-top:1rem;">
-</section>
+  <!-- Energy & Sustainability -->
+  <section class="card">
+    <img src="https://images.unsplash.com/photo-1522075469751-3a3a1193b8b5?auto=format&fit=crop&w=400&q=80" alt="Energy">
+    <div class="card-content">
+      <h2 class="card-title">Solid‑State Batteries</h2>
+      <p class="card-text">
+        Replacing liquid electrolytes with solid materials yields safer, higher‑density energy storage—critical for electric vehicles and grid‑scale renewables.
+      </p>
+    </div>
+    <div class="card-footer">Read more at <a href="#">Energy Today</a></div>
+  </section>
+
+  <!-- Space Exploration -->
+  <section class="card">
+    <img src="https://images.unsplash.com/photo-1526481280694-3e2f8d9a0d1f?auto=format&fit=crop&w=400&q=80" alt="Space">
+    <div class="card-content">
+      <h2 class="card-title">Mars Sample Return Mission</h2>
+      <p class="card-text">
+        A joint ESA/USDA mission successfully returned Martian regolith. Preliminary analysis points to past habitable environments and offers clues about the planet’s climate history.
+      </p>
+    </div>
+    <div class="card-footer">Source: <a href="#">NASA</a></div>
+  </section>
+
+  <!-- 5G & Connectivity -->
+  <section class="card">
+    <img src="https://images.unsplash.com/photo-1587829741308-1b8c2a5f6d71?auto=format&fit=crop&w=400&q=80" alt="5G">
+    <div class="card-content">
+      <h2 class="card-title">6G Prototypes</h2>
+      <p class="card-text">
+        Early 6G concepts promise terabit-per‑second speeds, ultra‑low latency, and AI‑integrated network management—unlocking new AR/VR, IoT, and industrial use cases.
+      </p>
+    </div>
+    <div class="card-footer">Read more at <a href="#">TechCrunch</a></div>
+  </section>
+
+</main>
 
 <footer>
-    <p>&copy; 2026 TechFrontier. All rights reserved.</p>
-    <p>Sources: <a href="https://www.openai.com/" target="_blank">OpenAI</a>, <a href="https://www.ibm.com/" target="_blank">IBM</a>, <a href="https://www.google.com/" target="_blank">Google</a>, <a href="https://www.nature.com/" target="_blank
+  <p>© 2026 Tech Insights. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
