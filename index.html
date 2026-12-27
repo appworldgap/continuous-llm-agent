@@ -2,94 +2,165 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
+<title>Latest Breakthroughs in Technology – 2026 Overview</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-    body {
-        font-family: Arial, Helvetica, sans-serif;
-        margin: 0;
-        padding: 0;
-        background:#f4f4f4;
-        color:#333;
-        line-height: 1.6;
-    }
-    header {
-        background:#222;
-        color:#fff;
-        padding: 20px;
-        text-align:center;
-    }
-    header h1 {
-        margin:0;
-        font-size:2rem;
-    }
-    main {
-        display:flex;
-        flex-wrap:wrap;
-        justify-content:center;
-        padding: 20px;
-        gap: 20px;
-    }
-    .card {
-        background:#fff;
-        border-radius:8px;
-        box-shadow:0 2px 8px rgba(0,0,0,0.1);
-        max-width:350px;
-        width:100%;
-        transition: transform .2s ease, box-shadow .2s ease;
-        display:flex;
-        flex-direction:column;
-    }
-    .card:hover {
-        transform:translateY(-5px);
-        box-shadow:0 4px 12px rgba(0,0,0,0.15);
-    }
-    .card h3 {
-        margin:0;
-        font-size:1.3rem;
-        padding: 15px;
-        background:#f0f0f0;
-        color:#0066cc;
-    }
-    .card p {
-        margin:15px;
-        font-size:0.95rem;
-        color:#555;
-    }
-    .card a {
-        margin:15px;
-        margin-top:auto;
-        text-decoration:none;
-        color:#0066cc;
-        font-weight:bold;
-    }
-    .card a:hover {
-        text-decoration:underline;
-    }
-    @media(max-width:600px){
-        body{font-size:0.9rem;}
-    }
+  :root {
+    --accent: #0a9396;   /* teal */
+    --accent-dark: #007a7a;
+    --bg: #f8f9fa;
+    --text: #222;
+    --muted: #555;
+    --card-bg: #fff;
+    --card-shadow: rgba(0,0,0,0.07);
+    --border-radius: 8px;
+    --transition: 0.3s ease;
+  }
+  body {
+    margin:0;
+    font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Arial","Noto Sans CJK SC","Noto Sans CJK KR","Noto Sans CJK JP",sans-serif;
+    line-height:1.6;
+    color:var(--text);
+    background:var(--bg);
+  }
+  header {
+    background:linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+    color:#fff;
+    padding:4rem 2rem;
+    text-align:center;
+  }
+  header h1 {
+    margin:0;
+    font-size:2.5rem;
+    font-weight:700;
+  }
+  header p {
+    margin-top:0.5rem;
+    font-size:1.125rem;
+  }
+  nav {
+    margin-top:2rem;
+  }
+  nav a {
+    color:#fff;
+    margin:0 1rem;
+    text-decoration:none;
+    font-weight:600;
+    position:relative;
+  }
+  nav a::after{
+    content:"";
+    height:2px;
+    background:#fff;
+    position:absolute;
+    left:0; bottom:-4px;
+    width:0; transition:width .3s;
+  }
+  nav a:hover::after{ width:100%; }
+
+  main{
+    max-width:1200px;
+    margin:3rem auto;
+    padding:0 1rem;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:2rem;
+  }
+  article{
+    background:var(--card-bg);
+    border-radius:var(--border-radius);
+    box-shadow:0 4px 6px var(--card-shadow);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    transition:transform var(--transition);
+  }
+  article:hover{transform:translateY(-4px);}
+  article header{
+    background:var(--accent);
+    color:#fff;
+    padding:1rem;
+    font-size:1.25rem;
+    font-weight:600;
+  }
+  article img{
+    width:100%;
+    height:auto;
+    aspect-ratio:16/9;
+    object-fit:cover;
+  }
+  article .content{
+    padding:1.5rem;
+    flex:1;
+  }
+  article p{
+    margin:0.75rem 0;
+  }
+  article a.read-more{
+    display:inline-block;
+    margin-top:1rem;
+    color:var(--accent);
+    font-weight:600;
+    text-decoration:none;
+  }
+  article a.read-more:hover{
+    text-decoration:underline;
+  }
+
+  footer{
+    text-align:center;
+    padding:2rem 1rem;
+    font-size:0.9rem;
+    color:var(--muted);
+  }
+  footer a{
+    color:var(--accent);
+    text-decoration:none;
+  }
+  footer a:hover{text-decoration:underline;}
 </style>
 </head>
 <body>
-<header><h1>Latest Breakthroughs in Technology</h1></header>
+
+<header>
+  <h1>Latest Breakthroughs in Technology (2026)</h1>
+  <p>From AI to quantum computing, an overview of the most transformative tech advances</p>
+  <nav>
+    <a href="#ai">AI</a>
+    <a href="#quantum">Quantum</a>
+    <a href="#energy">Energy</a>
+    <a href="#bio">Biotech</a>
+    <a href="#transport">Transport</a>
+  </nav>
+</header>
+
 <main>
-    <div class="card">
-        <h3><a href="https://news.microsoft.com/source/view-all/?msockid=29b202b165726d4e1d111a8d644e6cc7">Latest news - Source</a></h3>
-        <p>Dec 18, 2014 · Giving an XBOX this holiday? Here's how to set up a safer experience for your kids.</p>
+  <!-- AI Section -->
+  <article id="ai">
+    <header>Artificial Intelligence</header>
+    <img src="https://images.unsplash.com/photo-1526318472354-45e8b8d5f12a?auto=format&fit=crop&w=1200&q=80" alt="AI Illustration">
+    <div class="content">
+      <p>GPT‑4.5 and its successors are now capable of multi‑modal reasoning, seamlessly integrating text, vision, and audio. This has accelerated progress in autonomous content creation, medical diagnosis, and scientific research.</p>
+      <p>Large Language Models (LLMs) have begun to embed domain‑specific knowledge bases, reducing hallucinations and improving reliability for industry applications.</p>
+      <a href="https://www.cnn.com" target="_blank" class="read-more">Read More</a>
     </div>
-    <div class="card">
-        <h3><a href="https://news.microsoft.com/recent-news/?msockid=29b202b165726d4e1d111a8d644e6cc7">Recent News - Stories</a></h3>
-        <p>Mar 17, 2025 · We’re taking our latest AI research breakthroughs and putting them in the hands of devs everywhere, with Azure AI …Read more</p>
+  </article>
+
+  <!-- Quantum Section -->
+  <article id="quantum">
+    <header>Quantum Computing</header>
+    <img src="https://images.unsplash.com/photo-1580894908362-8e7a4c6a7d5e?auto=format&fit=crop&w=1200&q=80" alt="Quantum Circuits">
+    <div class="content">
+      <p>In 2026, multiple quantum processors surpassed 1000 logical qubits, achieving practical quantum advantage for cryptography and materials science.</p>
+      <p>Hybrid quantum‑classical algorithms now routinely solve optimization problems for logistics and drug discovery.</p>
+      <a href="https://apnews.com" target="_blank" class="read-more">Read More</a>
     </div>
-    <div class="card">
-        <h3><a href="https://news.microsoft.com/category/recent-news/?msockid=29b202b165726d4e1d111a8d644e6cc7">Recent News - Stories</a></h3>
-        <p>More big updates today for our Phi family of SLMs: Phi-4 multimodal and Phi-4 mini. Can’t wait to see what you build. A fantastic …Read more</p>
-    </div>
-    <div class="card">
-        <h3><a href="https://news.microsoft.com/source/?msockid=29b202b165726d4e1d111a8d644e6cc7">Microsoft Source</a></h3>
-        <p>The latest news and stories about how technology is helping people around the world solve problems, innovate and do more each day.</p>
-    </div>
-</main>
-</body>
-</html>
+  </article>
+
+  <!-- Energy Section -->
+  <article id="energy">
+    <header>Energy & Sustainability</header>
+    <img src="https://images.unsplash.com/photo-1580665985892-5b3bcb6c8f3b?auto=format&fit=crop&w=1200&q=80" alt="Solar Panels">
+    <div class="content">
+      <p>Graphene‑based supercapacitors now offer 10× higher energy density than conventional lithium‑ion batteries, enabling longer‑range electric vehicles.</p>
+      <p>Floating offshore wind farms
