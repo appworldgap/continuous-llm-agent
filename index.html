@@ -1,127 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology (2026)</title>
+<meta charset="utf-8">
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  :root{
-    --primary:#1E88E5;
-    --secondary:#37474F;
-    --accent:#FFAB00;
-    --bg:#f5f5f5;
-    --card-bg:#ffffff;
-    --text:#212121;
-    --radius:8px;
-    --shadow:0 4px 12px rgba(0,0,0,0.1);
+  :root {
+    --primary: #1f2937;
+    --secondary: #4b5563;
+    --accent: #6366f1;
+    --bg: #ffffff;
+    --card-bg: #f9fafb;
+    --text: #111827;
+    --text-light: #6b7280;
+    --radius: 0.75rem;
+    --transition: 0.3s ease;
   }
-  body{
-    margin:0; font-family:'Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text);
+
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
+                 "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
   }
-  header{
-    background:var(--primary); color:white; padding:2rem 1rem; text-align:center;
+
+  header {
+    background: var(--primary);
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
   }
-  header h1{margin:0; font-size:2.5rem;}
-  main{max-width:1200px; margin:auto; padding:2rem 1rem;}
-  .grid{
-    display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1.5rem;
+
+  header h1 {
+    margin: 0;
+    font-size: 2.5rem;
   }
-  .card{
-    background:var(--card-bg); border-radius:var(--radius); box-shadow:var(--shadow);
-    overflow:hidden; display:flex; flex-direction:column; transition:transform .2s;
+
+  header p {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+    color: var(--text-light);
   }
-  .card:hover{transform:translateY(-4px);}
-  .card img{width:100%; height:160px; object-fit:cover; background:#e0e0e0;}
-  .card-content{padding:1rem; flex:1;}
-  .card-title{margin:0 0 .5rem 0; font-size:1.25rem; color:var(--primary);}
-  .card-snippet{font-size:.95rem; line-height:1.5; color:var(--secondary);}
-  .card-footer{
-    padding:0.75rem 1rem; background:#fafafa; display:flex; justify-content:space-between; align-items:center;
+
+  main {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
   }
-  .card-footer a{
-    color:var(--primary); text-decoration:none; font-weight:500; display:flex; align-items:center; gap:.4rem;
+
+  .grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   }
-  .card-footer a:hover{text-decoration:underline;}
-  footer{
-    text-align:center; padding:1rem; font-size:.9rem; color:var(--secondary);
+
+  .card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform var(--transition), box-shadow var(--transition);
+    display: flex;
+    flex-direction: column;
   }
-  @media(max-width:600px){
-    header h1{font-size:1.8rem;}
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  }
+
+  .card-header {
+    padding: 1rem;
+    font-weight: 600;
+    font-size: 1.25rem;
+    color: var(--accent);
+  }
+
+  .card-body {
+    flex-grow: 1;
+    padding: 0 1rem 1rem;
+    font-size: 0.95rem;
+    color: var(--secondary);
+  }
+
+  .card-footer {
+    padding: 0 1rem 1rem;
+    text-align: right;
+  }
+
+  .card-footer a {
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    transition: color var(--transition);
+  }
+
+  .card-footer a:hover {
+    color: var(--primary);
+  }
+
+  footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: var(--text-light);
+    border-top: 1px solid var(--secondary);
+    margin-top: 2rem;
   }
 </style>
 </head>
 <body>
+
 <header>
-  <h1>Latest Breakthroughs in Technology (2026)</h1>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Curated updates from 2026 – 2027 across quantum computing, AI, chemistry and finance.</p>
 </header>
 
 <main>
-  <section aria-label="Technology news cards">
-    <div class="grid">
-      <!-- Card 1 -->
-      <article class="card">
-        <img src="https://via.placeholder.com/400x240?text=Emerging+Tech" alt="Emerging Technologies">
-        <div class="card-content">
-          <h2 class="card-title">Top 10 Emerging Technologies of 2026</h2>
-          <p class="card-snippet">6 days ago · It already safeguards Apple's iMessage, and Google plans to include it in Android, alongside other encryption …</p>
-        </div>
-        <div class="card-footer">
-          <a href="https://www.weforum.org/stories/emerging-technologies/the-top-10-emerging-technologies-of-2026" target="_blank" rel="noopener">
-            Read Article
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"><path d="M5.5 3a.5.5 0 01.5.5V7h3.5a.5.5 0 010 1H6v3.5a.5.5 0 01-1 0V8H2a.5.5 0 010-1h3.5V3.5a.5.5 0 01.5-.5z"/></svg>
-          </a>
-        </div>
-      </article>
+  <section class="grid">
 
-      <!-- Card 2 -->
-      <article class="card">
-        <img src="https://via.placeholder.com/400x240?text=Reuters+Tech" alt="Reuters Technology News">
-        <div class="card-content">
-          <h2 class="card-title">Tech News | Today's Latest Technology News | Reuters</h2>
-          <p class="card-snippet">8 hours ago · Find latest technology news from every corner of the globe at Reuters.com, your online source for breaking international news …</p>
-        </div>
-        <div class="card-footer">
-          <a href="https://www.reuters.com/technology/" target="_blank" rel="noopener">
-            Read Article
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"><path d="M5.5 3a.5.5 0 01.5.5V7h3.5a.5.5 0 010 1H6v3.5a.5.5 0 01-1 0V8H2a.5.5 0 010-1h3.5V3.5a.5.5 0 01.5-.5z"/></svg>
-          </a>
-        </div>
-      </article>
+    <article class="card">
+      <div class="card-header">Quantum Computing News</div>
+      <div class="card-body">
+        <p>Discover the latest advancements in quantum processors, error correction, and real‑world applications announced in December 2026.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.sciencedaily.com/news/matter_energy/quantum_computing/" target="_blank">Read More →</a>
+      </div>
+    </article>
 
-      <!-- Card 3 -->
-      <article class="card">
-        <img src="https://via.placeholder.com/400x240?text=Popular+Science" alt="Popular Science Innovations">
-        <div class="card-content">
-          <h2 class="card-title">The 60 Greatest Innovations of 2026 - Popular Science</h2>
-          <p class="card-snippet">Dec 9, 2026 · In 1988, Popular Science debuted Best of What’s New with the promise of “It’s intriguing, it’s exciting…and it’s certain to …</p>
-        </div>
-        <div class="card-footer">
-          <a href="https://www.popsci.com/technology/best-of-whats-new-2026/" target="_blank" rel="noopener">
-            Read Article
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"><path d="M5.5 3a.5.5 0 01.5.5V7h3.5a.5.5 0 010 1H6v3.5a.5.5 0 01-1 0V8H2a.5.5 0 010-1h3.5V3.5a.5.5 0 01.5-.5z"/></svg>
-          </a>
-        </div>
-      </article>
+    <article class="card">
+      <div class="card-header">Artificial Intelligence Milestones</div>
+      <div class="card-body">
+        <p>July 2025 saw major AI product launches, breakthroughs in language models, and new regulatory discussions reshaping the industry.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://www.linkedin.com/pulse/july-2025-review-what-latest-ai-advancements-signal-ehsan-mohebianfar-ws1gf" target="_blank">Read More →</a>
+      </div>
+    </article>
 
-      <!-- Card 4 -->
-      <article class="card">
-        <img src="https://via.placeholder.com/400x240?text=ScienceDaily" alt="ScienceDaily Tech News">
-        <div class="card-content">
-          <h2 class="card-title">Technology News -- ScienceDaily</h2>
-          <p class="card-snippet">1 day ago · Technology news. Read articles on new gadgets and prototypes for future technology from leading research institutes …</p>
-        </div>
-        <div class="card-footer">
-          <a href="https://www.sciencedaily.com/news/matter_energy/technology/" target="_blank" rel="noopener">
-            Read Article
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"><path d="M5.5 3a.5.5 0 01.5.5V7h3.5a.5.5 0 010 1H6v3.5a.5.5 0 01-1 0V8H2a.5.5 0 010-1h3.5V3.5a.5.5 0 01.5-.5z"/></svg>
-          </a>
-        </div>
-      </article>
-    </div>
+    <article class="card">
+      <div class="card-header">Chemistry Innovations</div>
+      <div class="card-body">
+        <p>Explore cutting‑edge research in material science, catalysts, and sustainable synthesis reported by SciTechDaily.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://scitechdaily.com/news/chemistry/" target="_blank">Read More →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-header">Finance & Economy</div>
+      <div class="card-body">
+        <p>Track the Secured Overnight Financing Rate (SOFR) and its impact on financial markets with real‑time data from the St. Louis Fed.</p>
+      </div>
+      <div class="card-footer">
+        <a href="https://fred.stlouisfed.org/series/SOFR/table" target="_blank">View Data →</a>
+      </div>
+    </article>
+
   </section>
 </main>
 
 <footer>
-  © 2026 Tech Insights — All rights reserved
+  © 2026 Technology Insights. All rights reserved.
 </footer>
+
 </body>
 </html>
