@@ -2,128 +2,126 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology (2026)</title>
 <style>
-  :root {
-    --primary: #1e40af;
-    --accent: #38bdf8;
-    --bg: #f8fafc;
-    --text: #1e293b;
-    --card-bg: #ffffff;
-    --card-shadow: rgba(0,0,0,0.1);
+  :root{
+    --primary:#1E88E5;
+    --secondary:#37474F;
+    --accent:#FFAB00;
+    --bg:#f5f5f5;
+    --card-bg:#ffffff;
+    --text:#212121;
+    --radius:8px;
+    --shadow:0 4px 12px rgba(0,0,0,0.1);
   }
-  * { box-sizing: border-box; margin:0; padding:0; }
-  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-  a { color: var(--primary); text-decoration: none; transition: color .2s; }
-  a:hover { color: var(--accent); }
-  header { background: var(--primary); color: #fff; padding: 2rem 1rem; text-align: center; }
-  header h1 { margin-bottom: 0.5rem; font-size: 2.5rem; }
-  header p { margin: 0; font-size: 1.1rem; }
-  .container { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
-  .intro { text-align: center; margin-bottom: 3rem; }
-  .intro h2 { font-size: 2rem; margin-bottom: 0.5rem; }
-  .intro p { font-size: 1.15rem; color: #475569; }
-  /* Breakthrough cards */
-  .breakthroughs { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-bottom: 3rem; }
-  .card { background: var(--card-bg); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px var(--card-shadow); transition: transform .2s; }
-  .card:hover { transform: translateY(-5px); }
-  .card img { width: 100%; height: 160px; object-fit: cover; }
-  .card-content { padding: 1rem; }
-  .card-content h3 { margin: 0 0 0.5rem; font-size: 1.25rem; }
-  .card-content p { margin: 0; font-size: 0.95rem; color: #64748b; }
-  .card-meta { margin-top: 0.75rem; font-size: 0.85rem; color: #94a3b8; }
-  /* News list */
-  .news-list { list-style: none; padding-left: 0; }
-  .news-list li { margin-bottom: 1.25rem; }
-  .news-list h4 { margin: 0 0 0.3rem; font-size: 1.1rem; }
-  .news-list a { color: var(--primary); }
-  footer { background: #e2e8f0; text-align: center; padding: 1rem; font-size: 0.9rem; color: #4b5563; }
-  @media (max-width: 600px) {
-    header h1 { font-size: 2rem; }
-    .intro h2 { font-size: 1.75rem; }
+  body{
+    margin:0; font-family:'Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text);
+  }
+  header{
+    background:var(--primary); color:white; padding:2rem 1rem; text-align:center;
+  }
+  header h1{margin:0; font-size:2.5rem;}
+  main{max-width:1200px; margin:auto; padding:2rem 1rem;}
+  .grid{
+    display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1.5rem;
+  }
+  .card{
+    background:var(--card-bg); border-radius:var(--radius); box-shadow:var(--shadow);
+    overflow:hidden; display:flex; flex-direction:column; transition:transform .2s;
+  }
+  .card:hover{transform:translateY(-4px);}
+  .card img{width:100%; height:160px; object-fit:cover; background:#e0e0e0;}
+  .card-content{padding:1rem; flex:1;}
+  .card-title{margin:0 0 .5rem 0; font-size:1.25rem; color:var(--primary);}
+  .card-snippet{font-size:.95rem; line-height:1.5; color:var(--secondary);}
+  .card-footer{
+    padding:0.75rem 1rem; background:#fafafa; display:flex; justify-content:space-between; align-items:center;
+  }
+  .card-footer a{
+    color:var(--primary); text-decoration:none; font-weight:500; display:flex; align-items:center; gap:.4rem;
+  }
+  .card-footer a:hover{text-decoration:underline;}
+  footer{
+    text-align:center; padding:1rem; font-size:.9rem; color:var(--secondary);
+  }
+  @media(max-width:600px){
+    header h1{font-size:1.8rem;}
   }
 </style>
 </head>
 <body>
-
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Discover the cutting‑edge innovations reshaping our world</p>
+  <h1>Latest Breakthroughs in Technology (2026)</h1>
 </header>
 
-<div class="container">
-  <section class="intro">
-    <h2>What’s New?</h2>
-    <p>From quantum computers that outpace classical machines to AI models that rival human creativity, the tech frontier is moving faster than ever. Explore the most impactful breakthroughs and stay ahead of tomorrow.</p>
-  </section>
+<main>
+  <section aria-label="Technology news cards">
+    <div class="grid">
+      <!-- Card 1 -->
+      <article class="card">
+        <img src="https://via.placeholder.com/400x240?text=Emerging+Tech" alt="Emerging Technologies">
+        <div class="card-content">
+          <h2 class="card-title">Top 10 Emerging Technologies of 2026</h2>
+          <p class="card-snippet">6 days ago · It already safeguards Apple's iMessage, and Google plans to include it in Android, alongside other encryption …</p>
+        </div>
+        <div class="card-footer">
+          <a href="https://www.weforum.org/stories/emerging-technologies/the-top-10-emerging-technologies-of-2026" target="_blank" rel="noopener">
+            Read Article
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"><path d="M5.5 3a.5.5 0 01.5.5V7h3.5a.5.5 0 010 1H6v3.5a.5.5 0 01-1 0V8H2a.5.5 0 010-1h3.5V3.5a.5.5 0 01.5-.5z"/></svg>
+          </a>
+        </div>
+      </article>
 
-  <!-- Breakthroughs -->
-  <section>
-    <h2>Featured Breakthroughs</h2>
-    <div class="breakthroughs">
-      <div class="card">
-        <img src="https://picsum.photos/id/101/400/200" alt="AI model">
+      <!-- Card 2 -->
+      <article class="card">
+        <img src="https://via.placeholder.com/400x240?text=Reuters+Tech" alt="Reuters Technology News">
         <div class="card-content">
-          <h3>AI Super‑Model 4.0</h3>
-          <p>Generative AI that can write, code, and design with unprecedented accuracy and creativity.</p>
-          <div class="card-meta">May 12, 2024</div>
+          <h2 class="card-title">Tech News | Today's Latest Technology News | Reuters</h2>
+          <p class="card-snippet">8 hours ago · Find latest technology news from every corner of the globe at Reuters.com, your online source for breaking international news …</p>
         </div>
-      </div>
-      <div class="card">
-        <img src="https://picsum.photos/id/102/400/200" alt="Quantum chip">
+        <div class="card-footer">
+          <a href="https://www.reuters.com/technology/" target="_blank" rel="noopener">
+            Read Article
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"><path d="M5.5 3a.5.5 0 01.5.5V7h3.5a.5.5 0 010 1H6v3.5a.5.5 0 01-1 0V8H2a.5.5 0 010-1h3.5V3.5a.5.5 0 01.5-.5z"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card">
+        <img src="https://via.placeholder.com/400x240?text=Popular+Science" alt="Popular Science Innovations">
         <div class="card-content">
-          <h3>Quantum‑Leap Processor</h3>
-          <p>First commercially available processor with 1,000 qubits, enabling real‑world cryptography breakthroughs.</p>
-          <div class="card-meta">April 28, 2024</div>
+          <h2 class="card-title">The 60 Greatest Innovations of 2026 - Popular Science</h2>
+          <p class="card-snippet">Dec 9, 2026 · In 1988, Popular Science debuted Best of What’s New with the promise of “It’s intriguing, it’s exciting…and it’s certain to …</p>
         </div>
-      </div>
-      <div class="card">
-        <img src="https://picsum.photos/id/103/400/200" alt="CRISPR editing">
+        <div class="card-footer">
+          <a href="https://www.popsci.com/technology/best-of-whats-new-2026/" target="_blank" rel="noopener">
+            Read Article
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"><path d="M5.5 3a.5.5 0 01.5.5V7h3.5a.5.5 0 010 1H6v3.5a.5.5 0 01-1 0V8H2a.5.5 0 010-1h3.5V3.5a.5.5 0 01.5-.5z"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card">
+        <img src="https://via.placeholder.com/400x240?text=ScienceDaily" alt="ScienceDaily Tech News">
         <div class="card-content">
-          <h3>CRISPR Gene‑Editing Platform</h3>
-          <p>Non‑viral delivery system that edits genes in living tissues with minimal side effects.</p>
-          <div class="card-meta">March 9, 2024</div>
+          <h2 class="card-title">Technology News -- ScienceDaily</h2>
+          <p class="card-snippet">1 day ago · Technology news. Read articles on new gadgets and prototypes for future technology from leading research institutes …</p>
         </div>
-      </div>
-      <div class="card">
-        <img src="https://picsum.photos/id/104/400/200" alt="6G network">
-        <div class="card-content">
-          <h3>6G Wireless Networks</h3>
-          <p>Ultra‑low latency, terabit‑per‑second speeds, enabling holographic communication.</p>
-          <div class="card-meta">January 15, 2024</div>
+        <div class="card-footer">
+          <a href="https://www.sciencedaily.com/news/matter_energy/technology/" target="_blank" rel="noopener">
+            Read Article
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor"><path d="M5.5 3a.5.5 0 01.5.5V7h3.5a.5.5 0 010 1H6v3.5a.5.5 0 01-1 0V8H2a.5.5 0 010-1h3.5V3.5a.5.5 0 01.5-.5z"/></svg>
+          </a>
         </div>
-      </div>
+      </article>
     </div>
   </section>
-
-  <!-- Recent news -->
-  <section>
-    <h2>Recent News Articles</h2>
-    <ul class="news-list">
-      <li>
-        <h4>CNN</h4>
-        <a href="https://www.cnn.com/" target="_blank">Breaking News, Latest News and Videos | CNN</a>
-      </li>
-      <li>
-        <h4>Fox News</h4>
-        <a href="https://www.foxnews.com/?msockid=039c82b45bdb696903de9a895af168c9" target="_blank">Fox News - Breaking News Updates</a>
-      </li>
-      <li>
-        <h4>Associated Press</h4>
-        <a href="https://apnews.com/" target="_blank">Associated Press News: Breaking News, Latest Headlines and Videos</a>
-      </li>
-      <li>
-        <h4>Google News</h4>
-        <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Google News - Headlines</a>
-      </li>
-    </ul>
-  </section>
-</div>
+</main>
 
 <footer>
-  © 2024 TechBreakthroughs.com – All rights reserved
+  © 2026 Tech Insights — All rights reserved
 </footer>
-
 </body>
 </html>
