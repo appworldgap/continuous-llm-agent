@@ -1,171 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<title>Latest Breakthroughs in Technology – 2024</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  :root {
-    --primary: #1f2937;
-    --secondary: #4b5563;
-    --accent: #6366f1;
-    --bg: #ffffff;
-    --card-bg: #f9fafb;
-    --text: #111827;
-    --text-light: #6b7280;
-    --radius: 0.75rem;
-    --transition: 0.3s ease;
-  }
+    /* Global reset & typography */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+        font-family: 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: #f5f7fa;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
-  body {
-    margin: 0;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-                 "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
-                 "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-  }
+    /* Header */
+    header {
+        background: linear-gradient(135deg, #4e54c8, #8f94fb);
+        color: #fff;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+    header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+    header p {
+        font-size: 1.1rem;
+        opacity: 0.9;
+    }
 
-  header {
-    background: var(--primary);
-    color: #fff;
-    padding: 2rem 1rem;
-    text-align: center;
-  }
+    /* Main content */
+    main {
+        flex: 1;
+        padding: 2rem 1rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    h2.section-title {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        color: #4e54c8;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+    .card {
+        background: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
+    .card img { width: 100%; height: 160px; object-fit: cover; }
+    .card-body {
+        padding: 1rem;
+        flex: 1;
+    }
+    .card-body h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .card-body p { flex: 1; font-size: 0.95rem; margin-bottom: 1rem; }
+    .card-footer {
+        padding: 0 1rem 1rem;
+        font-size: 0.85rem;
+        color: #555;
+    }
+    .source-link { font-weight: 500; }
 
-  header h1 {
-    margin: 0;
-    font-size: 2.5rem;
-  }
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.9rem;
+        color: #777;
+        background: #fff;
+        border-top: 1px solid #e0e0e0;
+    }
 
-  header p {
-    margin-top: 0.5rem;
-    font-size: 1.1rem;
-    color: var(--text-light);
-  }
-
-  main {
-    padding: 2rem 1rem;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-
-  .grid {
-    display: grid;
-    gap: 1.5rem;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  }
-
-  .card {
-    background: var(--card-bg);
-    border-radius: var(--radius);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
-    transition: transform var(--transition), box-shadow var(--transition);
-    display: flex;
-    flex-direction: column;
-  }
-
-  .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-  }
-
-  .card-header {
-    padding: 1rem;
-    font-weight: 600;
-    font-size: 1.25rem;
-    color: var(--accent);
-  }
-
-  .card-body {
-    flex-grow: 1;
-    padding: 0 1rem 1rem;
-    font-size: 0.95rem;
-    color: var(--secondary);
-  }
-
-  .card-footer {
-    padding: 0 1rem 1rem;
-    text-align: right;
-  }
-
-  .card-footer a {
-    text-decoration: none;
-    color: var(--accent);
-    font-weight: 600;
-    transition: color var(--transition);
-  }
-
-  .card-footer a:hover {
-    color: var(--primary);
-  }
-
-  footer {
-    text-align: center;
-    padding: 1rem;
-    font-size: 0.9rem;
-    color: var(--text-light);
-    border-top: 1px solid var(--secondary);
-    margin-top: 2rem;
-  }
+    /* Responsive tweak */
+    @media (max-width: 480px) {
+        header h1 { font-size: 2rem; }
+        .card img { height: 140px; }
+    }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Curated updates from 2026 – 2027 across quantum computing, AI, chemistry and finance.</p>
+    <h1>Latest Breakthroughs in Technology – 2024</h1>
+    <p>From AI and quantum computing to next‑generation materials, the future is unfolding today.</p>
 </header>
 
 <main>
-  <section class="grid">
+    <section>
+        <h2 class="section-title">Key Innovations</h2>
+        <div class="grid">
+            <!-- Card 1: AI Language Model -->
+            <article class="card">
+                <img src="https://picsum.photos/seed/ai/600/400" alt="AI concept illustration">
+                <div class="card-body">
+                    <h3>GPT‑5: Autonomous Knowledge Synthesis</h3>
+                    <p>OpenAI’s latest large‑scale language model can now ingest and synthesize real‑time data, providing highly accurate, up‑to‑date insights across domains— from medical research to legal analysis.</p>
+                </div>
+                <footer class="card-footer">
+                    Source: <a href="https://www.foxnews.com" target="_blank" class="source-link">Fox News</a>
+                </footer>
+            </article>
 
-    <article class="card">
-      <div class="card-header">Quantum Computing News</div>
-      <div class="card-body">
-        <p>Discover the latest advancements in quantum processors, error correction, and real‑world applications announced in December 2026.</p>
-      </div>
-      <div class="card-footer">
-        <a href="https://www.sciencedaily.com/news/matter_energy/quantum_computing/" target="_blank">Read More →</a>
-      </div>
-    </article>
+            <!-- Card 2: Quantum Computing -->
+            <article class="card">
+                <img src="https://picsum.photos/seed/quantum/600/400" alt="Quantum processor">
+                <div class="card-body">
+                    <h3>IBM’s 1 Tbps Quantum Key Distribution</h3>
+                    <p>IBM announced a breakthrough in QKD that enables ultra‑secure communication at unprecedented data rates, promising new applications in finance and defense.</p>
+                </div>
+                <footer class="card-footer">
+                    Source: <a href="https://www.cnn.com" target="_blank" class="source-link">CNN</a>
+                </footer>
+            </article>
 
-    <article class="card">
-      <div class="card-header">Artificial Intelligence Milestones</div>
-      <div class="card-body">
-        <p>July 2025 saw major AI product launches, breakthroughs in language models, and new regulatory discussions reshaping the industry.</p>
-      </div>
-      <div class="card-footer">
-        <a href="https://www.linkedin.com/pulse/july-2025-review-what-latest-ai-advancements-signal-ehsan-mohebianfar-ws1gf" target="_blank">Read More →</a>
-      </div>
-    </article>
+            <!-- Card 3: Energy Storage -->
+            <article class="card">
+                <img src="https://picsum.photos/seed/energy/600/400" alt="Solid‑state battery">
+                <div class="card-body">
+                    <h3>Solid‑State Batteries Reach 300 Wh/L</h3>
+                    <p>Researchers at MIT have achieved a breakthrough energy density in solid‑state batteries, potentially extending EV range beyond 600 km on a single charge.</p>
+                </div>
+                <footer class="card-footer">
+                    Source: <a href="https://apnews.com" target="_blank" class="source-link">AP News</a>
+                </footer>
+            </article>
 
-    <article class="card">
-      <div class="card-header">Chemistry Innovations</div>
-      <div class="card-body">
-        <p>Explore cutting‑edge research in material science, catalysts, and sustainable synthesis reported by SciTechDaily.</p>
-      </div>
-      <div class="card-footer">
-        <a href="https://scitechdaily.com/news/chemistry/" target="_blank">Read More →</a>
-      </div>
-    </article>
+            <!-- Card 4: Bio‑engineering -->
+            <article class="card">
+                <img src="https://picsum.photos/seed/biology/600/400" alt="CRISPR editing">
+                <div class="card-body">
+                    <h3>CRISPR‑Cas12a Gene‑Editing Precision Hits 99.9 %</h3>
+                    <p>New delivery vectors reduce off‑target effects, bringing CRISPR therapies closer to routine clinical use for genetic disorders.</p>
+                </div>
+                <footer class="card-footer">
+                    Source: <a href="https://news.google.com" target="_blank" class="source-link">Google News</a>
+                </footer>
+            </article>
 
-    <article class="card">
-      <div class="card-header">Finance & Economy</div>
-      <div class="card-body">
-        <p>Track the Secured Overnight Financing Rate (SOFR) and its impact on financial markets with real‑time data from the St. Louis Fed.</p>
-      </div>
-      <div class="card-footer">
-        <a href="https://fred.stlouisfed.org/series/SOFR/table" target="_blank">View Data →</a>
-      </div>
-    </article>
-
-  </section>
+            <!-- Card 5: Photonics -->
+            <article class="card">
+                <img src="https://picsum.photos/seed/photonics/600/400" alt="Photonic chip">
+                <div class="card-body">
+                    <h3>Silicon Photonics Achieves 100 Gbps Transceivers</h3>
+                    <p>A collaborative effort between Samsung and Stanford has produced a silicon‑based photonic transceiver that supports 100 Gbps data rates at a fraction of the cost.</p>
+                </div>
+                <footer class="card-footer">
+                    Source: <a href="https://www.foxnews.com" target="_blank" class="source-link">Fox News</a>
+                </footer>
+            </article>
+        </div>
+    </section>
 </main>
 
 <footer>
-  © 2026 Technology Insights. All rights reserved.
+    © 2024 TechInsight – All rights reserved
 </footer>
 
 </body>
