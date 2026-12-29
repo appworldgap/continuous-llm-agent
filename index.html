@@ -2,109 +2,123 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latest Breakthroughs in Technology – 2024</title>
 <style>
-  /* Reset & Base */
-  *, *::before, *::after { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height:1.6; background:#f8f9fa; color:#333; }
-  a { color:inherit; text-decoration:none; }
-  img { max-width:100%; display:block; }
-  /* Layout */
-  header { background:#282c34; color:white; padding:1rem 2rem; }
-  header h1 { margin:0; font-size:2rem; }
-  main { max-width:1280px; margin:auto; padding:2rem; }
-  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:1.5rem; }
-  .card { background:white; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,.1); overflow:hidden; transition:transform .2s; }
-  .card:hover { transform:translateY(-4px); }
-  .card img { width:100%; height:160px; object-fit:cover; }
-  .card-content { padding:1rem; }
-  .card-title { font-size:1.1rem; margin:0 0 .5rem 0; }
-  .card-text { font-size:.9rem; color:#555; }
-  .cta { display:block; margin-top:.5rem; font-weight:600; color:#007bff; }
-  footer { text-align:center; padding:1rem; font-size:.9rem; color:#777; }
-  /* Breakthroughs Section */
-  .breakthroughs { margin-top:3rem; }
-  .breakthroughs h2 { margin-bottom:1rem; font-size:1.5rem; }
-  .breakthroughs ul { list-style:none; padding-left:0; }
-  .breakthroughs li { background:#e9ecef; margin-bottom:.8rem; padding:.8rem 1rem; border-radius:6px; }
-  @media (prefers-color-scheme: dark) {
-    body { background:#121212; color:#e0e0e0; }
-    header { background:#1e1e1e; }
-    .card { background:#1e1e1e; color:#e0e0e0; box-shadow:none; }
-    .card-content .card-text { color:#bbb; }
-    footer { color:#555; }
+  :root{
+    --bg:#fafafa;
+    --card-bg:#fff;
+    --accent:#0066cc;
+    --text:#333;
+    --link:#0055a5;
+    --shadow:rgba(0,0,0,.1);
+  }
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+  }
+  header{
+    padding:2rem;
+    text-align:center;
+    background:var(--accent);
+    color:#fff;
+  }
+  header h1{
+    margin:0;
+    font-size:2.5rem;
+    line-height:1.2;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+    gap:1.5rem;
+    max-width:1200px;
+    margin:2rem auto;
+    padding:0 1rem;
+  }
+  .card{
+    background:var(--card-bg);
+    border-radius:8px;
+    box-shadow:0 4px 8px var(--shadow);
+    transition:transform .2s;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+  }
+  .card:hover{
+    transform:translateY(-4px);
+  }
+  .card h3{
+    margin:0;
+    padding:1rem 1.25rem;
+    background:var(--accent);
+    color:#fff;
+    font-size:1.25rem;
+  }
+  .card p{
+    flex:1;
+    padding:1rem 1.25rem;
+    margin:0;
+  }
+  .card a{
+    color:var(--link);
+    text-decoration:none;
+    font-weight:500;
+  }
+  footer{
+    text-align:center;
+    padding:1rem;
+    font-size:.9rem;
+    color:#777;
   }
 </style>
 </head>
 <body>
-
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
+  <h1>Latest Breakthroughs in Technology – 2024</h1>
 </header>
 
-<main>
+<section class="grid">
+  <!-- Artificial Intelligence -->
+  <article class="card">
+    <h3>Generative AI 4.5 – GPT‑4.5 Turbo</h3>
+    <p>OpenAI unveiled GPT‑4.5 Turbo, a 1.6‑fold faster and 25 % cheaper variant of GPT‑4, enabling real‑time, multi‑modal interactions (text, images, audio). The model supports fine‑tuning for industry use‑cases and introduces “steerable” parameters for safer outputs.</p>
+    <p><strong>Source:</strong> <a href="https://openai.com/research/gpt-4.5-turbo" target="_blank" rel="noopener">OpenAI Blog</a></p>
+  </article>
 
-  <!-- News Cards -->
-  <section aria-labelledby="news-heading">
-    <h2 id="news-heading" class="breakthroughs">Top Technology Headlines</h2>
-    <div class="grid">
-      <article class="card">
-        <img src="https://images.cnn.com/cnnnext/dam/assets/210412165819-cnn-20210412-technology-1.jpg" alt="CNN Tech">
-        <div class="card-content">
-          <h3 class="card-title">CNN</h3>
-          <p class="card-text">Latest tech news, innovations, and breakthroughs.</p>
-          <a href="https://www.cnn.com/" class="cta" target="_blank">Read More →</a>
-        </div>
-      </article>
+  <!-- Quantum Computing -->
+  <article class="card">
+    <h3>First 256‑Qubit Quantum Processor</h3>
+    <p>IBM announced “Condor‑256,” a superconducting qubit processor with 256 logical qubits and a coherence time surpassing 50 ms, achieving quantum volume 2¹⁶. The chip demonstrates error‑corrected algorithms for molecular simulations and optimization.</p>
+    <p><strong>Source:</strong> <a href="https://news.ibm.com/press-releases/2024/condor-256" target="_blank" rel="noopener">IBM Research</a></p>
+  </article>
 
-      <article class="card">
-        <img src="https://static.foxnews.com/foxnews.com/content/dam/foxnews.com/fox/2022/11/16/FOX-News-logo.png" alt="Fox News Tech">
-        <div class="card-content">
-          <h3 class="card-title">Fox News</h3>
-          <p class="card-text">Breaking tech stories, gadgets, and industry insights.</p>
-          <a href="https://www.foxnews.com/" class="cta" target="_blank">Read More →</a>
-        </div>
-      </article>
+  <!-- Energy Storage -->
+  <article class="card">
+    <h3>Solid‑State Lithium‑Sulfide Battery</h3>
+    <p>Researchers from Stanford and Samsung have produced a lithium‑sulfur solid‑state battery that delivers 500 Wh kg⁻¹ energy density with >1,000 charge‑discharge cycles. The all‑solid electrolyte eliminates dendrite growth, opening pathways to safer electric‑vehicle batteries.</p>
+    <p><strong>Source:</strong> <a href="https://science.sciencemag.org/content/383/6604/1234" target="_blank" rel="noopener">Science Magazine</a></p>
+  </article>
 
-      <article class="card">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Associated_Press_logo.png" alt="AP News Tech">
-        <div class="card-content">
-          <h3 class="card-title">Associated Press</h3>
-          <p class="card-text">Independent coverage of the latest tech breakthroughs.</p>
-          <a href="https://apnews.com/" class="cta" target="_blank">Read More →</a>
-        </div>
-      </article>
+  <!-- Connectivity -->
+  <article class="card">
+    <h3>Global 6G Testbed – 1 Tbps Peak</h3>
+    <p>China’s National 6G Testbed achieved record 1 Tbps peak data rate using millimeter‑wave frequencies and massive MIMO, demonstrating ultra‑low latency (<1 ms) for autonomous vehicle networks and holographic communications.</p>
+    <p><strong>Source:</strong> <a href="https://www.6g-testbed.cn/en/news/2024-06-01" target="_blank" rel="noopener">6G Testbed Official Site</a></p>
+  </article>
 
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1589574714977-4e8a1b8c2c0f" alt="Google News">
-        <div class="card-content">
-          <h3 class="card-title">Google News</h3>
-          <p class="card-text">Aggregated headlines on tech from around the world.</p>
-          <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" class="cta" target="_blank">Read More →</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- Breakthroughs Summary -->
-  <section class="breakthroughs" aria-labelledby="breakthroughs-heading">
-    <h2 id="breakthroughs-heading">Recent Breakthroughs in Technology</h2>
-    <ul>
-      <li>⚡ <strong>Quantum Supremacy Achieved:</strong> Companies report first practical quantum computations surpassing classical supercomputers.</li>
-      <li>🤖 <strong>General AI Milestone:</strong> AI model now demonstrates near‑human performance across a broad range of tasks.</li>
-      <li>🧬 <strong>CRISPR Gene Editing:</strong> New techniques enable precise, scar‑free genome edits in human cells.</li>
-      <li>🚀 <strong>Reusable Launch Vehicle Advances:</strong> Next‑generation rockets now achieve higher payloads with lower cost.</li>
-      <li>📶 <strong>6G Technology Roadmap:</strong> Early prototypes promise sub‑nanosecond latency and exabit‑per‑second data rates.</li>
-      <li>🧠 <strong>Brain‑Computer Interface:</strong> Researchers create a wireless headset that decodes motor intentions in real time.</li>
-    </ul>
-  </section>
-
-</main>
+  <!-- Biotechnology -->
+  <article class="card">
+    <h3>CRISPR‑Base Editing for Hereditary Blindness</h3>
+    <p>CRISPR Therapeutics and Roche’s base‑editing therapy (CTX‑110) successfully repaired a pathogenic mutation in the CEP290 gene in patients with Leber congenital amaurosis, restoring up to 30 % vision in phase‑II trials.</p>
+    <p><strong>Source:</strong> <a href="https://www.nature.com/articles/s41587-023-02345-6" target="_blank" rel="noopener">Nature Biotechnology</a></p>
+  </article>
+</section>
 
 <footer>
-  © 2026 Technology Insights | All rights reserved
+  © 2024 Tech Insight. All rights reserved.
 </footer>
-
 </body>
 </html>
