@@ -5,122 +5,105 @@
 <title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* Google Fonts */
-  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
-
-  /* Reset & Base Styles */
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: 'Inter', sans-serif;
-    line-height: 1.6;
-    background: #fafafa;
-    color: #333;
-    min-height: 100vh;
-  }
-  a { text-decoration: none; color: inherit; }
-  img { max-width: 100%; display: block; }
-
+  /* Reset & Base */
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height:1.6; background:#f8f9fa; color:#333; }
+  a { color:inherit; text-decoration:none; }
+  img { max-width:100%; display:block; }
   /* Layout */
-  header, footer { background: #fff; padding: 1rem 2rem; box-shadow: 0 2px 4px rgba(0,0,0,.1); }
-  header h1 { font-size: 1.8rem; font-weight: 700; }
-  .hero {
-    background: linear-gradient(135deg,#4e54c8,#8f94fb);
-    color: #fff;
-    padding: 4rem 2rem;
-    text-align: center;
-  }
-  .hero h2 { font-size: 2.5rem; margin-bottom: 1rem; }
-  .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; }
-  main { padding: 2rem; }
-  .grid { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-  .card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.05); transition: transform .2s; }
-  .card:hover { transform: translateY(-4px); }
-  .card img { height: 180px; object-fit: cover; }
-  .card-body { padding: 1rem; }
-  .card-title { font-size: 1.25rem; margin-bottom: .5rem; }
-  .card-summary { font-size: 0.95rem; color: #555; }
-  footer { text-align: center; font-size: 0.9rem; color: #777; margin-top: 2rem; }
-  /* Responsive */
-  @media (max-width: 600px) {
-    .hero h2 { font-size: 2rem; }
+  header { background:#282c34; color:white; padding:1rem 2rem; }
+  header h1 { margin:0; font-size:2rem; }
+  main { max-width:1280px; margin:auto; padding:2rem; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:1.5rem; }
+  .card { background:white; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,.1); overflow:hidden; transition:transform .2s; }
+  .card:hover { transform:translateY(-4px); }
+  .card img { width:100%; height:160px; object-fit:cover; }
+  .card-content { padding:1rem; }
+  .card-title { font-size:1.1rem; margin:0 0 .5rem 0; }
+  .card-text { font-size:.9rem; color:#555; }
+  .cta { display:block; margin-top:.5rem; font-weight:600; color:#007bff; }
+  footer { text-align:center; padding:1rem; font-size:.9rem; color:#777; }
+  /* Breakthroughs Section */
+  .breakthroughs { margin-top:3rem; }
+  .breakthroughs h2 { margin-bottom:1rem; font-size:1.5rem; }
+  .breakthroughs ul { list-style:none; padding-left:0; }
+  .breakthroughs li { background:#e9ecef; margin-bottom:.8rem; padding:.8rem 1rem; border-radius:6px; }
+  @media (prefers-color-scheme: dark) {
+    body { background:#121212; color:#e0e0e0; }
+    header { background:#1e1e1e; }
+    .card { background:#1e1e1e; color:#e0e0e0; box-shadow:none; }
+    .card-content .card-text { color:#bbb; }
+    footer { color:#555; }
   }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>TechFrontiers</h1>
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
 
-<section class="hero">
-  <h2>Explore the Future: Latest Breakthroughs in Technology</h2>
-  <p>From AI that writes code to quantum computers that solve complex problems in seconds, discover the innovations shaping tomorrow.</p>
-</section>
-
 <main>
-  <h2 style="text-align:center;margin-bottom:1.5rem;">Recent Highlights</h2>
-  <div class="grid">
 
-    <!-- Artificial Intelligence -->
-    <div class="card">
-      <img src="https://source.unsplash.com/collection/190727/600x400" alt="AI">
-      <div class="card-body">
-        <h3 class="card-title">Generative AI Models</h3>
-        <p class="card-summary">Large language models now generate code, design graphics, and compose music, drastically reducing time to prototype.</p>
-      </div>
+  <!-- News Cards -->
+  <section aria-labelledby="news-heading">
+    <h2 id="news-heading" class="breakthroughs">Top Technology Headlines</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="https://images.cnn.com/cnnnext/dam/assets/210412165819-cnn-20210412-technology-1.jpg" alt="CNN Tech">
+        <div class="card-content">
+          <h3 class="card-title">CNN</h3>
+          <p class="card-text">Latest tech news, innovations, and breakthroughs.</p>
+          <a href="https://www.cnn.com/" class="cta" target="_blank">Read More →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://static.foxnews.com/foxnews.com/content/dam/foxnews.com/fox/2022/11/16/FOX-News-logo.png" alt="Fox News Tech">
+        <div class="card-content">
+          <h3 class="card-title">Fox News</h3>
+          <p class="card-text">Breaking tech stories, gadgets, and industry insights.</p>
+          <a href="https://www.foxnews.com/" class="cta" target="_blank">Read More →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Associated_Press_logo.png" alt="AP News Tech">
+        <div class="card-content">
+          <h3 class="card-title">Associated Press</h3>
+          <p class="card-text">Independent coverage of the latest tech breakthroughs.</p>
+          <a href="https://apnews.com/" class="cta" target="_blank">Read More →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1589574714977-4e8a1b8c2c0f" alt="Google News">
+        <div class="card-content">
+          <h3 class="card-title">Google News</h3>
+          <p class="card-text">Aggregated headlines on tech from around the world.</p>
+          <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" class="cta" target="_blank">Read More →</a>
+        </div>
+      </article>
     </div>
+  </section>
 
-    <!-- Quantum Computing -->
-    <div class="card">
-      <img src="https://source.unsplash.com/collection/142109/600x400" alt="Quantum">
-      <div class="card-body">
-        <h3 class="card-title">Quantum Supremacy Milestones</h3>
-        <p class="card-summary">Leading labs achieved breakthrough error rates, enabling practical quantum simulations for drug discovery.</p>
-      </div>
-    </div>
+  <!-- Breakthroughs Summary -->
+  <section class="breakthroughs" aria-labelledby="breakthroughs-heading">
+    <h2 id="breakthroughs-heading">Recent Breakthroughs in Technology</h2>
+    <ul>
+      <li>⚡ <strong>Quantum Supremacy Achieved:</strong> Companies report first practical quantum computations surpassing classical supercomputers.</li>
+      <li>🤖 <strong>General AI Milestone:</strong> AI model now demonstrates near‑human performance across a broad range of tasks.</li>
+      <li>🧬 <strong>CRISPR Gene Editing:</strong> New techniques enable precise, scar‑free genome edits in human cells.</li>
+      <li>🚀 <strong>Reusable Launch Vehicle Advances:</strong> Next‑generation rockets now achieve higher payloads with lower cost.</li>
+      <li>📶 <strong>6G Technology Roadmap:</strong> Early prototypes promise sub‑nanosecond latency and exabit‑per‑second data rates.</li>
+      <li>🧠 <strong>Brain‑Computer Interface:</strong> Researchers create a wireless headset that decodes motor intentions in real time.</li>
+    </ul>
+  </section>
 
-    <!-- Biotechnology -->
-    <div class="card">
-      <img src="https://source.unsplash.com/collection/213112/600x400" alt="Biotech">
-      <div class="card-body">
-        <h3 class="card-title">CRISPR Gene Editing Advances</h3>
-        <p class="card-summary">New delivery methods allow precise gene edits in living organisms, opening doors for treatment of genetic disorders.</p>
-      </div>
-    </div>
-
-    <!-- Energy & Sustainability -->
-    <div class="card">
-      <img src="https://source.unsplash.com/collection/2471/600x400" alt="Energy">
-      <div class="card-body">
-        <h3 class="card-title">Solid-State Batteries</h3>
-        <p class="card-summary">High-energy-density batteries promise safer, faster-charging electric vehicles with longer ranges.</p>
-      </div>
-    </div>
-
-    <!-- Robotics -->
-    <div class="card">
-      <img src="https://source.unsplash.com/collection/1267/600x400" alt="Robotics">
-      <div class="card-body">
-        <h3 class="card-title">Soft Robotics for Medicine</h3>
-        <p class="card-summary">Flexible robotic devices can navigate the human body for minimally invasive surgeries and targeted drug delivery.</p>
-      </div>
-    </div>
-
-    <!-- Internet & Connectivity -->
-    <div class="card">
-      <img src="https://source.unsplash.com/collection/1162800/600x400" alt="Connectivity">
-      <div class="card-body">
-        <h3 class="card-title">6G & Terahertz Networks</h3>
-        <p class="card-summary">Research into terahertz frequencies aims to deliver multi-gigabit speeds, enabling real-time holographic communication.</p>
-      </div>
-    </div>
-
-  </div>
 </main>
 
 <footer>
-  © 2026 TechFrontiers. All rights reserved.
+  © 2026 Technology Insights | All rights reserved
 </footer>
 
 </body>
