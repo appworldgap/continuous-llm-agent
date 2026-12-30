@@ -4,202 +4,168 @@
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  /* CSS Variables for easy theming */
   :root {
-    --primary:#0066ff;
-    --secondary:#0052cc;
-    --background:#f7f9fc;
-    --text:#333;
-    --card-bg:#fff;
-    --card-shadow:rgba(0,0,0,0.1);
-    --radius:8px;
-    --transition:0.3s ease;
+    --primary: #1e90ff;
+    --secondary: #ff6347;
+    --bg: #f9f9f9;
+    --text: #333;
+    --accent: #e0f7ff;
   }
-
   body {
-    margin:0;
-    font-family:Arial,Helvetica,sans-serif;
-    background:var(--background);
-    color:var(--text);
-    line-height:1.6;
-    display:flex;
-    flex-direction:column;
-    min-height:100vh;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
   }
-
   header {
-    background:var(--primary);
-    color:white;
-    padding:1rem 2rem;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
+    background: var(--primary);
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
   }
-  header h1 { margin:0; font-size:1.8rem; }
+  header h1 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 2.5rem;
+  }
+  nav {
+    background: #fff;
+    padding: 0.5rem 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
   nav a {
-    color:white;
-    text-decoration:none;
-    margin-left:1rem;
-    font-weight:500;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
   }
-
   main {
-    flex:1;
-    padding:2rem;
-    max-width:1200px;
-    margin:auto;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
   }
-
-  .hero {
-    text-align:center;
-    margin-bottom:3rem;
-  }
-  .hero h2 {
-    font-size:2.5rem;
-    margin-bottom:0.5rem;
-  }
-  .hero p {
-    font-size:1.2rem;
-    color:#555;
-  }
-
-  /* Grid of breakthrough cards */
-  .breakthroughs {
-    display:grid;
-    grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
-    gap:1.5rem;
-  }
-
   .card {
-    background:var(--card-bg);
-    border-radius:var(--radius);
-    box-shadow:0 2px 6px var(--card-shadow);
-    overflow:hidden;
-    transition:transform var(--transition);
-    display:flex;
-    flex-direction:column;
-    height:100%;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
   }
-  .card:hover { transform:translateY(-5px); }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  }
   .card img {
-    width:100%;
-    height:160px;
-    object-fit:cover;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
   }
   .card-content {
-    padding:1rem;
-    flex:1;
-    display:flex;
-    flex-direction:column;
+    padding: 1rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
   }
   .card-content h3 {
-    margin:0 0 0.5rem 0;
-    font-size:1.25rem;
+    margin: 0 0 0.5rem 0;
+    font-weight: 600;
+    color: var(--primary);
   }
   .card-content p {
-    flex:1;
-    margin:0 0 1rem 0;
-    color:#666;
+    flex-grow: 1;
+    margin: 0 0 1rem 0;
   }
   .card-content a {
-    text-decoration:none;
-    color:var(--primary);
-    font-weight:500;
-    align-self:flex-start;
+    align-self: flex-start;
+    text-decoration: none;
+    color: var(--secondary);
+    font-weight: 600;
   }
-
   footer {
-    text-align:center;
-    padding:1rem;
-    background:#222;
-    color:#bbb;
-    font-size:0.9rem;
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 4rem;
+    font-size: 0.9rem;
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>Tech Horizons</h1>
-  <nav>
-    <a href="#">Home</a>
-    <a href="#">Breakthroughs</a>
-    <a href="#">Insights</a>
-    <a href="#">Contact</a>
-  </nav>
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
 
+<nav>
+  <a href="#ai">AI & ML</a>
+  <a href="#quantum">Quantum Computing</a>
+  <a href="#biotech">Biotechnology</a>
+  <a href="#energy">Energy & Sustainability</a>
+  <a href="#space">Space Tech</a>
+</nav>
+
 <main>
-  <section class="hero">
-    <h2>Latest Breakthroughs in Technology</h2>
-    <p>From quantum computing to next‑generation AI, explore the cutting‑edge innovations shaping our future.</p>
+  <section id="ai" class="card">
+    <img src="https://images.unsplash.com/photo-1581276879432-9d7b3c4f8c05?auto=format&fit=crop&w=800&q=80" alt="AI">
+    <div class="card-content">
+      <h3>Generative AI 2.0</h3>
+      <p>OpenAI’s GPT-5 and other large language models now handle multimodal inputs, generating realistic text, images, and even short videos.</p>
+      <a href="https://openai.com/">Read More →</a>
+    </div>
   </section>
 
-  <section class="breakthroughs">
-    <!-- Quantum Computing -->
-    <article class="card">
-      <img src="https://picsum.photos/id/102/400/240" alt="Quantum Computing">
-      <div class="card-content">
-        <h3>Quantum Computing</h3>
-        <p>IBM and Google’s quantum processors now boast over 200 qubits, achieving unprecedented computational speeds for cryptography and simulation.</p>
-        <a href="https://www.ibm.com/quantum-computing" target="_blank">Read more</a>
-      </div>
-    </article>
+  <section id="quantum" class="card">
+    <img src="https://images.unsplash.com/photo-1589578686353-1d1c3f8c7d6b?auto=format&fit=crop&w=800&q=80" alt="Quantum">
+    <div class="card-content">
+      <h3>Quantum Supremacy Advances</h3>
+      <p>IBM and Google report error‑corrected quantum processors capable of solving small real‑world problems faster than the best classical supercomputers.</p>
+      <a href="https://www.ibm.com/quantum-computing/">Read More →</a>
+    </div>
+  </section>
 
-    <!-- Artificial General Intelligence -->
-    <article class="card">
-      <img src="https://picsum.photos/id/103/400/240" alt="AGI">
-      <div class="card-content">
-        <h3>Artificial General Intelligence</h3>
-        <p>DeepMind’s latest language model demonstrates near‑human reasoning across multiple domains, heralding a new era in AI.</p>
-        <a href="https://deepmind.com/research" target="_blank">Read more</a>
-      </div>
-    </article>
+  <section id="biotech" class="card">
+    <img src="https://images.unsplash.com/photo-1579547621706-1a9d7d0c7e2f?auto=format&fit=crop&w=800&q=80" alt="Biotech">
+    <div class="card-content">
+      <h3>CRISPR Therapeutics</h3>
+      <p>New CRISPR-based therapies target inherited diseases, with the first FDA‑approved gene‑editing treatment for sickle cell disease now in routine use.</p>
+      <a href="https://www.crisprtech.com/">Read More →</a>
+    </div>
+  </section>
 
-    <!-- 6G Connectivity -->
-    <article class="card">
-      <img src="https://picsum.photos/id/104/400/240" alt="6G">
-      <div class="card-content">
-        <h3>6G Connectivity</h3>
-        <p>Research labs have achieved 1‑terabit per second data rates, enabling real‑time holographic communication and ultra‑low latency applications.</p>
-        <a href="https://www.6g.gov" target="_blank">Read more</a>
-      </div>
-    </article>
+  <section id="energy" class="card">
+    <img src="https://images.unsplash.com/photo-1516513222922-2a4f5e2e1a95?auto=format&fit=crop&w=800&q=80" alt="Energy">
+    <div class="card-content">
+      <h3>Solid‑State Batteries</h3>
+      <p>Commercially viable solid‑state batteries promise higher energy density, faster charging, and improved safety for electric vehicles.</p>
+      <a href="https://www.energy.gov/basics/solid-state-battery-research">Read More →</a>
+    </div>
+  </section>
 
-    <!-- Autonomous Quantum Sensors -->
-    <article class="card">
-      <img src="https://picsum.photos/id/105/400/240" alt="Quantum Sensors">
-      <div class="card-content">
-        <h3>Autonomous Quantum Sensors</h3>
-        <p>New quantum‑enhanced sensors provide unprecedented precision in navigation and medical imaging, operating without GPS.</p>
-        <a href="https://www.quantumsensors.org" target="_blank">Read more</a>
-      </div>
-    </article>
-
-    <!-- CRISPR Gene‑Editing 4.0 -->
-    <article class="card">
-      <img src="https://picsum.photos/id/106/400/240" alt="CRISPR">
-      <div class="card-content">
-        <h3>CRISPR Gene‑Editing 4.0</h3>
-        <p>Improved delivery vectors and precision editing reduce off‑target effects, opening pathways for treating complex genetic diseases.</p>
-        <a href="https://www.genes4.org" target="_blank">Read more</a>
-      </div>
-    </article>
-
-    <!-- Desmos: Math Education Tech -->
-    <article class="card">
-      <img src="https://picsum.photos/id/107/400/240" alt="Desmos">
-      <div class="card-content">
-        <h3>Desmos: Math Education Tech</h3>
-        <p>An innovative web‑based graphing calculator that empowers students worldwide with interactive, visual learning tools.</p>
-        <a href="https://www.desmos.com/calculator" target="_blank">Explore now</a>
-      </div>
-    </article>
+  <section id="space" class="card">
+    <img src="https://images.unsplash.com/photo-1538165399411-1a2f8d0c4d04?auto=format&fit=crop&w=800&q=80" alt="Space">
+    <div class="card-content">
+      <h3>Reusable Launch Systems</h3>
+      <p>SpaceX’s Starship and Blue Origin’s New Glenn are now in active testing, pushing the cost of spaceflight toward a fraction of current rates.</p>
+      <a href="https://www.spacex.com/">Read More →</a>
+    </div>
   </section>
 </main>
 
 <footer>
-  <p>© 2026 Tech Horizons. All rights reserved.</p>
+  &copy; 2026 Technology Insights | Designed for clarity and speed
 </footer>
 </body>
 </html>
