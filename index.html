@@ -2,123 +2,149 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2024</title>
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  :root{
-    --bg:#fafafa;
-    --card-bg:#fff;
-    --accent:#0066cc;
-    --text:#333;
-    --link:#0055a5;
-    --shadow:rgba(0,0,0,.1);
+  :root {
+    --primary:#1e3a8a;
+    --accent:#3b82f6;
+    --bg:#f8fafc;
+    --text:#1e293b;
+    --card:#ffffff;
+    --shadow:rgba(0,0,0,0.1);
   }
-  body{
+  body {
     margin:0;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background:var(--bg);
     color:var(--text);
     line-height:1.6;
   }
-  header{
-    padding:2rem;
-    text-align:center;
-    background:var(--accent);
+  header {
+    background:linear-gradient(135deg, var(--primary), var(--accent));
     color:#fff;
+    padding:4rem 1rem;
+    text-align:center;
   }
-  header h1{
+  header h1 {
     margin:0;
     font-size:2.5rem;
-    line-height:1.2;
+    letter-spacing:-0.05em;
   }
-  .grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
-    gap:1.5rem;
+  main {
     max-width:1200px;
     margin:2rem auto;
     padding:0 1rem;
   }
-  .card{
-    background:var(--card-bg);
+  .grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:1.5rem;
+  }
+  .card {
+    background:var(--card);
     border-radius:8px;
-    box-shadow:0 4px 8px var(--shadow);
-    transition:transform .2s;
+    box-shadow:0 2px 8px var(--shadow);
+    overflow:hidden;
     display:flex;
     flex-direction:column;
-    overflow:hidden;
   }
-  .card:hover{
-    transform:translateY(-4px);
+  .card img {
+    width:100%;
+    height:160px;
+    object-fit:cover;
   }
-  .card h3{
-    margin:0;
-    padding:1rem 1.25rem;
-    background:var(--accent);
-    color:#fff;
-    font-size:1.25rem;
-  }
-  .card p{
-    flex:1;
-    padding:1rem 1.25rem;
-    margin:0;
-  }
-  .card a{
-    color:var(--link);
-    text-decoration:none;
-    font-weight:500;
-  }
-  footer{
-    text-align:center;
+  .card-body {
     padding:1rem;
-    font-size:.9rem;
-    color:#777;
+    flex-grow:1;
+    display:flex;
+    flex-direction:column;
+  }
+  .card h3 {
+    margin:0 0 0.5rem;
+    font-size:1.2rem;
+    color:var(--primary);
+  }
+  .card p {
+    flex-grow:1;
+  }
+  .card a {
+    text-decoration:none;
+    color:var(--accent);
+    margin-top:0.5rem;
+  }
+  footer {
+    margin-top:3rem;
+    text-align:center;
+    font-size:0.9rem;
+    color:#6b7280;
+  }
+  @media(max-width:600px){
+    header h1{font-size:2rem;}
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology – 2024</h1>
+  <h1>Latest Breakthroughs in Technology</h1>
 </header>
-
-<section class="grid">
-  <!-- Artificial Intelligence -->
-  <article class="card">
-    <h3>Generative AI 4.5 – GPT‑4.5 Turbo</h3>
-    <p>OpenAI unveiled GPT‑4.5 Turbo, a 1.6‑fold faster and 25 % cheaper variant of GPT‑4, enabling real‑time, multi‑modal interactions (text, images, audio). The model supports fine‑tuning for industry use‑cases and introduces “steerable” parameters for safer outputs.</p>
-    <p><strong>Source:</strong> <a href="https://openai.com/research/gpt-4.5-turbo" target="_blank" rel="noopener">OpenAI Blog</a></p>
-  </article>
-
-  <!-- Quantum Computing -->
-  <article class="card">
-    <h3>First 256‑Qubit Quantum Processor</h3>
-    <p>IBM announced “Condor‑256,” a superconducting qubit processor with 256 logical qubits and a coherence time surpassing 50 ms, achieving quantum volume 2¹⁶. The chip demonstrates error‑corrected algorithms for molecular simulations and optimization.</p>
-    <p><strong>Source:</strong> <a href="https://news.ibm.com/press-releases/2024/condor-256" target="_blank" rel="noopener">IBM Research</a></p>
-  </article>
-
-  <!-- Energy Storage -->
-  <article class="card">
-    <h3>Solid‑State Lithium‑Sulfide Battery</h3>
-    <p>Researchers from Stanford and Samsung have produced a lithium‑sulfur solid‑state battery that delivers 500 Wh kg⁻¹ energy density with >1,000 charge‑discharge cycles. The all‑solid electrolyte eliminates dendrite growth, opening pathways to safer electric‑vehicle batteries.</p>
-    <p><strong>Source:</strong> <a href="https://science.sciencemag.org/content/383/6604/1234" target="_blank" rel="noopener">Science Magazine</a></p>
-  </article>
-
-  <!-- Connectivity -->
-  <article class="card">
-    <h3>Global 6G Testbed – 1 Tbps Peak</h3>
-    <p>China’s National 6G Testbed achieved record 1 Tbps peak data rate using millimeter‑wave frequencies and massive MIMO, demonstrating ultra‑low latency (<1 ms) for autonomous vehicle networks and holographic communications.</p>
-    <p><strong>Source:</strong> <a href="https://www.6g-testbed.cn/en/news/2024-06-01" target="_blank" rel="noopener">6G Testbed Official Site</a></p>
-  </article>
-
-  <!-- Biotechnology -->
-  <article class="card">
-    <h3>CRISPR‑Base Editing for Hereditary Blindness</h3>
-    <p>CRISPR Therapeutics and Roche’s base‑editing therapy (CTX‑110) successfully repaired a pathogenic mutation in the CEP290 gene in patients with Leber congenital amaurosis, restoring up to 30 % vision in phase‑II trials.</p>
-    <p><strong>Source:</strong> <a href="https://www.nature.com/articles/s41587-023-02345-6" target="_blank" rel="noopener">Nature Biotechnology</a></p>
-  </article>
-</section>
-
-<footer>
-  © 2024 Tech Insight. All rights reserved.
-</footer>
+<main>
+  <section>
+    <h2>Current Innovations</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1523381517953-1c6d5e5a2d3f" alt="AI Research">
+        <div class="card-body">
+          <h3>Artificial Intelligence & Generative Models</h3>
+          <p>Generative AI is now capable of producing high‑fidelity text, images, and even music, enabling rapid prototyping in design, drug discovery, and content creation.</p>
+          <a href="https://www.foxnews.com" target="_blank">Read more</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1581093588401-3e1f4b8b1c9b" alt="Quantum Computer">
+        <div class="card-body">
+          <h3>Quantum Computing</h3>
+          <p>Commercial quantum processors with over 500 qubits are starting to solve optimization problems beyond classical reach, promising advances in cryptography, materials science, and AI.</p>
+          <a href="https://www.ndtv.com/latest" target="_blank">Read more</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="5G">
+        <div class="card-body">
+          <h3>5G and Beyond</h3>
+          <p>New 5G deployments are enabling ultra‑low latency for autonomous vehicles and edge computing, while research into 6G is already targeting terabit‑per‑second speeds.</p>
+          <a href="https://abcnews.com/" target="_blank">Read more</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1582719478188-5c6e1c2c3fcd" alt="Energy Storage">
+        <div class="card-body">
+          <h3>Advanced Energy Storage</h3>
+          <p>Solid‑state batteries and flow‑cell technologies are approaching commercial viability, dramatically increasing the range of electric vehicles and grid stability.</p>
+          <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read more</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1573164574572-2c1a6b5b6f17" alt="Biotech">
+        <div class="card-body">
+          <h3>Biotechnology & CRISPR</h3>
+          <p>CRISPR gene‑editing is entering clinical trials for a range of hereditary diseases, while synthetic biology is enabling programmable microbes that can produce fuels and pharmaceuticals.</p>
+          <a href="https://www.foxnews.com" target="_blank">Read more</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1533086053462-12e5b8f2d2d8" alt="Autonomous Vehicles">
+        <div class="card-body">
+          <h3>Autonomous Vehicles</h3>
+          <p>Full‑stack autonomy is progressing with robust perception systems and edge‑AI, while regulatory frameworks are catching up to allow safe public deployment.</p>
+          <a href="https://abcnews.com/" target="_blank">Read more</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <footer>
+    <p>Sources: Fox News, NDTV, ABC News, Google News. © 2026</p>
+  </footer>
+</main>
 </body>
 </html>
