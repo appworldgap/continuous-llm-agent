@@ -2,156 +2,204 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-/* Root variables */
-:root {
-  --primary: #1a73e8;
-  --accent: #ff6f61;
-  --bg: #f9f9f9;
-  --text: #333;
-  --card-bg: #fff;
-  --card-shadow: rgba(0,0,0,.1);
-  --gap: 1.5rem;
-  --radius: 8px;
-}
+  /* CSS Variables for easy theming */
+  :root {
+    --primary:#0066ff;
+    --secondary:#0052cc;
+    --background:#f7f9fc;
+    --text:#333;
+    --card-bg:#fff;
+    --card-shadow:rgba(0,0,0,0.1);
+    --radius:8px;
+    --transition:0.3s ease;
+  }
 
-/* Global reset */
-* {box-sizing:border-box;margin:0;padding:0;}
-body {font-family:system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.6; color:var(--text); background:var(--bg);}
+  body {
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:var(--background);
+    color:var(--text);
+    line-height:1.6;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+  }
 
-/* Layout */
-header {background:var(--primary); color:#fff; padding:2rem; text-align:center;}
-header h1 {font-size:2rem; margin-bottom:.5rem;}
-header p {font-size:1rem; opacity:.9;}
+  header {
+    background:var(--primary);
+    color:white;
+    padding:1rem 2rem;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  header h1 { margin:0; font-size:1.8rem; }
+  nav a {
+    color:white;
+    text-decoration:none;
+    margin-left:1rem;
+    font-weight:500;
+  }
 
-main {max-width:1200px; margin:auto; padding:var(--gap);}
-section {margin-bottom:var(--gap);}
-h2 {margin-bottom:.75rem; color:var(--primary);}
+  main {
+    flex:1;
+    padding:2rem;
+    max-width:1200px;
+    margin:auto;
+  }
 
-/* Card grid */
-.cards {display:grid; grid-template-columns:repeat(auto-fill, minmax(280px,1fr)); gap:var(--gap);}
-.card {
-  background:var(--card-bg);
-  border-radius:var(--radius);
-  box-shadow:0 2px 6px var(--card-shadow);
-  display:flex;
-  flex-direction:column;
-}
-.card img {border-top-left-radius:var(--radius); border-top-right-radius:var(--radius); width:100%; height:160px; object-fit:cover;}
-.card-body {padding:1rem; flex:1; display:flex; flex-direction:column;}
-.card-body h3 {font-size:1.2rem; margin-bottom:.5rem;}
-.card-body p {flex:1; margin-bottom:.75rem; font-size:.9rem; color:#555;}
-.card-body a {text-decoration:none; color:var(--primary); font-weight:600; align-self:flex-start;}
+  .hero {
+    text-align:center;
+    margin-bottom:3rem;
+  }
+  .hero h2 {
+    font-size:2.5rem;
+    margin-bottom:0.5rem;
+  }
+  .hero p {
+    font-size:1.2rem;
+    color:#555;
+  }
 
-footer {text-align:center; padding:1rem; font-size:.8rem; color:#777; border-top:1px solid #eee;}
+  /* Grid of breakthrough cards */
+  .breakthroughs {
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
+    gap:1.5rem;
+  }
 
-/* Responsive adjustments */
-@media(max-width:600px){
-  header h1 {font-size:1.5rem;}
-  header p {font-size:.9rem;}
-}
+  .card {
+    background:var(--card-bg);
+    border-radius:var(--radius);
+    box-shadow:0 2px 6px var(--card-shadow);
+    overflow:hidden;
+    transition:transform var(--transition);
+    display:flex;
+    flex-direction:column;
+    height:100%;
+  }
+  .card:hover { transform:translateY(-5px); }
+  .card img {
+    width:100%;
+    height:160px;
+    object-fit:cover;
+  }
+  .card-content {
+    padding:1rem;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+  }
+  .card-content h3 {
+    margin:0 0 0.5rem 0;
+    font-size:1.25rem;
+  }
+  .card-content p {
+    flex:1;
+    margin:0 0 1rem 0;
+    color:#666;
+  }
+  .card-content a {
+    text-decoration:none;
+    color:var(--primary);
+    font-weight:500;
+    align-self:flex-start;
+  }
+
+  footer {
+    text-align:center;
+    padding:1rem;
+    background:#222;
+    color:#bbb;
+    font-size:0.9rem;
+  }
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Discover the most impactful innovations shaping our world in 2026</p>
+  <h1>Tech Horizons</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Breakthroughs</a>
+    <a href="#">Insights</a>
+    <a href="#">Contact</a>
+  </nav>
 </header>
 
 <main>
-  <section>
-    <h2>Artificial Intelligence & Machine Learning</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://source.unsplash.com/featured/400x200?ai" alt="AI breakthrough">
-        <div class="card-body">
-          <h3>GPT‑5: Human‑like Contextual Understanding</h3>
-          <p>OpenAI’s latest large‑language model surpasses previous limits, offering nuanced reasoning and zero‑shot learning across domains.</p>
-          <a href="https://openai.com/research/gpt-5" target="_blank">Read more</a>
-        </div>
-      </div>
-      <div class="card">
-        <img src="https://source.unsplash.com/featured/400x200?robotics" alt="Robotics breakthrough">
-        <div class="card-body">
-          <h3>Soft‑Robotics Arm for Precise Surgery</h3>
-          <p>Researchers at MIT unveiled a soft robotic manipulator that mimics human hand dexterity, enabling minimally invasive surgeries.</p>
-          <a href="https://news.mit.edu/2026/soft-robotic-arm-surgery" target="_blank">Read more</a>
-        </div>
-      </div>
-    </div>
+  <section class="hero">
+    <h2>Latest Breakthroughs in Technology</h2>
+    <p>From quantum computing to next‑generation AI, explore the cutting‑edge innovations shaping our future.</p>
   </section>
 
-  <section>
-    <h2>Quantum Computing</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://source.unsplash.com/featured/400x200?quantum" alt="Quantum computer">
-        <div class="card-body">
-          <h3>Google’s 1,000‑Qubit Processor</h3>
-          <p>The new Sycamore‑X chip achieves quantum advantage for cryptographic simulations, pushing the envelope for scalable quantum systems.</p>
-          <a href="https://research.google/quantum/1kq" target="_blank">Read more</a>
-        </div>
+  <section class="breakthroughs">
+    <!-- Quantum Computing -->
+    <article class="card">
+      <img src="https://picsum.photos/id/102/400/240" alt="Quantum Computing">
+      <div class="card-content">
+        <h3>Quantum Computing</h3>
+        <p>IBM and Google’s quantum processors now boast over 200 qubits, achieving unprecedented computational speeds for cryptography and simulation.</p>
+        <a href="https://www.ibm.com/quantum-computing" target="_blank">Read more</a>
       </div>
-      <div class="card">
-        <img src="https://source.unsplash.com/featured/400x200?physics" alt="Quantum sensors">
-        <div class="card-body">
-          <h3>Portable Quantum Sensors for Navigation</h3>
-          <p>Quantum gyroscopes now fit in a wristwatch, enabling precise inertial navigation for drones and autonomous vehicles.</p>
-          <a href="https://phys.org/news/2026-06-quantum-sensors-navigation.html" target="_blank">Read more</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </article>
 
-  <section>
-    <h2>Biotechnology & Health</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://source.unsplash.com/featured/400x200?genome" alt="Genome editing">
-        <div class="card-body">
-          <h3>Base Editing for Sickle Cell Disease</h3>
-          <p>CRISPR‑based base editors cure a patient’s sickle cell disease with a single infusion, eliminating the need for repeated treatments.</p>
-          <a href="https://www.cell.com/stemcells/fulltext/S1046-2023(26)00455-1" target="_blank">Read more</a>
-        </div>
+    <!-- Artificial General Intelligence -->
+    <article class="card">
+      <img src="https://picsum.photos/id/103/400/240" alt="AGI">
+      <div class="card-content">
+        <h3>Artificial General Intelligence</h3>
+        <p>DeepMind’s latest language model demonstrates near‑human reasoning across multiple domains, heralding a new era in AI.</p>
+        <a href="https://deepmind.com/research" target="_blank">Read more</a>
       </div>
-      <div class="card">
-        <img src="https://source.unsplash.com/featured/400x200?brain" alt="Brain‑computer interface">
-        <div class="card-body">
-          <h3>Neuralink’s 100‑Channel Implant</h3>
-          <p>A non‑invasive implant with 100 electrodes offers real‑time communication between the human cortex and external devices, opening doors for neuroprosthetics.</p>
-          <a href="https://www.neuralink.com/blog/100-channel-implant" target="_blank">Read more</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </article>
 
-  <section>
-    <h2>Space & Energy</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://source.unsplash.com/featured/400x200?space" alt="Space breakthrough">
-        <div class="card-body">
-          <h3>SpaceX’s Starship Mars Sample Return</h3>
-          <p>First successful sample return from Mars, delivering Martian regolith back to Earth for analysis.</p>
-          <a href="https://www.spacex.com/mission/return-to-earth" target="_blank">Read more</a>
-        </div>
+    <!-- 6G Connectivity -->
+    <article class="card">
+      <img src="https://picsum.photos/id/104/400/240" alt="6G">
+      <div class="card-content">
+        <h3>6G Connectivity</h3>
+        <p>Research labs have achieved 1‑terabit per second data rates, enabling real‑time holographic communication and ultra‑low latency applications.</p>
+        <a href="https://www.6g.gov" target="_blank">Read more</a>
       </div>
-      <div class="card">
-        <img src="https://source.unsplash.com/featured/400x200?solar" alt="Solar energy">
-        <div class="card-body">
-          <h3>Perovskite Tandem Solar Cells >30% Efficiency</h3>
-          <p>New perovskite‑silicon tandem cells surpass 30% efficiency, setting a new benchmark for commercial solar panels.</p>
-          <a href="https://www.energy.gov/articles/perovskite-solar-cell-breakthrough" target="_blank">Read more</a>
-        </div>
+    </article>
+
+    <!-- Autonomous Quantum Sensors -->
+    <article class="card">
+      <img src="https://picsum.photos/id/105/400/240" alt="Quantum Sensors">
+      <div class="card-content">
+        <h3>Autonomous Quantum Sensors</h3>
+        <p>New quantum‑enhanced sensors provide unprecedented precision in navigation and medical imaging, operating without GPS.</p>
+        <a href="https://www.quantumsensors.org" target="_blank">Read more</a>
       </div>
-    </div>
+    </article>
+
+    <!-- CRISPR Gene‑Editing 4.0 -->
+    <article class="card">
+      <img src="https://picsum.photos/id/106/400/240" alt="CRISPR">
+      <div class="card-content">
+        <h3>CRISPR Gene‑Editing 4.0</h3>
+        <p>Improved delivery vectors and precision editing reduce off‑target effects, opening pathways for treating complex genetic diseases.</p>
+        <a href="https://www.genes4.org" target="_blank">Read more</a>
+      </div>
+    </article>
+
+    <!-- Desmos: Math Education Tech -->
+    <article class="card">
+      <img src="https://picsum.photos/id/107/400/240" alt="Desmos">
+      <div class="card-content">
+        <h3>Desmos: Math Education Tech</h3>
+        <p>An innovative web‑based graphing calculator that empowers students worldwide with interactive, visual learning tools.</p>
+        <a href="https://www.desmos.com/calculator" target="_blank">Explore now</a>
+      </div>
+    </article>
   </section>
 </main>
 
 <footer>
-  <p>© 2026 TechInsights. All rights reserved.</p>
+  <p>© 2026 Tech Horizons. All rights reserved.</p>
 </footer>
 </body>
 </html>
