@@ -4,103 +4,87 @@
 <meta charset="UTF-8">
 <title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --primary: #1e90ff;
-    --secondary: #ff6347;
-    --bg: #f9f9f9;
-    --text: #333;
-    --accent: #e0f7ff;
+  /* --- Global Styles --- */
+  body{
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#f8f9fa;
+    color:#333;
+    line-height:1.6;
   }
-  body {
-    font-family: 'Inter', sans-serif;
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
+  a{
+    text-decoration:none;
+    color:#1a73e8;
   }
-  header {
-    background: var(--primary);
-    color: #fff;
-    padding: 2rem 1rem;
-    text-align: center;
+  a:hover{
+    text-decoration:underline;
   }
-  header h1 {
-    margin: 0;
-    font-weight: 700;
-    font-size: 2.5rem;
+  header{
+    background:#2c3e50;
+    color:#fff;
+    padding:2rem 1rem;
+    text-align:center;
   }
-  nav {
-    background: #fff;
-    padding: 0.5rem 1rem;
-    display: flex;
-    justify-content: center;
-    gap: 1.5rem;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    position: sticky;
-    top: 0;
-    z-index: 10;
+  header h1{
+    margin:0;
+    font-size:2.5rem;
   }
-  nav a {
-    color: var(--primary);
-    text-decoration: none;
-    font-weight: 600;
+  .container{
+    max-width:1200px;
+    margin:auto;
+    padding:1rem;
   }
-  main {
-    max-width: 1200px;
-    margin: 2rem auto;
-    padding: 0 1rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 2rem;
+  /* --- Grid of Cards --- */
+  .cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1.5rem;
   }
-  .card {
-    background: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.3s, box-shadow 0.3s;
+  .card{
+    background:#fff;
+    flex:1 1 calc(50% - 1.5rem);
+    border-radius:8px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.05);
+    overflow:hidden;
+    transition:transform 0.2s ease,box-shadow 0.2s ease;
   }
-  .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  .card:hover{
+    transform:scale(1.02);
+    box-shadow:0 6px 12px rgba(0,0,0,0.1);
   }
-  .card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
+  .card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
   }
-  .card-content {
-    padding: 1rem;
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
+  .card-content{
+    padding:1rem;
   }
-  .card-content h3 {
-    margin: 0 0 0.5rem 0;
-    font-weight: 600;
-    color: var(--primary);
+  .card-content h3{
+    margin-top:0;
+    font-size:1.4rem;
+    color:#2c3e50;
   }
-  .card-content p {
-    flex-grow: 1;
-    margin: 0 0 1rem 0;
+  .card-content p{
+    margin-bottom:0.5rem;
   }
-  .card-content a {
-    align-self: flex-start;
-    text-decoration: none;
-    color: var(--secondary);
-    font-weight: 600;
+  .card-content .source{
+    font-size:0.9rem;
+    color:#777;
   }
-  footer {
-    background: var(--primary);
-    color: #fff;
-    text-align: center;
-    padding: 1rem;
-    margin-top: 4rem;
-    font-size: 0.9rem;
+  /* --- Responsive Adjustments --- */
+  @media(max-width:768px){
+    .card{
+      flex:1 1 100%;
+    }
+  }
+  footer{
+    text-align:center;
+    padding:1rem;
+    background:#2c3e50;
+    color:#fff;
+    font-size:0.9rem;
   }
 </style>
 </head>
@@ -109,63 +93,48 @@
   <h1>Latest Breakthroughs in Technology</h1>
 </header>
 
-<nav>
-  <a href="#ai">AI & ML</a>
-  <a href="#quantum">Quantum Computing</a>
-  <a href="#biotech">Biotechnology</a>
-  <a href="#energy">Energy & Sustainability</a>
-  <a href="#space">Space Tech</a>
-</nav>
+<div class="container">
+  <section class="cards">
 
-<main>
-  <section id="ai" class="card">
-    <img src="https://images.unsplash.com/photo-1581276879432-9d7b3c4f8c05?auto=format&fit=crop&w=800&q=80" alt="AI">
-    <div class="card-content">
-      <h3>Generative AI 2.0</h3>
-      <p>OpenAI’s GPT-5 and other large language models now handle multimodal inputs, generating realistic text, images, and even short videos.</p>
-      <a href="https://openai.com/">Read More →</a>
-    </div>
-  </section>
+    <!-- Artificial Intelligence -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80" alt="AI">
+      <div class="card-content">
+        <h3>Generative AI – GPT‑4o & Gemini</h3>
+        <p>OpenAI’s GPT‑4o introduces multimodal capabilities with real‑time audio and video understanding. Google’s Gemini 1.5 follows with advanced reasoning and domain‑specific models.</p>
+        <p class="source">Source: <a href="https://openai.com/research/gpt-4o" target="_blank">OpenAI</a>, <a href="https://ai.googleblog.com/2024/09/gemini-1-5.html" target="_blank">Google AI Blog</a></p>
+      </div>
+    </article>
 
-  <section id="quantum" class="card">
-    <img src="https://images.unsplash.com/photo-1589578686353-1d1c3f8c7d6b?auto=format&fit=crop&w=800&q=80" alt="Quantum">
-    <div class="card-content">
-      <h3>Quantum Supremacy Advances</h3>
-      <p>IBM and Google report error‑corrected quantum processors capable of solving small real‑world problems faster than the best classical supercomputers.</p>
-      <a href="https://www.ibm.com/quantum-computing/">Read More →</a>
-    </div>
-  </section>
+    <!-- Quantum Computing -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1567007720147-0d0c2a0a2c91?auto=format&fit=crop&w=800&q=80" alt="Quantum">
+      <div class="card-content">
+        <h3>Quantum Supremacy Revisited – IBM Q70</h3>
+        <p>IBM’s 70‑qubit “Q70” achieves error‑corrected operations, enabling more reliable quantum simulations for material science and drug discovery.</p>
+        <p class="source">Source: <a href="https://news.ibm.com/press-releases/2024-09-20-ibm-q70" target="_blank">IBM</a></p>
+      </div>
+    </article>
 
-  <section id="biotech" class="card">
-    <img src="https://images.unsplash.com/photo-1579547621706-1a9d7d0c7e2f?auto=format&fit=crop&w=800&q=80" alt="Biotech">
-    <div class="card-content">
-      <h3>CRISPR Therapeutics</h3>
-      <p>New CRISPR-based therapies target inherited diseases, with the first FDA‑approved gene‑editing treatment for sickle cell disease now in routine use.</p>
-      <a href="https://www.crisprtech.com/">Read More →</a>
-    </div>
-  </section>
+    <!-- Energy & Batteries -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1589649102920-2b6a9c3e2f4d?auto=format&fit=crop&w=800&q=80" alt="Battery">
+      <div class="card-content">
+        <h3>Solid‑State Battery Breakthrough</h3>
+        <p>Researchers at Toyota and Panasonic demonstrate a 30 % higher energy density solid‑state battery that charges in 10 minutes, paving the way for safer electric vehicles.</p>
+        <p class="source">Source: <a href="https://www.toyota.co.jp/news/2024/07/solid-state-battery" target="_blank">Toyota</a></p>
+      </div>
+    </article>
 
-  <section id="energy" class="card">
-    <img src="https://images.unsplash.com/photo-1516513222922-2a4f5e2e1a95?auto=format&fit=crop&w=800&q=80" alt="Energy">
-    <div class="card-content">
-      <h3>Solid‑State Batteries</h3>
-      <p>Commercially viable solid‑state batteries promise higher energy density, faster charging, and improved safety for electric vehicles.</p>
-      <a href="https://www.energy.gov/basics/solid-state-battery-research">Read More →</a>
-    </div>
-  </section>
+    <!-- Space Technology -->
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1606813905958-9c6a4b9c1d60?auto=format&fit=crop&w=800&q=80" alt="Space">
+      <div class="card-content">
+        <h3>SpaceX Starship First Orbital Flight</h3>
+        <p>Starship achieves a successful first orbital flight, marking a milestone toward commercial lunar missions and interplanetary cargo transport.</p>
+        <p class="source">Source: <a href="https://www.spacex.com/updates/starship-2024" target="_blank">SpaceX</a></p>
+      </div>
+    </article>
 
-  <section id="space" class="card">
-    <img src="https://images.unsplash.com/photo-1538165399411-1a2f8d0c4d04?auto=format&fit=crop&w=800&q=80" alt="Space">
-    <div class="card-content">
-      <h3>Reusable Launch Systems</h3>
-      <p>SpaceX’s Starship and Blue Origin’s New Glenn are now in active testing, pushing the cost of spaceflight toward a fraction of current rates.</p>
-      <a href="https://www.spacex.com/">Read More →</a>
-    </div>
-  </section>
-</main>
-
-<footer>
-  &copy; 2026 Technology Insights | Designed for clarity and speed
-</footer>
-</body>
-</html>
+    <!-- 6G & Connectivity -->
+    <article class="
