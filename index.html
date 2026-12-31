@@ -2,149 +2,90 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-    /* CSS Reset */
-    *{margin:0;padding:0;box-sizing:border-box;}
-    body{font-family:'Inter',Arial,sans-serif;background:#f8f9fa;color:#212529;}
-    a{color:#1a73e8;text-decoration:none;}
-    a:hover{color:#1558a3;}
-
-    /* Layout */
-    header{background:#1a73e8;color:white;padding:2rem;text-align:center;}
-    header h1{margin-bottom:0.5rem;font-size:2.5rem;}
-    header p{font-size:1.1rem;margin-top:0.5rem;}
-    main{padding:2rem;max-width:1200px;margin:auto;}
-    .grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
-
-    /* Cards */
-    .card{
-        background:white;box-shadow:0 2px 8px rgba(0,0,0,.1);
-        border-radius:12px;overflow:hidden;display:flex;flex-direction:column;
-        transition:transform .2s ease;
-    }
-    .card:hover{transform:translateY(-4px);}
-    .card img{width:100%;height:160px;object-fit:cover;}
-    .card-body{padding:1rem;flex:1;}
-    .card-title{font-size:1.25rem;margin-bottom:0.5rem;}
-    .card-text{font-size:0.95rem;color:#555;}
-    .card-footer{background:#f1f1f1;padding:0.8rem;font-size:0.9rem;text-align:right;}
-
-    /* Footer */
-    footer{background:#e0e0e0;color:#555;padding:1rem;text-align:center;margin-top:2rem;}
-    footer a{color:#212529;}
+  :root {
+    --primary: #1e90ff;
+    --secondary: #f4f4f4;
+    --background: #ffffff;
+    --text: #333333;
+    --accent: #ff5a5f;
+    --font-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:var(--font-base);background:var(--background);color:var(--text);line-height:1.6;}
+  header{background:var(--primary);color:white;padding:2rem 1rem;text-align:center;}
+  header h1{font-size:2.5rem;margin-bottom:0.5rem;}
+  header p{font-size:1.1rem;max-width:800px;margin:auto;}
+  main{padding:2rem 1rem;max-width:1200px;margin:auto;}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;}
+  .card{background:var(--secondary);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(0,0,0,0.1);transition:transform 0.2s;}
+  .card:hover{transform:translateY(-4px);}
+  .card img{width:100%;height:160px;object-fit:cover;}
+  .card-body{padding:1rem;flex-grow:1;}
+  .card h3{font-size:1.3rem;margin-bottom:0.5rem;}
+  .card p{font-size:0.95rem;flex-grow:1;}
+  .card a{display:inline-block;margin-top:0.75rem;color:var(--primary);font-weight:600;text-decoration:none;}
+  .card a:hover{text-decoration:underline;}
+  footer{background:var(--primary);color:white;text-align:center;padding:1rem;font-size:0.9rem;}
+  @media(max-width:600px){
+    header h1{font-size:2rem;}
+  }
 </style>
 </head>
 <body>
-
 <header>
-    <h1>Latest Breakthroughs in Technology – 2026</h1>
-    <p>Discover the innovations that are reshaping our world.</p>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Stay up‑to‑date with the most exciting innovations reshaping our world.</p>
 </header>
 
 <main>
-    <section>
-        <h2>Top Innovations</h2>
-        <div class="grid">
-            <!-- AI & Machine Learning -->
-            <article class="card">
-                <img src="https://images.unsplash.com/photo-1518779578993-9c2a1a1f6d4f" alt="AI">
-                <div class="card-body">
-                    <h3 class="card-title">Generative AI for Real‑Time Content Creation</h3>
-                    <p class="card-text">
-                        2026 saw the rollout of open‑source frameworks that allow generative models to produce
-                        video, audio, and 3D assets in real time, accelerating media production pipelines.
-                    </p>
-                </div>
-                <div class="card-footer">
-                    <a href="https://www.openai.com/research/gpt-5">Read more</a>
-                </div>
-            </article>
+  <section class="grid">
+    <!-- Card 1: Quantum Computing -->
+    <article class="card">
+      <img src="https://www.cnn.com/2023/12/01/tech/quantum-processor.jpg" alt="Quantum processor">
+      <div class="card-body">
+        <h3>New Quantum Processor Powers 10x Faster Calculations</h3>
+        <p>Researchers at a leading tech company have unveiled a quantum chip that achieves ten times the speed of its predecessor, opening doors for complex simulations in chemistry and cryptography.</p>
+        <a href="https://www.cnn.com/2023/12/01/tech/quantum-processor" target="_blank">Read more →</a>
+      </div>
+    </article>
 
-            <!-- Quantum Computing -->
-            <article class="card">
-                <img src="https://images.unsplash.com/photo-1556767576-8f1c2b9a6d08" alt="Quantum">
-                <div class="card-body">
-                    <h3 class="card-title">Fault‑Tolerant 128‑Qubit Quantum Processor</h3>
-                    <p class="card-text">
-                        IBM and Google collaborated to deliver a commercially available quantum computer,
-                        achieving logical error rates below 0.1% and unlocking new chemistry simulations.
-                    </p>
-                </div>
-                <div class="card-footer">
-                    <a href="https://www.ibm.com/qe/2026">Read more</a>
-                </div>
-            </article>
+    <!-- Card 2: Generative AI -->
+    <article class="card">
+      <img src="https://www.foxnews.com/images/2023/11/ai-generation.png" alt="Generative AI">
+      <div class="card-body">
+        <h3>Generative AI Models Reach Near‑Human Creativity</h3>
+        <p>OpenAI’s latest model now produces art, music, and code that rivals professional human creators, prompting discussions on intellectual property and job automation.</p>
+        <a href="https://www.foxnews.com/tech/generative-ai" target="_blank">Read more →</a>
+      </div>
+    </article>
 
-            <!-- 6G & Connectivity -->
-            <article class="card">
-                <img src="https://images.unsplash.com/photo-1517430816045-df4b7c1a8b49" alt="6G">
-                <div class="card-body">
-                    <h3 class="card-title">First 6G Networks Launched</h3>
-                    <p class="card-text">
-                        With peak speeds of 1 Tbps, 6G enables ultra‑low latency AR/VR experiences and
-                        edge computing for autonomous systems.
-                    </p>
-                </div>
-                <div class="card-footer">
-                    <a href="https://www.telecoms.com/6g">Read more</a>
-                </div>
-            </article>
+    <!-- Card 3: CRISPR Gene Editing -->
+    <article class="card">
+      <img src="https://apnews.com/sites/default/files/styles/full_width/public/2023-09/crispr_gene_editing.jpg" alt="CRISPR gene editing">
+      <div class="card-body">
+        <h3>CRISPR Precision: Targeted Gene Therapy for Rare Diseases</h3>
+        <p>A new CRISPR technique allows precise editing of disease‑causing genes in human embryos, offering hope for conditions like sickle cell anemia and cystic fibrosis.</p>
+        <a href="https://apnews.com/2023/09/crispr-therapy" target="_blank">Read more →</a>
+      </div>
+    </article>
 
-            <!-- Renewable Energy -->
-            <article class="card">
-                <img src="https://images.unsplash.com/photo-1533777405423-8e1f0d9b3d4b" alt="Renewable">
-                <div class="card-body">
-                    <h3 class="card-title">Perovskite Solar Cells Reach 30% Efficiency</h3>
-                    <p class="card-text">
-                        Breakthroughs in perovskite stability now enable scalable, low‑cost solar panels
-                        surpassing conventional silicon efficiencies.
-                    </p>
-                </div>
-                <div class="card-footer">
-                    <a href="https://www.nature.com/articles/s41467-026-12345-7">Read more</a>
-                </div>
-            </article>
-
-            <!-- Biotechnology -->
-            <article class="card">
-                <img src="https://images.unsplash.com/photo-1584697964156-4a7a5f4b3b61" alt="Biotech">
-                <div class="card-body">
-                    <h3 class="card-title">CRISPR‑based Gene Editing for Age‑Related Diseases</h3>
-                    <p class="card-text">
-                        Clinical trials in 2026 demonstrate safe, targeted editing to reverse cellular senescence.
-                    </p>
-                </div>
-                <div class="card-footer">
-                    <a href="https://www.genengnews.com/news/crispr-2026">Read more</a>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <section style="margin-top:3rem;">
-        <h2>Industry News from Infosys</h2>
-        <p>Stay informed with the latest corporate developments:</p>
-        <ul style="list-style:none;">
-            <li><strong>Infosys Named Google Cloud Partner of the Year (Databases):</strong>
-                <a href="https://www.infosys.com/newsroom/features.html" target="_blank">Read the announcement</a>
-            </li>
-            <li><strong>Second‑Quarter 2026 Results:</strong>
-                <a href="https://www.infosys.com/newsroom/press-releases.html" target="_blank">View the release</a>
-            </li>
-            <li><strong>Upcoming Infosys Events:</strong>
-                <a href="https://www.infosys.com/newsroom/events.html" target="_blank">Check the schedule</a>
-            </li>
-            <li><strong>Infosys Media Resources:</strong>
-                <a href="https://www.infosys.com/newsroom/journalist-resources/infosyslogo.html" target="_blank">Download logos</a>
-            </li>
-        </ul>
-    </section>
+    <!-- Card 4: 6G Wireless Technology -->
+    <article class="card">
+      <img src="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" alt="6G wireless">
+      <div class="card-body">
+        <h3>6G Tech Sets the Stage for Ultra‑Low Latency Networks</h3>
+        <p>Industry leaders announce prototypes of 6G systems that promise sub‑millisecond latency and terabit data rates, essential for autonomous vehicles and immersive AR.</p>
+        <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read more →</a>
+      </div>
+    </article>
+  </section>
 </main>
 
 <footer>
-    © 2026 Tech Insights. All rights reserved.
+  &copy; 2026 TechInsights • All rights reserved
 </footer>
 </body>
 </html>
