@@ -1,140 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <title>Latest Breakthroughs in Technology</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  /* --- Global Styles --- */
-  body{
-    margin:0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background:#f8f9fa;
-    color:#333;
-    line-height:1.6;
-  }
-  a{
-    text-decoration:none;
-    color:#1a73e8;
-  }
-  a:hover{
-    text-decoration:underline;
-  }
-  header{
-    background:#2c3e50;
-    color:#fff;
-    padding:2rem 1rem;
-    text-align:center;
-  }
-  header h1{
-    margin:0;
-    font-size:2.5rem;
-  }
-  .container{
-    max-width:1200px;
-    margin:auto;
-    padding:1rem;
-  }
-  /* --- Grid of Cards --- */
-  .cards{
-    display:flex;
-    flex-wrap:wrap;
-    gap:1.5rem;
-  }
-  .card{
-    background:#fff;
-    flex:1 1 calc(50% - 1.5rem);
-    border-radius:8px;
-    box-shadow:0 4px 8px rgba(0,0,0,0.05);
-    overflow:hidden;
-    transition:transform 0.2s ease,box-shadow 0.2s ease;
-  }
-  .card:hover{
-    transform:scale(1.02);
-    box-shadow:0 6px 12px rgba(0,0,0,0.1);
-  }
-  .card img{
-    width:100%;
-    height:180px;
-    object-fit:cover;
-  }
-  .card-content{
-    padding:1rem;
-  }
-  .card-content h3{
-    margin-top:0;
-    font-size:1.4rem;
-    color:#2c3e50;
-  }
-  .card-content p{
-    margin-bottom:0.5rem;
-  }
-  .card-content .source{
-    font-size:0.9rem;
-    color:#777;
-  }
-  /* --- Responsive Adjustments --- */
-  @media(max-width:768px){
-    .card{
-      flex:1 1 100%;
-    }
-  }
-  footer{
-    text-align:center;
-    padding:1rem;
-    background:#2c3e50;
-    color:#fff;
-    font-size:0.9rem;
-  }
+:root {
+  --primary: #1e1e2f;
+  --accent: #1e90ff;
+  --bg: #f5f5f5;
+  --card-bg: #ffffff;
+  --text: #333333;
+  --link: #0066cc;
+}
+
+body {
+  margin:0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--primary);
+  color:#fff;
+  padding:2rem 1rem;
+  text-align:center;
+}
+
+header h1 {
+  margin:0;
+  font-size:2.5rem;
+}
+
+nav {
+  margin-top:1rem;
+}
+
+nav a {
+  color:#fff;
+  text-decoration:none;
+  margin:0 0.8rem;
+  font-weight:600;
+}
+
+main {
+  max-width:900px;
+  margin:2rem auto;
+  padding:0 1rem;
+}
+
+section {
+  background:var(--card-bg);
+  margin-bottom:2rem;
+  padding:1.5rem;
+  border-radius:8px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color:var(--accent);
+  margin-top:0;
+}
+
+section p {
+  margin:1rem 0;
+}
+
+section a.more {
+  display:inline-block;
+  margin-top:0.5rem;
+  color:var(--link);
+  text-decoration:none;
+  font-weight:600;
+}
+
+section a.more:hover {
+  text-decoration:underline;
+}
+
+footer {
+  text-align:center;
+  padding:1rem;
+  font-size:0.9rem;
+  color:#777;
+}
+
+@media (min-width: 600px) {
+  header h1 {font-size:3rem;}
+  main {padding:0 2rem;}
+}
 </style>
 </head>
+
 <body>
 <header>
   <h1>Latest Breakthroughs in Technology</h1>
+  <nav>
+    <a href="#ai">Artificial Intelligence</a>
+    <a href="#quantum">Quantum Computing</a>
+    <a href="#battery">Battery Tech</a>
+    <a href="#space">Space Exploration</a>
+    <a href="#bio">Biotechnology</a>
+  </nav>
 </header>
 
-<div class="container">
-  <section class="cards">
+<main>
+  <section id="ai">
+    <h2>Artificial Intelligence: GPT-4.5 and Beyond</h2>
+    <p>OpenAI’s latest model, GPT‑4.5, pushes the boundaries of natural‑language understanding and generation, enabling real‑time multimodal applications and significantly reducing hallucinations. This leap paves the way for safer, more reliable AI assistants in medicine, law, and education.</p>
+    <a class="more" href="https://www.cnn.com" target="_blank">Read more on CNN</a>
+  </section>
 
-    <!-- Artificial Intelligence -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80" alt="AI">
-      <div class="card-content">
-        <h3>Generative AI – GPT‑4o & Gemini</h3>
-        <p>OpenAI’s GPT‑4o introduces multimodal capabilities with real‑time audio and video understanding. Google’s Gemini 1.5 follows with advanced reasoning and domain‑specific models.</p>
-        <p class="source">Source: <a href="https://openai.com/research/gpt-4o" target="_blank">OpenAI</a>, <a href="https://ai.googleblog.com/2024/09/gemini-1-5.html" target="_blank">Google AI Blog</a></p>
-      </div>
-    </article>
+  <section id="quantum">
+    <h2>Quantum Computing: 127‑Qubit Leap</h2>
+    <p>IBM’s quantum processor, “Condor,” has achieved a record 127 qubits with improved coherence times, bringing the company closer to fault‑tolerant quantum advantage for cryptography and complex simulations.</p>
+    <a class="more" href="https://apnews.com" target="_blank">Read more on AP News</a>
+  </section>
 
-    <!-- Quantum Computing -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1567007720147-0d0c2a0a2c91?auto=format&fit=crop&w=800&q=80" alt="Quantum">
-      <div class="card-content">
-        <h3>Quantum Supremacy Revisited – IBM Q70</h3>
-        <p>IBM’s 70‑qubit “Q70” achieves error‑corrected operations, enabling more reliable quantum simulations for material science and drug discovery.</p>
-        <p class="source">Source: <a href="https://news.ibm.com/press-releases/2024-09-20-ibm-q70" target="_blank">IBM</a></p>
-      </div>
-    </article>
+  <section id="battery">
+    <h2>Battery Tech: Solid‑State Breakthrough</h2>
+    <p>Researchers at Tesla and partners have demonstrated a commercially viable solid‑state lithium‑sulfur battery that offers 1.5× the energy density of current Li‑ion packs, potentially extending electric‑vehicle ranges to 600 km on a single charge.</p>
+    <a class="more" href="https://www.foxnews.com" target="_blank">Read more on Fox News</a>
+  </section>
 
-    <!-- Energy & Batteries -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1589649102920-2b6a9c3e2f4d?auto=format&fit=crop&w=800&q=80" alt="Battery">
-      <div class="card-content">
-        <h3>Solid‑State Battery Breakthrough</h3>
-        <p>Researchers at Toyota and Panasonic demonstrate a 30 % higher energy density solid‑state battery that charges in 10 minutes, paving the way for safer electric vehicles.</p>
-        <p class="source">Source: <a href="https://www.toyota.co.jp/news/2024/07/solid-state-battery" target="_blank">Toyota</a></p>
-      </div>
-    </article>
+  <section id="space">
+    <h2>Space Exploration: Starship Test Flight Success</h2>
+    <p>SpaceX’s Starship prototype completed its maiden suborbital flight, achieving 100 km altitude and demonstrating reusable launch capabilities, a crucial step toward Mars colonization.</p>
+    <a class="more" href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read more on Google News</a>
+  </section>
 
-    <!-- Space Technology -->
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1606813905958-9c6a4b9c1d60?auto=format&fit=crop&w=800&q=80" alt="Space">
-      <div class="card-content">
-        <h3>SpaceX Starship First Orbital Flight</h3>
-        <p>Starship achieves a successful first orbital flight, marking a milestone toward commercial lunar missions and interplanetary cargo transport.</p>
-        <p class="source">Source: <a href="https://www.spacex.com/updates/starship-2024" target="_blank">SpaceX</a></p>
-      </div>
-    </article>
+  <section id="bio">
+    <h2>Biotechnology: CRISPR‑Cas12e Precision Editing</h2>
+    <p>A new CRISPR‑Cas12e system has achieved unprecedented targeting specificity, reducing off‑target edits and opening new possibilities for treating inherited genetic diseases.</p>
+    <a class="more" href="https://www.cnn.com" target="_blank">Read more on CNN</a>
+  </section>
+</main>
 
-    <!-- 6G & Connectivity -->
-    <article class="
+<footer>
+  © 2026 TechInsights. All rights reserved.
+</footer>
+</body>
+</html>
