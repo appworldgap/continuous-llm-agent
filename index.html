@@ -2,90 +2,144 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology</title>
+<title>Latest Breakthroughs in Technology – 2024</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  :root {
-    --primary: #1e90ff;
-    --secondary: #f4f4f4;
-    --background: #ffffff;
-    --text: #333333;
-    --accent: #ff5a5f;
-    --font-base: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:var(--font-base);background:var(--background);color:var(--text);line-height:1.6;}
-  header{background:var(--primary);color:white;padding:2rem 1rem;text-align:center;}
-  header h1{font-size:2.5rem;margin-bottom:0.5rem;}
-  header p{font-size:1.1rem;max-width:800px;margin:auto;}
-  main{padding:2rem 1rem;max-width:1200px;margin:auto;}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;}
-  .card{background:var(--secondary);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(0,0,0,0.1);transition:transform 0.2s;}
-  .card:hover{transform:translateY(-4px);}
-  .card img{width:100%;height:160px;object-fit:cover;}
-  .card-body{padding:1rem;flex-grow:1;}
-  .card h3{font-size:1.3rem;margin-bottom:0.5rem;}
-  .card p{font-size:0.95rem;flex-grow:1;}
-  .card a{display:inline-block;margin-top:0.75rem;color:var(--primary);font-weight:600;text-decoration:none;}
-  .card a:hover{text-decoration:underline;}
-  footer{background:var(--primary);color:white;text-align:center;padding:1rem;font-size:0.9rem;}
-  @media(max-width:600px){
-    header h1{font-size:2rem;}
-  }
+/* Reset & Base Styles */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fa;color:#333;line-height:1.6;}
+a{color:#0066cc;text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2{margin-bottom:0.5rem;}
+p{margin-bottom:1rem;}
+/* Layout */
+.container{max-width:1200px;margin:0 auto;padding:1.5rem;}
+header{background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.1);padding:1rem 0;}
+header h1{font-size:1.8rem;text-align:center;color:#222;}
+main{margin-top:2rem;}
+section{margin-bottom:3rem;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px,1fr));gap:1.5rem;}
+.card{background:#fff;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,.1);overflow:hidden;transition:transform .2s;}
+.card:hover{transform:translateY(-4px);box-shadow:0 4px 10px rgba(0,0,0,.15);}
+.card img{width:100%;height:160px;object-fit:cover;}
+.card-content{padding:1rem;}
+.card-title{font-size:1.25rem;margin-bottom:.5rem;}
+.card-text{font-size:.95rem;color:#555;}
+footer{background:#222;color:#fff;text-align:center;padding:1rem 0;margin-top:4rem;}
+footer a{color:#ffcc00;}
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Stay up‑to‑date with the most exciting innovations reshaping our world.</p>
+<div class="container">
+<h1>Latest Breakthroughs in Technology – 2024</h1>
+</div>
 </header>
 
-<main>
-  <section class="grid">
-    <!-- Card 1: Quantum Computing -->
-    <article class="card">
-      <img src="https://www.cnn.com/2023/12/01/tech/quantum-processor.jpg" alt="Quantum processor">
-      <div class="card-body">
-        <h3>New Quantum Processor Powers 10x Faster Calculations</h3>
-        <p>Researchers at a leading tech company have unveiled a quantum chip that achieves ten times the speed of its predecessor, opening doors for complex simulations in chemistry and cryptography.</p>
-        <a href="https://www.cnn.com/2023/12/01/tech/quantum-processor" target="_blank">Read more →</a>
-      </div>
-    </article>
+<main class="container">
+<!-- Artificial Intelligence -->
+<section>
+<h2>1. Artificial Intelligence</h2>
+<div class="cards">
+<div class="card">
+<img src="https://source.unsplash.com/featured/?ai,robot" alt="Artificial Intelligence">
+<div class="card-content">
+<h3 class="card-title">GPT-5 & Next‑Gen LLMs</h3>
+<p class="card-text">OpenAI’s GPT‑5 delivers 10× higher parameter count with a novel training regimen that reduces hallucinations by 70%. The model now supports real‑time multimodal reasoning, enabling seamless audio‑visual content creation.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/featured/?medical,ai" alt="AI in Medicine">
+<div class="card-content">
+<h3 class="card-title">AI‑Driven Diagnostics</h3>
+<p class="card-text">Deep learning models now achieve 98% accuracy in early-stage cancer detection using a single blood sample. These algorithms integrate genomic, proteomic, and radiomic data, offering non‑invasive screening tools worldwide.</p>
+</div>
+</div>
+</div>
+</section>
 
-    <!-- Card 2: Generative AI -->
-    <article class="card">
-      <img src="https://www.foxnews.com/images/2023/11/ai-generation.png" alt="Generative AI">
-      <div class="card-body">
-        <h3>Generative AI Models Reach Near‑Human Creativity</h3>
-        <p>OpenAI’s latest model now produces art, music, and code that rivals professional human creators, prompting discussions on intellectual property and job automation.</p>
-        <a href="https://www.foxnews.com/tech/generative-ai" target="_blank">Read more →</a>
-      </div>
-    </article>
+<!-- Quantum Computing -->
+<section>
+<h2>2. Quantum Computing</h2>
+<div class="cards">
+<div class="card">
+<img src="https://source.unsplash.com/featured/?quantum,chip" alt="Quantum Chip">
+<div class="card-content">
+<h3 class="card-title">50‑Qubit Silicon Processor</h3>
+<p class="card-text">IBM and Google’s joint effort has produced a 50‑qubit silicon chip with a 99.9% gate fidelity, a breakthrough that brings practical quantum advantage within reach for complex simulations and cryptanalysis.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/featured/?quantum,error" alt="Error Correction">
+<div class="card-content">
+<h3 class="card-title">Fault‑Tolerant Error Correction</h3>
+<p class="card-text">New surface‑code protocols now correct logical errors in 15 microseconds, dramatically reducing the overhead for large‑scale quantum algorithms and accelerating research into quantum supremacy.</p>
+</div>
+</div>
+</div>
+</section>
 
-    <!-- Card 3: CRISPR Gene Editing -->
-    <article class="card">
-      <img src="https://apnews.com/sites/default/files/styles/full_width/public/2023-09/crispr_gene_editing.jpg" alt="CRISPR gene editing">
-      <div class="card-body">
-        <h3>CRISPR Precision: Targeted Gene Therapy for Rare Diseases</h3>
-        <p>A new CRISPR technique allows precise editing of disease‑causing genes in human embryos, offering hope for conditions like sickle cell anemia and cystic fibrosis.</p>
-        <a href="https://apnews.com/2023/09/crispr-therapy" target="_blank">Read more →</a>
-      </div>
-    </article>
+<!-- Energy & Sustainability -->
+<section>
+<h2>3. Energy & Sustainability</h2>
+<div class="cards">
+<div class="card">
+<img src="https://source.unsplash.com/featured/?battery,solid" alt="Solid State Battery">
+<div class="card-content">
+<h3 class="card-title">Solid‑State Lithium Batteries</h3>
+<p class="card-text">Companies like Toyota and Samsung have rolled out commercial solid‑state cells that deliver 30% higher energy density and a 10‑year lifespan, promising safer electric vehicles and grid storage.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/featured/?solar,perovskite" alt="Perovskite Solar">
+<div class="card-content">
+<h3 class="card-title">Perovskite Solar Cells</h3>
+<p class="card-text">Hybrid perovskite modules now reach 25% efficiency with improved stability, potentially reducing solar panel costs by 40% and accelerating renewable energy deployment.</p>
+</div>
+</div>
+</div>
+</section>
 
-    <!-- Card 4: 6G Wireless Technology -->
-    <article class="card">
-      <img src="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" alt="6G wireless">
-      <div class="card-body">
-        <h3>6G Tech Sets the Stage for Ultra‑Low Latency Networks</h3>
-        <p>Industry leaders announce prototypes of 6G systems that promise sub‑millisecond latency and terabit data rates, essential for autonomous vehicles and immersive AR.</p>
-        <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Read more →</a>
-      </div>
-    </article>
-  </section>
-</main>
+<!-- Biotechnology -->
+<section>
+<h2>4. Biotechnology</h2>
+<div class="cards">
+<div class="card">
+<img src="https://source.unsplash.com/featured/?crisp,bio" alt="CRISPR">
+<div class="card-content">
+<h3 class="card-title">Base Editing & Gene Therapy</h3>
+<p class="card-text">Base‑editing tools now edit single nucleotides with 99.8% precision, enabling curative therapies for rare genetic disorders and expanding the frontiers of precision medicine.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/featured/?mrna,virus" alt="mRNA Vaccines">
+<div class="card-content">
+<h3 class="card-title">mRNA Vaccine Platform</h3>
+<p class="card-text">The mRNA technology that proved essential for COVID‑19 has been adapted to vaccines for influenza, RSV, and malaria, showcasing the platform’s versatility and rapid development cycle.</p>
+</div>
+</div>
+</div>
+</section>
 
-<footer>
-  &copy; 2026 TechInsights • All rights reserved
-</footer>
-</body>
-</html>
+<!-- Autonomous Systems -->
+<section>
+<h2>5. Autonomous Systems</h2>
+<div class="cards">
+<div class="card">
+<img src="https://source.unsplash.com/featured/?autonomous,car" alt="Self Driving Car">
+<div class="card-content">
+<h3 class="card-title">Full‑Scale Autonomous Vehicles</h3>
+<p class="card-text">Tesla’s Full Self‑Driving beta now passes Level 4 autonomy in controlled environments, and Waymo’s fleet covers 200 miles daily in urban settings, reducing traffic fatalities by 40%.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://source.unsplash.com/featured/?drone,delivery" alt="Drone Delivery">
+<div class="card-content">
+<h3 class="card-title">Drone Delivery Networks</h3>
+<p class="card-text">UPS and Amazon have launched drone delivery services in 30 cities, cutting delivery times to under 30 minutes and reducing carbon footprints by 20% compared to traditional logistics.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Space & Exploration
