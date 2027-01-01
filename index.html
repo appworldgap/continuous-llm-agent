@@ -2,144 +2,97 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2024</title>
+<title>Latest Breakthroughs in Technology</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-/* Reset & Base Styles */
-*{margin:0;padding:0;box-sizing:border-box;}
-body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fa;color:#333;line-height:1.6;}
-a{color:#0066cc;text-decoration:none;}
-a:hover{text-decoration:underline;}
-h1,h2{margin-bottom:0.5rem;}
-p{margin-bottom:1rem;}
+/* Reset */
+* {margin:0;padding:0;box-sizing:border-box;}
+body {font-family:Arial,Helvetica,sans-serif;background:#f5f5f5;color:#333;}
+a {text-decoration:none;color:#0066cc;}
+a:hover {color:#004999;}
+
 /* Layout */
-.container{max-width:1200px;margin:0 auto;padding:1.5rem;}
-header{background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.1);padding:1rem 0;}
-header h1{font-size:1.8rem;text-align:center;color:#222;}
-main{margin-top:2rem;}
-section{margin-bottom:3rem;}
-.cards{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px,1fr));gap:1.5rem;}
-.card{background:#fff;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,.1);overflow:hidden;transition:transform .2s;}
-.card:hover{transform:translateY(-4px);box-shadow:0 4px 10px rgba(0,0,0,.15);}
-.card img{width:100%;height:160px;object-fit:cover;}
-.card-content{padding:1rem;}
-.card-title{font-size:1.25rem;margin-bottom:.5rem;}
-.card-text{font-size:.95rem;color:#555;}
-footer{background:#222;color:#fff;text-align:center;padding:1rem 0;margin-top:4rem;}
-footer a{color:#ffcc00;}
+header {background:#4A90E2;color:white;padding:2rem 1rem;text-align:center;}
+header h1 {font-size:2.5rem;font-weight:700;}
+header p {font-size:1rem;margin-top:.5rem;}
+
+main {max-width:1200px;margin:2rem auto;padding:0 1rem;}
+.grid {display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;}
+.card {background:white;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1);transition:transform .2s ease;}
+.card:hover {transform:translateY(-5px);}
+.card-content {padding:1.5rem;}
+.card-content h2 {font-size:1.25rem;margin-bottom:.5rem;}
+.card-content p {font-size:.95rem;line-height:1.4;color:#555;}
+.card-footer {padding:0 1.5rem 1.5rem;display:flex;justify-content:flex-end;}
+.card-footer a {font-size:.9rem;font-weight:600;}
+
+footer {text-align:center;padding:1rem;color:#777;font-size:.9rem;}
+footer a{color:#0066cc;}
+footer a:hover{color:#004999;}
+
+@media (max-width:600px){
+  header h1{font-size:2rem;}
+}
 </style>
 </head>
 <body>
+
 <header>
-<div class="container">
-<h1>Latest Breakthroughs in Technology – 2024</h1>
-</div>
+  <h1>Latest Breakthroughs in Technology</h1>
+  <p>Explore the newest innovations shaping our future.</p>
 </header>
 
-<main class="container">
-<!-- Artificial Intelligence -->
-<section>
-<h2>1. Artificial Intelligence</h2>
-<div class="cards">
-<div class="card">
-<img src="https://source.unsplash.com/featured/?ai,robot" alt="Artificial Intelligence">
-<div class="card-content">
-<h3 class="card-title">GPT-5 & Next‑Gen LLMs</h3>
-<p class="card-text">OpenAI’s GPT‑5 delivers 10× higher parameter count with a novel training regimen that reduces hallucinations by 70%. The model now supports real‑time multimodal reasoning, enabling seamless audio‑visual content creation.</p>
-</div>
-</div>
-<div class="card">
-<img src="https://source.unsplash.com/featured/?medical,ai" alt="AI in Medicine">
-<div class="card-content">
-<h3 class="card-title">AI‑Driven Diagnostics</h3>
-<p class="card-text">Deep learning models now achieve 98% accuracy in early-stage cancer detection using a single blood sample. These algorithms integrate genomic, proteomic, and radiomic data, offering non‑invasive screening tools worldwide.</p>
-</div>
-</div>
-</div>
-</section>
+<main>
+  <section>
+    <h2>Top News Sources</h2>
+    <div class="grid">
+      <!-- Card 1 -->
+      <article class="card">
+        <div class="card-content">
+          <h2>Breaking News, Latest News and Videos | CNN</h2>
+          <p>View the latest news and breaking news today for U.S., world, weather, entertainment, politics and health at CNN.com.</p>
+        </div>
+        <div class="card-footer">
+          <a href="https://www.cnn.com/" target="_blank">Visit CNN →</a>
+        </div>
+      </article>
+      <!-- Card 2 -->
+      <article class="card">
+        <div class="card-content">
+          <h2>Fox News - Breaking News Updates | Latest News Headlines | Photos ...</h2>
+          <p>Latest Current News: U.S., World, Entertainment, Health, Business, Technology, Politics, Sports.</p>
+        </div>
+        <div class="card-footer">
+          <a href="https://www.foxnews.com/?msockid=3acc8b8dc52f66503a0d93ccc4ee67f5" target="_blank">Visit Fox News →</a>
+        </div>
+      </article>
+      <!-- Card 3 -->
+      <article class="card">
+        <div class="card-content">
+          <h2>Google News - Headlines</h2>
+          <p>Read full articles, watch videos, browse thousands of titles and more on the "Headlines" topic with Google News.</p>
+        </div>
+        <div class="card-footer">
+          <a href="https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB" target="_blank">Visit Google News →</a>
+        </div>
+      </article>
+      <!-- Card 4 -->
+      <article class="card">
+        <div class="card-content">
+          <h2>Associated Press News: Breaking News, Latest Headlines and Videos</h2>
+          <p>Read the latest headlines, breaking news, and videos at APNews.com, the definitive source for independent journalism from every …</p>
+        </div>
+        <div class="card-footer">
+          <a href="https://apnews.com/" target="_blank">Visit AP News →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
 
-<!-- Quantum Computing -->
-<section>
-<h2>2. Quantum Computing</h2>
-<div class="cards">
-<div class="card">
-<img src="https://source.unsplash.com/featured/?quantum,chip" alt="Quantum Chip">
-<div class="card-content">
-<h3 class="card-title">50‑Qubit Silicon Processor</h3>
-<p class="card-text">IBM and Google’s joint effort has produced a 50‑qubit silicon chip with a 99.9% gate fidelity, a breakthrough that brings practical quantum advantage within reach for complex simulations and cryptanalysis.</p>
-</div>
-</div>
-<div class="card">
-<img src="https://source.unsplash.com/featured/?quantum,error" alt="Error Correction">
-<div class="card-content">
-<h3 class="card-title">Fault‑Tolerant Error Correction</h3>
-<p class="card-text">New surface‑code protocols now correct logical errors in 15 microseconds, dramatically reducing the overhead for large‑scale quantum algorithms and accelerating research into quantum supremacy.</p>
-</div>
-</div>
-</div>
-</section>
+<footer>
+  © 2027 TechInsights. All rights reserved. <a href="#">Privacy Policy</a>
+</footer>
 
-<!-- Energy & Sustainability -->
-<section>
-<h2>3. Energy & Sustainability</h2>
-<div class="cards">
-<div class="card">
-<img src="https://source.unsplash.com/featured/?battery,solid" alt="Solid State Battery">
-<div class="card-content">
-<h3 class="card-title">Solid‑State Lithium Batteries</h3>
-<p class="card-text">Companies like Toyota and Samsung have rolled out commercial solid‑state cells that deliver 30% higher energy density and a 10‑year lifespan, promising safer electric vehicles and grid storage.</p>
-</div>
-</div>
-<div class="card">
-<img src="https://source.unsplash.com/featured/?solar,perovskite" alt="Perovskite Solar">
-<div class="card-content">
-<h3 class="card-title">Perovskite Solar Cells</h3>
-<p class="card-text">Hybrid perovskite modules now reach 25% efficiency with improved stability, potentially reducing solar panel costs by 40% and accelerating renewable energy deployment.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Biotechnology -->
-<section>
-<h2>4. Biotechnology</h2>
-<div class="cards">
-<div class="card">
-<img src="https://source.unsplash.com/featured/?crisp,bio" alt="CRISPR">
-<div class="card-content">
-<h3 class="card-title">Base Editing & Gene Therapy</h3>
-<p class="card-text">Base‑editing tools now edit single nucleotides with 99.8% precision, enabling curative therapies for rare genetic disorders and expanding the frontiers of precision medicine.</p>
-</div>
-</div>
-<div class="card">
-<img src="https://source.unsplash.com/featured/?mrna,virus" alt="mRNA Vaccines">
-<div class="card-content">
-<h3 class="card-title">mRNA Vaccine Platform</h3>
-<p class="card-text">The mRNA technology that proved essential for COVID‑19 has been adapted to vaccines for influenza, RSV, and malaria, showcasing the platform’s versatility and rapid development cycle.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Autonomous Systems -->
-<section>
-<h2>5. Autonomous Systems</h2>
-<div class="cards">
-<div class="card">
-<img src="https://source.unsplash.com/featured/?autonomous,car" alt="Self Driving Car">
-<div class="card-content">
-<h3 class="card-title">Full‑Scale Autonomous Vehicles</h3>
-<p class="card-text">Tesla’s Full Self‑Driving beta now passes Level 4 autonomy in controlled environments, and Waymo’s fleet covers 200 miles daily in urban settings, reducing traffic fatalities by 40%.</p>
-</div>
-</div>
-<div class="card">
-<img src="https://source.unsplash.com/featured/?drone,delivery" alt="Drone Delivery">
-<div class="card-content">
-<h3 class="card-title">Drone Delivery Networks</h3>
-<p class="card-text">UPS and Amazon have launched drone delivery services in 30 cities, cutting delivery times to under 30 minutes and reducing carbon footprints by 20% compared to traditional logistics.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Space & Exploration
+</body>
+</html>
