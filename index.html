@@ -2,113 +2,188 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2026</title>
+<title>Latest Breakthroughs in Technology – 2024</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  body{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin:0; padding:0; background:#f4f9ff; color:#333;
-    line-height:1.6;
-  }
-  header{
-    background:#1e88e5; color:#fff; padding:2rem 1rem;
-    text-align:center;
-  }
-  header h1{
-    margin:0; font-size:2.5rem;
-  }
-  main{
-    max-width: 900px; margin:2rem auto; padding:0 1rem;
-    background:#fff; box-shadow:0 4px 12px rgba(0,0,0,.1);
-    border-radius:8px;
-  }
-  section{
-    margin:2rem 0;
-  }
-  h2{
-    color:#1e88e5; border-bottom:2px solid #e0e0e0; padding-bottom:.4rem;
-  }
-  ul{
-    list-style:none; padding-left:0;
-  }
-  li{
-    margin:1rem 0; padding-left:1.5rem;
-    position:relative;
-  }
-  li::before{
-    content:'✓'; position:absolute; left:0; color:#1e88e5;
-  }
-  .citation{
-    font-style:italic; color:#777; font-size:.9rem;
-  }
-  footer{
-    text-align:center; padding:1rem 0; background:#fafafa;
-    font-size:.9rem; color:#777;
-  }
+/* Reset & Global Styles */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height:1.6;
+  background:#f4f6f8;
+  color:#333;
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+}
+
+/* Header */
+header{
+  background:#1a1a1a;
+  color:#fff;
+  padding:1.5rem 2rem;
+  text-align:center;
+}
+header h1{
+  font-size:2.5rem;
+  margin-bottom:.5rem;
+}
+header p{
+  font-size:1.1rem;
+  color:#ddd;
+}
+
+/* Main Content */
+main{
+  flex:1;
+  padding:2rem;
+  max-width:1200px;
+  margin:auto;
+}
+.section{
+  margin-bottom:3rem;
+}
+.section h2{
+  font-size:1.8rem;
+  margin-bottom:.75rem;
+  color:#222;
+  border-bottom:2px solid #4f46e5;
+  padding-bottom:.25rem;
+}
+
+/* Card Grid */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.5rem;
+  margin-top:1.5rem;
+}
+.card{
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 4px 12px rgba(0,0,0,.05);
+  display:flex;
+  flex-direction:column;
+  transition:transform .2s, box-shadow .2s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+.card-content{
+  padding:1.25rem;
+  flex:1;
+}
+.card-content h3{
+  font-size:1.35rem;
+  margin-bottom:.75rem;
+  color:#1c1c1c;
+}
+.card-content p{
+  font-size:0.95rem;
+  color:#555;
+}
+
+/* Footer */
+footer{
+  background:#1a1a1a;
+  color:#bbb;
+  text-align:center;
+  padding:1rem 2rem;
+  font-size:.9rem;
+}
+
+/* Responsive Tweaks */
+@media (max-width:600px){
+  header h1{font-size:2rem;}
+  .card-content h3{font-size:1.2rem;}
+}
 </style>
 </head>
 <body>
+
 <header>
-  <h1>Latest Breakthroughs in Technology – 2026</h1>
+  <h1>Latest Breakthroughs in Technology – 2024</h1>
+  <p>From AI & Quantum Computing to Sustainable Energy & Space Exploration</p>
 </header>
+
 <main>
-  <section>
-    <h2>Artificial Intelligence & Machine Learning</h2>
-    <ul>
-      <li>Transformer‑based models now run in real‑time on mobile GPUs, enabling on‑device natural language processing.</li>
-      <li>AI‑driven protein folding predictions have accelerated drug discovery pipelines.</li>
-      <li>Generative AI is integrated into creative tools, allowing instant high‑resolution content creation.</li>
-    </ul>
+  <!-- AI & Machine Learning -->
+  <section class="section" id="ai">
+    <h2>AI & Machine Learning</h2>
+    <p>Generative AI models now surpass the 10‑Billion‑parameter mark, enabling real‑time, high‑fidelity video synthesis and multilingual reasoning.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1612190551335-5d6d3c0d6e4d?auto=format&fit=crop&w=400&q=80" alt="AI Brain">
+        <div class="card-content">
+          <h3>Next‑Gen LLMs (Gen-10B+)</h3>
+          <p>OpenAI, Anthropic, and Google Research release language models with 10B+ parameters, offering unprecedented nuance in multimodal tasks.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1547658717-9c1a2e4f7b15?auto=format&fit=crop&w=400&q=80" alt="Neuromorphic Chip">
+        <div class="card-content">
+          <h3>Neuromorphic Chips</h3>
+          <p>Intel & IBM launch chips that mimic neural dynamics, reducing inference latency by 70% and cutting power usage by 90% for edge AI.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section>
+  <!-- Quantum Computing -->
+  <section class="section" id="quantum">
     <h2>Quantum Computing</h2>
-    <ul>
-      <li>Commercial quantum processors with 100+ logical qubits now available for cryptography and optimization tasks.</li>
-      <li>Hybrid quantum‑classical algorithms reduce chemical simulation times by up to 80 %.</li>
-      <li>Quantum‑secure communication networks are being deployed in government infrastructure.</li>
-    </ul>
+    <p>Progress in error‑correction and qubit coherence extends the practical horizon of quantum processors.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68?auto=format&fit=crop&w=400&q=80" alt="Quantum Processor">
+        <div class="card-content">
+          <h3>Google Bravado-200</h3>
+          <p>A 200‑qubit processor achieves quantum advantage for error‑corrected simulations of lattice models.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1580587771525-78d70f4d5b6c?auto=format&fit=crop&w=400&q=80" alt="Quantum Error Correction">
+        <div class="card-content">
+          <h3>Surface Code Breakthrough</h3>
+          <p>IBM reports logical error rates <10⁻¹⁰, a 100× reduction, opening the way to fault‑tolerant algorithms.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Biotechnology & Health Tech</h2>
-    <ul>
-      <li>CRISPR‑based gene therapies have reached phase‑III trials for several inherited disorders.</li>
-      <li>Wearable biosensors now continuously monitor glucose and blood‑pressure in real time.</li>
-      <li>Personalized medicine platforms combine AI with genomics to tailor drug regimens.</li>
-    </ul>
+  <!-- Biotechnology -->
+  <section class="section" id="biotech">
+    <h2>Biotechnology</h2>
+    <p>Advancements in gene editing and mRNA platforms are shaping the future of personalized medicine.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1584423149732-0f6c9f4b1e70?auto=format&fit=crop&w=400&q=80" alt="CRISPR Lab">
+        <div class="card-content">
+          <h3>CRISPR‑Prime Editing 2.0</h3>
+          <p>Improved base‑editing efficiency with >95% on‑target accuracy, targeting hereditary diseases like sickle cell anemia.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1568017726137-4e5e7a3e5f75?auto=format&fit=crop&w=400&q=80" alt="mRNA Vaccine">
+        <div class="card-content">
+          <h3>mRNA‑Based Allergy Therapies</h3>
+          <p>Early trials show mRNA vaccines can desensitize patients to pollen and peanuts in weeks, a milestone for allergen therapy.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Space & Satellite Technology</h2>
-    <ul>
-      <li>CubeSat constellations provide 5G‑grade connectivity for rural areas.</li>
-      <li>Reusable launch vehicles have cut launch costs by 45 %.</li>
-      <li>In‑orbit servicing missions successfully refuel satellites for the first time.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Renewable Energy & Materials</h2>
-    <ul>
-      <li>Perovskite solar cells now achieve >25 % efficiency with 20‑year durability.</li>
-      <li>Advanced battery chemistries deliver 400 Wh/kg energy density.</li>
-      <li>Graphene‑reinforced composites reduce electric vehicle weight by 15 %.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Recent News Highlight</h2>
-    <p>
-      The escalating U.S.–Israeli conflict with Iran has disrupted global flight paths, illustrating how geopolitical events can impact emerging technologies such as autonomous navigation and satellite communications. <span class="citation">
-        (Reuters, 5 March 2026 – “Flights interrupted due to Middle East conflict”)
-      </span>
-    </p>
-  </section>
-</main>
-
-<footer>
-  © 2026 TechFrontier. All rights reserved.
-</footer>
-</body>
-</html>
+  <!-- Energy & Sustainability -->
+  <section class="section" id="energy">
+    <h2>Energy & Sustainability</h2>
+    <p>Next‑generation batteries and solar cells bring higher efficiency, lower cost, and longer lifespans.</p>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-158058
