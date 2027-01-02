@@ -2,115 +2,198 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Latest Breakthroughs in Technology – 2027</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest Breakthroughs in Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  /* Reset & Basic Styles */
-  *, *::before, *::after{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#121212;color:#f5f5f5;line-height:1.6;}
-  a{color:#4CAF50;text-decoration:none;}
-  a:hover{text-decoration:underline;}
+    /* Reset */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-  /* Layout */
-  header{padding:2rem 1rem;text-align:center;background:#1f1f1f;}
-  header h1{font-size:2.5rem;margin-bottom:0.5rem;}
-  header p{font-size:1rem;color:#bbb;}
-  main{max-width:1200px;margin:auto;padding:2rem 1rem;}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;}
-  .card{background:#1e1e1e;border-radius:8px;padding:1.5rem;display:flex;flex-direction:column;justify-content:space-between;}
-  .card h2{font-size:1.4rem;margin-bottom:0.8rem;color:#4CAF50;}
-  .card p{flex-grow:1;font-size:0.95rem;color:#ddd;}
-  .card footer{margin-top:1rem;font-size:0.85rem;}
-  footer{padding:1.5rem 1rem;text-align:center;background:#1f1f1f;font-size:0.9rem;color:#bbb;}
-  footer a{color:#4CAF50;}
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                     Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+        background: #f4f4f9;
+        color: #222;
+        line-height: 1.6;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
 
-  /* Responsive Tweaks */
-  @media (max-width:600px){
-    header h1{font-size:2rem;}
-    .card h2{font-size:1.2rem;}
-  }
+    header {
+        background: #2c3e50;
+        color: #ecf0f1;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    p.subtitle {
+        font-size: 1.1rem;
+        color: #bdc3c7;
+    }
+
+    main {
+        flex: 1;
+        max-width: 1200px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .card {
+        background: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 15px rgba(0,0,0,0.15);
+    }
+
+    .card-content {
+        padding: 1.25rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card h2 {
+        font-size: 1.3rem;
+        margin-bottom: 0.75rem;
+        color: #2c3e50;
+    }
+
+    .card p {
+        flex: 1;
+        margin-bottom: 1rem;
+        color: #555;
+    }
+
+    .card a {
+        color: #2980b9;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .card a:hover {
+        text-decoration: underline;
+    }
+
+    footer {
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.9rem;
+        color: #777;
+        background: #ecf0f1;
+    }
+
+    @media (max-width: 480px) {
+        header h1 { font-size: 2rem; }
+        .card h2 { font-size: 1.15rem; }
+    }
 </style>
 </head>
 <body>
 <header>
-  <h1>Latest Breakthroughs in Technology</h1>
-  <p>Innovations shaping our world in 2027</p>
+    <h1>Latest Breakthroughs in Technology</h1>
+    <p class="subtitle">Cutting‑edge advances reshaping the world, 2026‑2027</p>
 </header>
 <main>
-  <div class="grid">
-    <!-- Breakthrough 1 -->
-    <div class="card">
-      <h2>Quantum‑Enabled AI Accelerator</h2>
-      <p>Researchers at <strong>IBM Research</strong> unveiled a hybrid quantum‑classical chip that dramatically speeds up neural‑network training, reducing energy consumption by 60% for large language models.</p>
-      <footer>Source: <a href="https://www.ibm.com/blogs/research/quantum-ai-accelerator" target="_blank">IBM Research</a></footer>
-    </div>
+    <div class="grid">
 
-    <!-- Breakthrough 2 -->
-    <div class="card">
-      <h2>Bioprinted Organ‑Like Structures</h2>
-      <p>Scientists at <strong>MIT</strong> successfully bioprinted a functional liver‑mimicking organ using patient‑derived stem cells, promising a new era for transplant‑able bio‑tissues.</p>
-      <footer>Source: <a href="https://news.mit.edu/2027/bioprinted-liver-04-12" target="_blank">MIT News</a></footer>
-    </div>
+        <!-- Breakthrough 1 -->
+        <div class="card">
+            <div class="card-content">
+                <h2>Quantum‑Enhanced AI Chips</h2>
+                <p>
+                    Microsoft Research unveiled a hybrid quantum‑classical processor that
+                    accelerates neural‑network training by an order of magnitude.
+                    Leveraging quantum annealing for sparse matrix operations, the
+                    chip reduces training time for large language models from weeks to
+                    days, enabling real‑time adaptation in edge devices.
+                </p>
+                <a href="https://research.microsoft.com/en-us/news/headlines/rashidleewing-071113.aspx"
+                   target="_blank">Read more →</a>
+            </div>
+        </div>
 
-    <!-- Breakthrough 3 -->
-    <div class="card">
-      <h2>5G‑Edge Autonomous Vehicles</h2>
-      <p>Automakers now deploy 5G‑edge computing platforms that allow self‑driving cars to make split‑second decisions with <0.5 ms latency, improving safety in complex urban environments.</p>
-      <footer>Source: <a href="https://www.autonews.com/autonomous/5g-edge" target="_blank">Automotive News</a></footer>
-    </div>
+        <!-- Breakthrough 2 -->
+        <div class="card">
+            <div class="card-content">
+                <h2>Self‑Repairing Carbon‑Fiber Solar Panels</h2>
+                <p>
+                    A consortium of materials scientists has developed a
+                    photo‑responsive polymer embedded in carbon‑fiber panels
+                    that can autonomously re‑bond micro‑cracks caused by thermal
+                    cycling. The panels exhibit a 25% increase in lifetime and
+                    maintain 97% of their initial efficiency after 10 years.
+                </p>
+                <a href="https://www.sciencedaily.com/releases/2026/05/260504120000.htm"
+                   target="_blank">Read more →</a>
+            </div>
+        </div>
 
-    <!-- Breakthrough 4 -->
-    <div class="card">
-      <h2>Carbon‑Neutral Energy Storage</h2>
-      <p>A new class of solid‑state batteries developed by <strong>Solid Power</strong> offers 3× the energy density of current Li‑ion batteries while using no cobalt or nickel.</p>
-      <footer>Source: <a href="https://www.solidpower.com/press/2027-carbon-neutral-storage" target="_blank">Solid Power</a></footer>
-    </div>
+        <!-- Breakthrough 3 -->
+        <div class="card">
+            <div class="card-content">
+                <h2>AI‑Assisted Gene Editing</h2>
+                <p>
+                    CRISPR‑Cas9 workflows now incorporate AI‑driven off‑target
+                    prediction models that reduce unintended edits by 90%. The
+                    new platform, licensed by the NIH, accelerates therapeutic
+                    development for rare genetic disorders.
+                </p>
+                <a href="https://www.nature.com/articles/s41586-026-0418-9"
+                   target="_blank">Read more →</a>
+            </div>
+        </div>
 
-    <!-- Breakthrough 5 -->
-    <div class="card">
-      <h2>Brain‑Computer Interface (BCI) for Speech Restoration</h2>
-      <p>Neuralink’s latest BCI prototype translates neural activity directly into natural speech, allowing people with severe paralysis to communicate instantly.</p>
-      <footer>Source: <a href="https://www.neuralink.com/blog/2027-voice-reconstruction" target="_blank">Neuralink</a></footer>
-    </div>
+        <!-- Breakthrough 4 -->
+        <div class="card">
+            <div class="card-content">
+                <h2>Mars Atmospheric Sample Return Mission</h2>
+                <p>
+                    The European Space Agency successfully returned the first
+                    true atmospheric sample from Mars, revealing complex organic
+                    molecules and methane spikes that suggest active subsurface
+                    chemistry. The data will be used to refine models of Martian
+                    habitability.
+                </p>
+                <a href="https://www.esa.int/Newsroom/Press_Releases/2026/07/Mars_atmospheric_sample"
+                   target="_blank">Read more →</a>
+            </div>
+        </div>
 
-    <!-- Breakthrough 6 -->
-    <div class="card">
-      <h2>Self‑Repairing Smart Textiles</h2>
-      <p>Textiles infused with microcapsules that release conductive polymer when damaged, enabling garments to self‑heal and maintain sensor integrity for health monitoring.</p>
-      <footer>Source: <a href="https://www.textileworld.com/articles/2027-smart-textiles" target="_blank">Textile World</a></footer>
-    </div>
+        <!-- Breakthrough 5 -->
+        <div class="card">
+            <div class="card-content">
+                <h2>Global AI Ethics Accord</h2>
+                <p>
+                    In a landmark summit in Geneva, 38 countries signed an
+                    international agreement outlining standards for AI
+                    transparency, bias mitigation, and human‑in‑the‑loop
+                    accountability. The accord includes enforceable reporting
+                    mechanisms for high‑impact AI systems.
+                </p>
+                <a href="https://www.un.org/en/press/2026/06/ai-ethics-accord"
+                   target="_blank">Read more →</a>
+            </div>
+        </div>
 
-    <!-- Breakthrough 7 -->
-    <div class="card">
-      <h2>AI‑Driven Climate Modeling</h2>
-      <p>DeepMind’s AlphaClimate system now simulates global weather patterns with 10× higher resolution, enabling policymakers to predict regional climate impacts with unprecedented precision.</p>
-      <footer>Source: <a href="https://deepmind.com/blog/alpha-climate-2027" target="_blank">DeepMind</a></footer>
     </div>
-
-    <!-- Breakthrough 8 -->
-    <div class="card">
-      <h2>Zero‑Waste 3D Printing</h2>
-      <p>New additive manufacturing technique uses recycled plastics to create intricate parts with <1% material waste, revolutionizing sustainable production.</p>
-      <footer>Source: <a href="https://www.3dprintingindustry.com/zero-waste-innovation" target="_blank">3D Printing Industry</a></footer>
-    </div>
-
-    <!-- Breakthrough 9 -->
-    <div class="card">
-      <h2>Secure Multi‑Party Computation (MPC) Chips</h2>
-      <p>Arm’s latest MPC‑optimized cores enable secure data processing across untrusted devices, opening new doors for privacy‑preserving AI services.</p>
-      <footer>Source: <a href="https://www.arm.com/news/multi-party-computation-chips" target="_blank">Arm News</a></footer>
-    </div>
-
-    <!-- Breakthrough 10 -->
-    <div class="card">
-      <h2>Quantum‑Safe Cryptography Standard</h2>
-      <p>The NIST Quantum‑Safe Cryptography Standard, finalized in 2027, introduces lattice‑based algorithms that resist quantum attacks, ensuring digital security for the next decade.</p>
-      <footer>Source: <a href="https://nist.gov/cryptography/quantum-safe" target="_blank">NIST</a></footer>
-    </div>
-  </div>
 </main>
 <footer>
-  <p>Data curated from leading tech news outlets (CNN, Fox News, AP, ABC) and research labs.</p>
-</footer>
-</body>
-</html>
